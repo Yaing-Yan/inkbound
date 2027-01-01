@@ -33,43 +33,22 @@ public partial class InkGame
         double a = SplashFade(u);
         if (a <= 0) return;
         double cx = W / 2, cy = H / 2;
-        double s = Math.Min(W, H) * 0.19;
+        double s = Math.Min(W, H) * 0.34;          // 图标边长（512 坐标）
         double top = cy - s * 0.62;
-        Color seal = Hex("#b8332a");
-        Color cream = Hex("#f2ede0");
 
-        ctx.textAlign = 1;
-        ctx.globalAlpha = (float)a;
-
-        // 朱印
-        ctx.fillStyle = seal;
-        ctx.BeginPath();
-        ctx.Rect((float)(cx - s / 2), (float)(top - s / 2), (float)s, (float)s);
-        ctx.Fill();
-        // 印内细框
-        ctx.strokeStyle = cream;
-        ctx.lineWidth = (float)Math.Max(1.5, s * 0.035);
-        sRect(cx - s / 2 + s * 0.12, top - s / 2 + s * 0.12, s * 0.76, s * 0.76, s * 0.012, 3);
-        // 上挑之箭
-        ctx.fillStyle = cream;
-        ctx.BeginPath();
-        ctx.MoveTo((float)cx, (float)(top - s * 0.27));
-        ctx.LineTo((float)(cx + s * 0.24), (float)(top + s * 0.02));
-        ctx.LineTo((float)(cx + s * 0.11), (float)(top + s * 0.02));
-        ctx.LineTo((float)(cx + s * 0.11), (float)(top + s * 0.29));
-        ctx.LineTo((float)(cx - s * 0.11), (float)(top + s * 0.29));
-        ctx.LineTo((float)(cx - s * 0.11), (float)(top + s * 0.02));
-        ctx.LineTo((float)(cx - s * 0.24), (float)(top + s * 0.02));
-        ctx.ClosePath();
-        ctx.Fill();
+        // 图标：矢量重绘 + 入场与循环动画（白色；素纸主题下改回墨色，否则看不见）
+        Color iconCol = effTheme() == "dark" ? Hex("#f2ede0") : INK;
+        InkStudioIcon.Draw(ctx, splashT, cx, top + s * 0.5, s, a, BS, iconCol);
 
         // 名号
-        double fs = Math.Min(s * 0.42, W * 0.085);
+        double fs = Math.Min(s * 0.26, W * 0.085);
         ctx.fillStyle = INK;
+        ctx.textAlign = 1;
         font(fs, 700);
-        ctx.FillText("「UpFuture」", (float)cx, (float)(top + s / 2 + fs * 1.02));
+        ctx.globalAlpha = (float)a;
+        ctx.FillText("「UpFuture」", (float)cx, (float)(top + s + fs * 0.92));
         // 墨线
-        double yLine = top + s / 2 + fs * 1.02 + fs * 0.44;
+        double yLine = top + s + fs * 0.92 + fs * 0.44;
         double hw = Math.Min(W * 0.28, fs * 3.4);
         ctx.strokeStyle = INK;
         ctx.lineWidth = (float)Math.Max(2, fs * 0.06);
