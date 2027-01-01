@@ -730,7 +730,7 @@ public partial class InkGame
         if (grain != null) ctx.DrawImage(grain, 0f, 0f);
         else { ctx.fillStyle = PAPER; ctx.FillRect(0f, 0f, (float)W, (float)H); }
         if (!splashDone) { drawSplash(); return; }
-        if (mode == "menu") { drawMenuBg(); drawMenuLife(); drawMenu(); drawTrans(); drawCursor(); return; }
+        if (mode == "menu") { drawMenuBg(); drawMenuLife(); drawMenu(); drawInkBlot(); drawCursor(); return; }
         if (mode == "log") { drawLog(); drawTrans(); drawCursor(); return; }
         if (mode == "settings") { drawSettings(); drawTrans(); drawCursor(); return; }
         updateCam(rdtG);
@@ -851,7 +851,7 @@ public partial class InkGame
         drawHUD();
         if (mode == "over") drawOver();
         if (mode == "pause") drawPause();
-        drawTrans();
+        drawInkBlot();
         drawCursor();
     }
 }

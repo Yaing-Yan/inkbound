@@ -44,7 +44,7 @@ public partial class InkGame
         {
             MenuBtns b = menuBtns();
             if (b.cont != null && inRect(x, y, b.cont)) { loadGame(); return true; }
-            if (inRect(x, y, b.start)) { newGame(); return true; }
+            if (inRect(x, y, b.start)) { spawnInkBlot(x, y, Math.Min(W, H) * 0.30); newGame(); return true; }
             if (inRect(x, y, b.exp)) { exportSave(); return true; }
             if (inRect(x, y, b.imp)) { importSave(); return true; }
             if (inRect(x, y, b.log)) { mode = "log"; view.y = 0; return true; }
@@ -337,18 +337,13 @@ public partial class InkGame
         if (hitstop > 0) { hitstop -= rdt; dt *= 0.12; }
         shakeMag *= Math.Pow(0.0005, rdt);
         update(dt);
-        // 页面切换：重置菜单入场并触发墨渍转场
+        updateInkBlot(dt);
+        // 圆形墨渍转场验收未通过，已停用；此处只记录模式切换并重置菜单入场
         if (mode != transMode)
         {
             transMode = mode;
-            transT = 0;
-            transX = mouse.x; transY = mouse.y;
+            transT = -1;
             if (mode == "menu") menuT = 0;
-        }
-        if (transT >= 0)
-        {
-            transT += raw > 0 ? raw : 0.016;
-            if (transT > TRANS_DUR) transT = -1;
         }
         render();
     }

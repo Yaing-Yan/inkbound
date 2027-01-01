@@ -182,26 +182,32 @@ public class InkBoot : MonoBehaviour
 #endif
     }
 
-    static double LogicalW()
+    // 逻辑坐标锁定到「设计高度 720」：窗口大小与浏览器缩放只改变画面的物理大小，
+    // 不改变游戏内部的相对尺度（世界尺寸、UI 版式、字号比例），因此各端、各缩放级别表现一致。
+    // 设计基准 1280×720：16:9 窗口即 W=1280、H=720；宽度随宽高比变化（竖屏手机 W≈332）。
+    public const double REF_H = 720.0;
+
+    static bool CssSize(out double w, out double h)
     {
 #if UNITY_WEBGL && !UNITY_EDITOR
-        int w, h;
-        if (InkFileIO.TryCssSize(out w, out h)) return w;
-        return Screen.width;
+        int iw, ih;
+        if (InkFileIO.TryCssSize(out iw, out ih) && iw > 0 && ih > 0) { w = iw; h = ih; return true; }
+        if (Screen.width > 0 && Screen.height > 0) { w = Screen.width; h = Screen.height; return true; }
+        w = 0; h = 0; return false;
 #else
-        return Math.Max(1, Math.Round(Screen.width / Dpr()));
+        double d = Dpr();
+        if (Screen.width > 0 && Screen.height > 0) { w = Screen.width / d; h = Screen.height / d; return true; }
+        w = 0; h = 0; return false;
 #endif
     }
 
-    static double LogicalH()
+    static double LogicalH() { return REF_H; }
+
+    static double LogicalW()
     {
-#if UNITY_WEBGL && !UNITY_EDITOR
-        int w, h;
-        if (InkFileIO.TryCssSize(out w, out h)) return h;
-        return Screen.height;
-#else
-        return Math.Max(1, Math.Round(Screen.height / Dpr()));
-#endif
+        double cw, ch;
+        if (!CssSize(out cw, out ch)) return REF_H;
+        return REF_H * cw / ch;
     }
 
     // 渲染倍率 = S.res × 设备像素比。WebGL 的 canvas 按 devicePixelRatio 放大（Screen.width 就是它的像素宽），
@@ -210,7 +216,7 @@ public class InkBoot : MonoBehaviour
     {
         double dev = (game.W > 0 && Screen.width > 0) ? (double)Screen.width / game.W : 1.0;
         if (dev < 0.5) dev = 0.5;
-        if (dev > 3.0) dev = 3.0;
+        if (dev > 4.0) dev = 4.0;
         game.BS = game.S.res * dev;
     }
 
