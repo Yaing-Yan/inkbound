@@ -730,9 +730,9 @@ public partial class InkGame
         if (grain != null) ctx.DrawImage(grain, 0f, 0f);
         else { ctx.fillStyle = PAPER; ctx.FillRect(0f, 0f, (float)W, (float)H); }
         if (!splashDone) { drawSplash(); return; }
-        if (mode == "menu") { drawMenuLife(); drawMenu(); drawCursor(); return; }
-        if (mode == "log") { drawLog(); drawCursor(); return; }
-        if (mode == "settings") { drawSettings(); drawCursor(); return; }
+        if (mode == "menu") { drawMenuBg(); drawMenuLife(); drawMenu(); drawTrans(); drawCursor(); return; }
+        if (mode == "log") { drawLog(); drawTrans(); drawCursor(); return; }
+        if (mode == "settings") { drawSettings(); drawTrans(); drawCursor(); return; }
         updateCam(rdtG);
         double shx = shakeMag > 0.2 ? rand(-1, 1) * shakeMag : 0;
         double shy = shakeMag > 0.2 ? rand(-1, 1) * shakeMag : 0;
@@ -851,6 +851,7 @@ public partial class InkGame
         drawHUD();
         if (mode == "over") drawOver();
         if (mode == "pause") drawPause();
+        drawTrans();
         drawCursor();
     }
 }

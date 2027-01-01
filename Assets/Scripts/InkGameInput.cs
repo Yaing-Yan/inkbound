@@ -297,6 +297,7 @@ public partial class InkGame
         resetPlayer();
         genScenery();
         initMenuLife();
+        transMode = mode;
         mouse.x = w / 2; mouse.y = h / 2;
     }
 
@@ -336,6 +337,19 @@ public partial class InkGame
         if (hitstop > 0) { hitstop -= rdt; dt *= 0.12; }
         shakeMag *= Math.Pow(0.0005, rdt);
         update(dt);
+        // 页面切换：重置菜单入场并触发墨渍转场
+        if (mode != transMode)
+        {
+            transMode = mode;
+            transT = 0;
+            transX = mouse.x; transY = mouse.y;
+            if (mode == "menu") menuT = 0;
+        }
+        if (transT >= 0)
+        {
+            transT += raw > 0 ? raw : 0.016;
+            if (transT > TRANS_DUR) transT = -1;
+        }
         render();
     }
 }

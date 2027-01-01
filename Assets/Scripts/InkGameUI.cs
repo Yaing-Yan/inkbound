@@ -343,28 +343,6 @@ public partial class InkGame
         ctx.globalAlpha = 1f;
     }
 
-    public MenuBtns menuBtns()
-    {
-        bool wide = W >= 880;
-        double w = wide ? Math.Min(340, W * 0.34) : Math.Min(400, W - 52);
-        double x = wide ? W - M - 44 - w : W / 2 - w / 2;
-        int rows = saveInfo != null ? 5 : 4;
-        double rowH = Math.Min(54, Math.Max(36, ((wide ? H * 0.66 : H * 0.44)) / rows - 9));
-        double gap = rowH * 0.22;
-        double total = rows * rowH + (rows - 1) * gap;
-        double y = wide ? H / 2 - total / 2 + 8 : H - M - total - 22;
-        var b = new MenuBtns { wide = wide };
-        if (saveInfo != null) { b.cont = new RectD { x = x, y = y, w = w, h = rowH }; y += rowH + gap; }
-        b.start = new RectD { x = x, y = y, w = w, h = rowH }; y += rowH + gap;
-        double hw = (w - 10) / 2;
-        b.exp = new RectD { x = x, y = y, w = hw, h = rowH };
-        b.imp = new RectD { x = x + hw + 10, y = y, w = hw, h = rowH }; y += rowH + gap;
-        b.log = new RectD { x = x, y = y, w = w, h = rowH }; y += rowH + gap;
-        b.set = new RectD { x = x, y = y, w = w, h = rowH };
-        b.bottom = y + rowH;
-        return b;
-    }
-
     public void drawSeal(double x, double y, double s)
     {
         ctx.Save();
@@ -376,67 +354,6 @@ public partial class InkGame
         ctx.FillText("墨", 0f, (float)(-s * 0.04));
         ctx.FillText("潮", 0f, (float)(s * 0.4));
         ctx.globalAlpha = 1f; ctx.Restore();
-    }
-
-    public void drawMenu()
-    {
-        MenuBtns b = menuBtns();
-        bool wide = b.wide;
-        ctx.fillStyle = INK; ctx.strokeStyle = INK;
-        // —— 题名 ——
-        double tx = wide ? M + 52 : W / 2, ty = wide ? H * 0.46 : H * 0.27;
-        ctx.textAlign = wide ? 0 : 1;
-        double fs = Math.Min(wide ? 150 : 112, wide ? W * 0.26 : W * 0.32);
-        font(fs, 700);
-        ctx.globalAlpha = 0.16f; ctx.FillText("墨 界", (float)(tx + 8), (float)(ty + 7));
-        ctx.globalAlpha = 1f; ctx.FillText("墨 界", (float)tx, (float)ty);
-        double twd = ctx.MeasureText("墨 界");
-        ctx.lineWidth = 3.4f;
-        if (wide) sLine(tx, ty + 26, tx + twd * 0.98, ty + 26, 3.4, 2);
-        else sLine(W / 2 - twd / 2, ty + 26, W / 2 + twd / 2, ty + 26, 3.4, 2);
-        font(Math.Min(15, W / 34)); ctx.globalAlpha = 0.62f;
-        ctx.FillText("v1.0.0（2027）", (float)tx, (float)(ty + 56));
-        font(Math.Min(21, W / 23), 700); ctx.globalAlpha = 0.82f;
-        ctx.FillText("INKBOUND · 墨 潮 篇", (float)tx, (float)(ty + 88));
-        ctx.globalAlpha = 1f;
-        drawSeal(W - M - 34, M + 40, 54);
-        // —— 按钮 ——
-        ctx.textAlign = 1;
-        Action<RectD, string, double, bool> drawB = (r, txt, alpha, strong) =>
-        {
-            bool hov = !touchMode && mouse.x >= r.x && mouse.x <= r.x + r.w && mouse.y >= r.y && mouse.y <= r.y + r.h;
-            if (hov) { ctx.fillStyle = inkA(0.07); ctx.FillRect((float)r.x, (float)r.y, (float)r.w, (float)r.h); ctx.fillStyle = INK; }
-            ctx.globalAlpha = (float)alpha; ctx.lineWidth = (float)((strong ? 2.6 : 1.6) + (hov ? 0.8 : 0));
-            sRect(r.x, r.y, r.w, r.h, 2, r.y * 0.07);
-            font(Math.Min(strong ? 19 : 16, W / 24), 700);
-            ctx.FillText(txt, (float)(r.x + r.w / 2), (float)(r.y + r.h / 2 + 6));
-            ctx.globalAlpha = 1f;
-        };
-        if (b.cont != null)
-        {
-            double sl = saveInfo.Get("lvl") != null ? OrNum(saveInfo.Get("lvl"), 1) : 1;
-            double ss = saveInfo.Get("score") != null ? saveInfo.Get("score").NumOr(0) : 0;
-            drawB(b.cont, (touchMode ? "" : "C · ") + "续档 · Lv " + Ns(sl) + " · " + Ns(ss), 0.95, true);
-        }
-        drawB(b.start, (touchMode ? "" : "Enter · ") + "新 战", 0.9, true);
-        drawB(b.exp, "导出存档", saveInfo != null ? 0.75 : 0.3, false);
-        drawB(b.imp, "导入存档", 0.75, false);
-        drawB(b.log, "更 新 日 志", 0.85, false);
-        drawB(b.set, "设 置", 0.8, false);
-        if (menuMsgT > 0)
-        {
-            ctx.globalAlpha = (float)Math.Min(1, menuMsgT);
-            font(Math.Min(14, W / 28), 700);
-            ctx.FillText(menuMsg, (float)(b.set.x + b.set.w / 2), (float)(b.bottom + 22));
-            ctx.globalAlpha = 1f;
-        }
-        if (best > 0)
-        {
-            ctx.textAlign = 0; font(14); ctx.globalAlpha = 0.5f;
-            ctx.FillText("历史最佳 " + Ns(best) + (storeOK ? "" : " ·（此环境存档仅本次会话有效）"), (float)(M + 4), (float)(M + 22));
-            ctx.globalAlpha = 1f;
-        }
-        ctx.lineWidth = 2f;
     }
 
     public OverBtns overBtns()

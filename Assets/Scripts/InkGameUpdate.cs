@@ -49,7 +49,7 @@ public partial class InkGame
             if (u >= 1) fxRings.RemoveAt(i);
         }
         if (bannerT > 0) bannerT -= dt;
-        if (mode == "menu") { updateMenuLife(dt); return; }
+        if (mode == "menu") { updateMenuAnim(dt); updateMenuLife(dt); return; }
         if (mode != "play") return;
 
         bossSpawnCD = Math.Max(0, bossSpawnCD - dt);
