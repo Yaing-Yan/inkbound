@@ -1,128 +1,158 @@
-// 点击墨迹：多瓣墨点叠加——不规则轮廓、浓淡不均、边缘墨丝与溅墨，扩散是逐瓣生长而非整体缩放。
+// 墨迹转场：点击 → 墨迹生长 → 覆盖全屏 → 切页 → 墨迹退散 → 显露新页面。
+// 墨迹由大量不规则墨瓣叠加：近密远疏、浓淡不均、边缘毛边与溅墨；生长按「到点击点的距离」错峰，非整体缩放。
 using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public partial class InkGame
 {
-    public const double INK_DUR = 1.15;
+    public const double INK_COVER_DUR = 1.10;     // 覆盖阶段时长（秒）
+    public const double INK_RETREAT_DUR = 0.85;   // 退散阶段时长
 
     class InkDrop
     {
         public double ang, dist, r, delay, dur, a, seed, wob;
+        public double rdelay, rdur;               // 退散阶段的延迟与时长
         public bool streak, speck;
     }
 
     List<InkDrop> inkDrops = null;
     public double inkT = -1;
-    double inkX, inkY, inkR;
+    public int inkPhase = 0;                      // 0 空闲 / 1 覆盖 / 2 退散
+    string inkAction = "";
+    double inkCx, inkCy, inkR;
 
-    public void spawnInkBlot(double x, double y, double size)
+    public bool inkBusy { get { return inkPhase != 0; } }
+
+    // 从 (x, y) 起一次墨迹转场；action 在覆盖完成、切页那一刻执行
+    public void startInkTransition(double x, double y, string action)
+    {
+        if (inkPhase != 0) return;                // 防止叠加
+        inkPhase = 1; inkT = 0; inkAction = action;
+        inkCx = x; inkCy = y;
+        inkR = Math.Max(Math.Max(Hypot(x, y), Hypot(W - x, y)), Math.Max(Hypot(x, H - y), Hypot(W - x, H - y))) + 56;
+        buildInk();
+    }
+
+    void buildInk()
     {
         inkDrops = new List<InkDrop>();
-        inkX = x; inkY = y; inkR = size;
-        // 湿墨核心：几片低透明度的大墨团，形成柔和的墨晕
-        for (int i = 0; i < 6; i++)
+        // 主体墨团：按面积均匀铺满整个覆盖圆盘（sqrt 分布），延迟随距离错峰
+        for (int i = 0; i < 900; i++)
         {
+            double u = Math.Sqrt(rnd());
+            double ang = rnd() * Math.PI * 2;
             inkDrops.Add(new InkDrop
             {
-                ang = rnd() * Math.PI * 2, dist = size * 0.18 * rnd(),
-                r = size * (0.30 + 0.18 * rnd()), delay = 0.0, dur = 0.35,
-                a = 0.055, seed = rnd() * 1000
+                ang = ang, dist = inkR * u,
+                r = inkR * (0.075 + 0.050 * rnd()),
+                delay = 0.02 + 0.50 * u + 0.12 * rnd(),
+                dur = 0.20 + 0.22 * rnd(),
+                a = 0.50 + 0.35 * rnd(),
+                seed = rnd() * 1000,
+                rdelay = 0.05 + 0.45 * (1 - u) + 0.10 * rnd(),
+                rdur = 0.28 + 0.20 * rnd()
             });
         }
-        // 渗开的淡晕
-        for (int i = 0; i < 3; i++)
+        // 边缘墨瓣：让覆盖边界不规则
+        for (int i = 0; i < 160; i++)
         {
+            double u = 0.86 + 0.20 * rnd();
             inkDrops.Add(new InkDrop
             {
-                ang = rnd() * Math.PI * 2, dist = size * 0.10 * rnd(),
-                r = size * (0.55 + 0.25 * rnd()), delay = 0.05, dur = 0.50,
-                a = 0.035, seed = rnd() * 1000
-            });
-        }
-        // 主体：大量小墨瓣，近密远疏
-        for (int i = 0; i < 110; i++)
-        {
-            double d01 = Math.Pow(rnd(), 0.7);
-            inkDrops.Add(new InkDrop
-            {
-                ang = rnd() * Math.PI * 2,
-                dist = size * (0.06 + 0.92 * d01),
-                r = size * (0.045 + 0.085 * rnd()) * (1.0 - 0.25 * d01),
-                delay = 0.02 + 0.30 * d01 + 0.06 * rnd(),
-                dur = 0.30 + 0.30 * rnd(),
-                a = 0.05 + 0.09 * rnd(),
-                seed = rnd() * 1000
-            });
-        }
-        // 边缘毛边：更小的墨点，更晚出现
-        for (int i = 0; i < 60; i++)
-        {
-            double d01 = 0.85 + 0.25 * rnd();
-            inkDrops.Add(new InkDrop
-            {
-                ang = rnd() * Math.PI * 2, dist = size * d01,
-                r = size * (0.012 + 0.03 * rnd()),
-                delay = 0.22 + 0.22 * rnd(), dur = 0.22 + 0.16 * rnd(),
-                a = 0.12 + 0.14 * rnd(), seed = rnd() * 1000
-            });
-        }
-        // 墨丝（细短的笔锋）
-        for (int i = 0; i < 6; i++)
-        {
-            inkDrops.Add(new InkDrop
-            {
-                ang = rnd() * Math.PI * 2, dist = size * (0.45 + 0.4 * rnd()),
-                r = size * (0.012 + 0.012 * rnd()), delay = 0.18 + 0.2 * rnd(), dur = 0.26 + 0.16 * rnd(),
-                a = 0.22 + 0.16 * rnd(), seed = rnd() * 1000, streak = true, wob = (rnd() - 0.5) * 0.4
+                ang = rnd() * Math.PI * 2, dist = inkR * u,
+                r = inkR * (0.022 + 0.030 * rnd()),
+                delay = 0.02 + 0.50 * u + 0.12 * rnd(),
+                dur = 0.18 + 0.20 * rnd(),
+                a = 0.35 + 0.25 * rnd(),
+                seed = rnd() * 1000,
+                rdelay = 0.05 + 0.45 * (1 - u) + 0.10 * rnd(),
+                rdur = 0.26 + 0.18 * rnd()
             });
         }
         // 溅墨
-        for (int i = 0; i < 30; i++)
+        for (int i = 0; i < 60; i++)
         {
+            double u = 0.95 + 0.16 * rnd();
             inkDrops.Add(new InkDrop
             {
-                ang = rnd() * Math.PI * 2, dist = size * (0.95 + 0.30 * rnd()),
-                r = size * (0.006 + 0.010 * rnd()), delay = 0.30 + 0.20 * rnd(), dur = 0.22 + 0.12 * rnd(),
-                a = 0.30 + 0.25 * rnd(), seed = rnd() * 1000, speck = true
+                ang = rnd() * Math.PI * 2, dist = inkR * u,
+                r = inkR * (0.004 + 0.006 * rnd()),
+                delay = 0.15 + 0.45 * u + 0.12 * rnd(),
+                dur = 0.16 + 0.10 * rnd(),
+                a = 0.40 + 0.30 * rnd(),
+                seed = rnd() * 1000, speck = true,
+                rdelay = 0.05 + 0.45 * (1 - u), rdur = 0.25
             });
         }
-        inkT = 0;
+        // 细墨丝（笔锋）
+        for (int i = 0; i < 16; i++)
+        {
+            double u = 0.55 + 0.40 * rnd();
+            inkDrops.Add(new InkDrop
+            {
+                ang = rnd() * Math.PI * 2, dist = inkR * u,
+                r = inkR * (0.008 + 0.008 * rnd()),
+                delay = 0.05 + 0.50 * u,
+                dur = 0.20 + 0.15 * rnd(),
+                a = 0.30 + 0.20 * rnd(),
+                seed = rnd() * 1000, streak = true, wob = (rnd() - 0.5) * 0.4,
+                rdelay = 0.05 + 0.45 * (1 - u), rdur = 0.25
+            });
+        }
     }
 
-    public void updateInkBlot(double dt)
+    public void updateInkTransition(double dt)
     {
-        if (inkT < 0) return;
+        if (inkPhase == 0) return;
         inkT += dt;
-        if (inkT > INK_DUR) inkT = -1;
+        if (inkPhase == 1 && inkT >= INK_COVER_DUR)
+        {
+            // 覆盖充分：此刻才切页
+            string act = inkAction; inkAction = "";
+            inkPhase = 2; inkT = 0;
+            if (act == "newGame") newGame();
+        }
+        else if (inkPhase == 2 && inkT >= INK_RETREAT_DUR)
+        {
+            inkPhase = 0; inkT = -1; inkDrops = null;
+        }
     }
 
     public void drawInkBlot()
     {
-        if (inkT < 0 || inkDrops == null) return;
+        if (inkPhase == 0 || inkDrops == null) return;
         double t = inkT;
-        double env = t > INK_DUR * 0.72 ? Math.Max(0, 1 - (t - INK_DUR * 0.72) / (INK_DUR * 0.28)) : 1;
-        if (env <= 0) return;
         int boil = S.boil != 0 ? (int)Math.Floor(time * S.boil) : 0;
         ctx.fillStyle = INK;
         for (int i = 0; i < inkDrops.Count; i++)
         {
             InkDrop d = inkDrops[i];
-            double p = (t - d.delay) / d.dur;
-            if (p <= 0) continue;
-            if (p > 1) p = 1;
-            double g = 1 - Math.Pow(1 - p, 2.4);
+            double g, am = 1, shrink = 1;
+            if (inkPhase == 1)
+            {
+                double p = (t - d.delay) / d.dur;
+                if (p <= 0) continue;
+                if (p > 1) p = 1;
+                g = 1 - Math.Pow(1 - p, 2.4);
+            }
+            else
+            {
+                g = 1;
+                double p = (t - d.rdelay) / d.rdur;
+                if (p >= 1) continue;
+                if (p > 0) { am = 1 - p; shrink = 1 - 0.45 * p; }
+            }
             double dist = d.dist * g;
-            double cx = inkX + Math.Cos(d.ang) * dist;
-            double cy = inkY + Math.Sin(d.ang) * dist;
+            double cx = inkCx + Math.Cos(d.ang) * dist;
+            double cy = inkCy + Math.Sin(d.ang) * dist;
             if (d.streak)
             {
                 double len = d.r * 6.0 * g;
-                double w = d.r * (1 - 0.6 * p);
+                double w = d.r * (1 - 0.6 * g) * shrink;
                 double tx = Math.Cos(d.ang + d.wob), ty = Math.Sin(d.ang + d.wob);
                 double nx = -ty, ny = tx;
-                ctx.globalAlpha = (float)(d.a * env * p);
+                ctx.globalAlpha = (float)(d.a * am * g);
                 ctx.BeginPath();
                 ctx.MoveTo((float)(cx - tx * len * 0.3), (float)(cy - ty * len * 0.3));
                 ctx.LineTo((float)(cx + nx * w), (float)(cy + ny * w));
@@ -132,9 +162,9 @@ public partial class InkGame
                 ctx.Fill();
                 continue;
             }
-            double rad = d.r * g;
+            double rad = d.r * g * shrink;
             if (rad <= 0.35) continue;
-            ctx.globalAlpha = (float)(d.a * (0.55 + 0.45 * p) * env);
+            ctx.globalAlpha = (float)(d.a * am * (0.55 + 0.45 * g));
             if (d.speck)
             {
                 ctx.BeginPath();
