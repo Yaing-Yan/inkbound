@@ -10,7 +10,8 @@ public static class InkFileIO
 #if UNITY_WEBGL && !UNITY_EDITOR
     [DllImport("__Internal")] static extern void InkDownload(string name, string json);
     [DllImport("__Internal")] static extern void InkPickFile();
-    [DllImport("__Internal")] static extern string InkPollPicked();
+    [DllImport("__Internal")] static extern int InkPickedLen();
+    [DllImport("__Internal")] static extern int InkPickedCopy(byte[] buf, int maxLen);
     [DllImport("__Internal")] static extern int InkCssWidth();
     [DllImport("__Internal")] static extern int InkCssHeight();
     [DllImport("__Internal")] static extern int InkSysDark();
@@ -19,7 +20,20 @@ public static class InkFileIO
 
     public static void Download(string name, string json) { InkDownload(name, json); }
     public static void PickFile() { InkPickFile(); }
-    public static string PollPicked() { try { return InkPollPicked(); } catch { return null; } }
+    // 未就绪返回 null；就绪则把文本拷进托管缓冲区（空文件返回 ""）。
+    public static string PollPicked()
+    {
+        try
+        {
+            int n = InkPickedLen();
+            if (n < 0) return null;
+            byte[] buf = new byte[Math.Max(1, n + 1)];
+            int got = InkPickedCopy(buf, buf.Length);
+            if (got <= 0) return "";
+            return System.Text.Encoding.UTF8.GetString(buf, 0, got);
+        }
+        catch { return null; }
+    }
     public static bool TryCssSize(out int w, out int h)
     {
         w = 0; h = 0;

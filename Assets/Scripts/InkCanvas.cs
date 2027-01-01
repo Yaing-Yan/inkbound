@@ -611,10 +611,25 @@ public class InkCanvas
         fontWeight = weight;
     }
 
+    // 字形按「字号 × 当前变换缩放」光栅化，再按该缩放折算回逻辑坐标：
+    // 浏览器在 devicePixelRatio 下就是按设备像素栅格化文字的，Unity 动态字体需显式这样做，
+    // 否则字形位图只有逻辑像素那么大，放大后必然发糊。
+    static float TransformScale(float a, float b)
+    {
+        float k = Mathf.Sqrt(a * a + b * b);
+        return k < 1e-4f ? 1f : k;
+    }
+
+    static int TextPixelSize(TextRec t)
+    {
+        return Mathf.Max(1, Mathf.RoundToInt(t.size * TransformScale(t.a, t.b)));
+    }
+
     public float MeasureText(string s)
     {
         if (string.IsNullOrEmpty(s)) return 0f;
-        int size = FontSizeInt;
+        float k = TransformScale(ma, mb);
+        int size = Mathf.Max(1, Mathf.RoundToInt(fontSize * k));
         int fi = fonts.IndexFor(fontWeight);
         float w = 0f;
         for (int i = 0; i < s.Length; i++)
@@ -622,7 +637,7 @@ public class InkCanvas
             CharacterInfo ci;
             if (fonts.GetInfo(fi, s[i], size, out ci)) w += ci.advance;
         }
-        return w;
+        return w / k;
     }
 
     public void FillText(string s, float x, float y)
@@ -648,15 +663,18 @@ public class InkCanvas
     void BuildText(TextRec t)
     {
         int n = t.s.Length;
+        float k = TransformScale(t.a, t.b);
+        float inv = 1f / k;
+        int px = TextPixelSize(t);
         var infos = new CharacterInfo[n];
         var has = new bool[n];
         float total = 0f;
         for (int i = 0; i < n; i++)
         {
-            has[i] = fonts.GetInfo(t.fontIdx, t.s[i], t.size, out infos[i]);
+            has[i] = fonts.GetInfo(t.fontIdx, t.s[i], px, out infos[i]);
             if (has[i]) total += infos[i].advance;
         }
-        float pen = t.align == 1 ? t.x - total * 0.5f : (t.align == 2 ? t.x - total : t.x);
+        float pen = t.align == 1 ? t.x - total * inv * 0.5f : (t.align == 2 ? t.x - total * inv : t.x);
         float baseY = t.baseline == 1 ? t.y - t.size * 0.2f : t.y;
         float sa = t.a, sb = t.b, sc = t.c, sd = t.d, se = t.e, sf = t.f;
         var op = new Op { mat = 1 + t.fontIdx, tris = t.tris };
@@ -668,8 +686,8 @@ public class InkCanvas
             CharacterInfo ci = infos[i];
             // 注意：Unity 的 Rect 在高度为负时不做归一化，vert.yMax 其实是底边、vert.yMin 才是顶边。
             // 动态字体的 vert 形如 (x, 顶边 y, 宽, -高)，y 以基线为 0、向上为正。
-            float gx0 = pen + ci.vert.x, gx1 = pen + ci.vert.x + ci.vert.width;
-            float gyTop = baseY - ci.vert.y, gyBot = baseY - (ci.vert.y + ci.vert.height);
+            float gx0 = pen + ci.vert.x * inv, gx1 = pen + (ci.vert.x + ci.vert.width) * inv;
+            float gyTop = baseY - ci.vert.y * inv, gyBot = baseY - (ci.vert.y + ci.vert.height) * inv;
             var l = new List<PV>(4);
             PV v; v.c = t.color;
             v.p = new Vector2(sa * gx0 + sc * gyTop + se, sb * gx0 + sd * gyTop + sf); v.uv = ci.uvTopLeft; l.Add(v);
@@ -677,7 +695,7 @@ public class InkCanvas
             v.p = new Vector2(sa * gx1 + sc * gyBot + se, sb * gx1 + sd * gyBot + sf); v.uv = ci.uvBottomRight; l.Add(v);
             v.p = new Vector2(sa * gx0 + sc * gyBot + se, sb * gx0 + sd * gyBot + sf); v.uv = ci.uvBottomLeft; l.Add(v);
             EmitConvex(l, op);
-            pen += ci.advance;
+            pen += ci.advance * inv;
         }
         clip = savedClip;
     }
@@ -720,7 +738,7 @@ public class InkCanvas
         for (int i = 0; i < ops.Count; i++)
         {
             var t = ops[i].text;
-            if (t != null) fonts.Request(t.fontIdx, t.s, t.size);
+            if (t != null) fonts.Request(t.fontIdx, t.s, TextPixelSize(t));
         }
         for (int i = 0; i < ops.Count; i++)
         {

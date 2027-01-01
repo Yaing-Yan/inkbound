@@ -1,6 +1,6 @@
-// 引导：正交相机 + 离屏 RenderTexture（保真网页版 S.res 渲染倍率）+ 动态网格 + 贴回屏幕。
-// 逻辑坐标 = CSS 像素（对应网页版 innerWidth / innerHeight），渲染目标 = round(W*BS) × round(H*BS)，
-// 与网页版 cv.width = Math.round(W*BS) 完全一致。
+// 引导：正交相机 + 离屏 RenderTexture（渲染倍率 = S.res × 设备像素比）+ 动态网格 + 贴回屏幕。
+// 逻辑坐标 = CSS 像素（对应网页版 innerWidth / innerHeight）；渲染目标按设备像素取尺寸
+// （round(W*BS) × round(H*BS)，其中 BS 已含 devicePixelRatio），否则在 2× 屏上会被 GPU 放大发糊。
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -204,9 +204,20 @@ public class InkBoot : MonoBehaviour
 #endif
     }
 
+    // 渲染倍率 = S.res × 设备像素比。WebGL 的 canvas 按 devicePixelRatio 放大（Screen.width 就是它的像素宽），
+    // 若离屏目标仍按 CSS 像素取尺寸，整幅画面会被 GPU 双线性放大而发糊——网页版由浏览器放大，同样发虚。
+    void SyncRenderScale()
+    {
+        double dev = (game.W > 0 && Screen.width > 0) ? (double)Screen.width / game.W : 1.0;
+        if (dev < 0.5) dev = 0.5;
+        if (dev > 3.0) dev = 3.0;
+        game.BS = game.S.res * dev;
+    }
+
     // ---------------- 离屏渲染目标 ----------------
     void EnsureRT()
     {
+        SyncRenderScale();
         int w = Mathf.Max(1, Mathf.RoundToInt((float)(game.W * game.BS)));
         int h = Mathf.Max(1, Mathf.RoundToInt((float)(game.H * game.BS)));
         if (rt != null && w == rtW && h == rtH) { cv.devH = rtH; return; }
@@ -219,7 +230,8 @@ public class InkBoot : MonoBehaviour
         }
         rtW = w; rtH = h;
         rt = new RenderTexture(w, h, 0, RenderTextureFormat.ARGB32, RenderTextureReadWrite.Default);
-        rt.antiAliasing = 4;
+        // 高分辨率下把 MSAA 降到 2×，免得显存与填充率吃紧。
+        rt.antiAliasing = (long)w * h > 2500000 ? 2 : 4;
         rt.filterMode = FilterMode.Bilinear;
         rt.wrapMode = TextureWrapMode.Clamp;
         rt.name = "InkRT";
@@ -239,11 +251,12 @@ public class InkBoot : MonoBehaviour
     {
 #if UNITY_WEBGL && !UNITY_EDITOR
         string picked = InkFileIO.PollPicked();
-        if (!string.IsNullOrEmpty(picked)) game.ImportFromJson(picked);
+        if (picked != null) game.ImportFromJson(picked);
 #endif
         PollSize();
         PollTheme(Time.unscaledDeltaTime);
         PollInput();
+        SyncRenderScale();
 
         cv.BeginFrame();
         game.Frame(Time.unscaledDeltaTime);

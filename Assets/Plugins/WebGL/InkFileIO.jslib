@@ -43,13 +43,29 @@ mergeInto(LibraryManager.library, {
     } catch (e) { }
   },
 
-  // C# 每帧轮询：取走一次已读到的文本（无内容时返回 0 即 null）。
-  InkPollPicked: function () {
-    if (window.InkPickedReady !== 1) return 0;
-    window.InkPickedReady = 0;
-    var t = window.InkPickedText || '';
-    window.InkPickedText = '';
-    return allocate(intArrayFromString(t), ALLOC_NORMAL);
+  // C# 每帧轮询：未就绪返回 -1；就绪返回文本的 UTF-8 字节数。
+  // 不在 JS 里分配内存——Emscripten 的 allocate / ALLOC_NORMAL 在 Unity 6 的运行时里取不到，
+  // 改为由 C# 提供缓冲区，再用 InkPickedCopy 拷贝。
+  InkPickedLen: function () {
+    try {
+      if (window.InkPickedReady !== 1) return -1;
+      var t = window.InkPickedText || '';
+      return (typeof lengthBytesUTF8 === 'function') ? lengthBytesUTF8(t) : t.length;
+    } catch (e) { return -1; }
+  },
+
+  // 把已读文本写入 C# 的缓冲区（以 NUL 结尾）并清空待取标记；返回写入的字节数。
+  InkPickedCopy: function (ptr, maxLen) {
+    try {
+      var t = window.InkPickedText || '';
+      window.InkPickedReady = 0;
+      window.InkPickedText = '';
+      if (!ptr || maxLen <= 0) return 0;
+      if (typeof stringToUTF8 !== 'function') return 0;
+      stringToUTF8(t, ptr, maxLen);
+      var n = (typeof lengthBytesUTF8 === 'function') ? lengthBytesUTF8(t) : t.length;
+      return Math.min(n, maxLen - 1);
+    } catch (e) { return 0; }
   },
 
   // 与网页版 buzz 相同：navigator.vibrate 不存在时静默忽略。
