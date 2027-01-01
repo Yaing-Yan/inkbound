@@ -64,9 +64,6 @@ public partial class InkGame
         view.y = Math.Max(0, Math.Min(view.max, view.y));
         ctx.textAlign = 0; font(Math.Min(30, W * 0.07), 700);
         ctx.FillText("设  置", (float)(M + 96), (float)(M + 30));
-        font(12); ctx.globalAlpha = 0.55f;
-        ctx.FillText("仅关体验与性能，不涉玩法", (float)(M + 96), (float)(M + 50));
-        ctx.globalAlpha = 1f;
         RectD bk = setBackBtn();
         ctx.lineWidth = 2f; sRect(bk.x, bk.y, bk.w, bk.h, 2, 3);
         ctx.textAlign = 1; font(16, 700); ctx.FillText("返 回", (float)(bk.x + bk.w / 2), (float)(bk.y + 26));
@@ -81,12 +78,6 @@ public partial class InkGame
             sRect(r.x, r.y, r.w, r.h, 1.4, i * 7);
             ctx.textAlign = 0; font(17, 700);
             ctx.FillText(it.n, (float)(r.x + 14), (float)(r.y + r.h / 2 + 6));
-            if (it.d != null)
-            {
-                font(11); ctx.globalAlpha = 0.5f;
-                ctx.FillText(it.d, (float)(r.x + 14 + ctx.MeasureText(it.n) + 70), (float)(r.y + r.h / 2 + 6));
-                ctx.globalAlpha = 0.9f;
-            }
             ctx.textAlign = 2; font(17, 700);
             ctx.FillText(it.get(), (float)(r.x + r.w - 16), (float)(r.y + r.h / 2 + 6));
             ctx.globalAlpha = 1f;
@@ -99,9 +90,6 @@ public partial class InkGame
             ctx.FillRect((float)(W - M + 2), (float)(M + 70 + (cH - bh) * (view.y / view.max)), 3f, (float)bh);
             ctx.globalAlpha = 1f;
         }
-        ctx.textAlign = 1; font(12); ctx.globalAlpha = 0.45f;
-        ctx.FillText(touchMode ? "点行切换 · 上下拖动可滚" : "点行切换 · 滚轮滚动 · Esc 返回", (float)(W / 2), (float)(H - 12));
-        ctx.globalAlpha = 1f;
     }
 
     // ---------------- 更新日志 ----------------
@@ -235,9 +223,6 @@ public partial class InkGame
             ctx.FillRect((float)(W - M + 2), (float)(top + (cH - bh) * (view.y / view.max)), 3f, (float)bh);
             ctx.globalAlpha = 1f;
         }
-        ctx.textAlign = 1; font(12); ctx.globalAlpha = 0.45f;
-        ctx.FillText(touchMode ? "上下拖动可滚 · 点「返回」回首页" : "滚轮滚动 · Esc 返回", (float)(W / 2), (float)(H - 10));
-        ctx.globalAlpha = 1f;
     }
 
     // ---------------- 首页：半透明生物活背景 ----------------
@@ -409,15 +394,10 @@ public partial class InkGame
         ctx.lineWidth = 3.4f;
         if (wide) sLine(tx, ty + 26, tx + twd * 0.98, ty + 26, 3.4, 2);
         else sLine(W / 2 - twd / 2, ty + 26, W / 2 + twd / 2, ty + 26, 3.4, 2);
+        font(Math.Min(15, W / 34)); ctx.globalAlpha = 0.62f;
+        ctx.FillText("v1.0.0（2027）", (float)tx, (float)(ty + 56));
         font(Math.Min(21, W / 23), 700); ctx.globalAlpha = 0.82f;
-        ctx.FillText("INKBOUND · 墨 潮 篇", (float)tx, (float)(ty + 58));
-        font(13); ctx.globalAlpha = 0.5f;
-        ctx.FillText(VER, (float)tx, (float)(ty + 80));
-        ctx.globalAlpha = 0.62f; font(Math.Min(14, W / 30));
-        string[] tips = touchMode
-            ? new[] { "左半屏移动 · 右半屏瞄准", "右下「械」「筑」可即时切换，不停战局", "左下三印为大招 · Lv45 后墨龙出渊" }
-            : new[] { "WASD 移动 · 鼠标射击 · 空格冲刺", "F/滚轮换械 · B 图纸 · J K L 大招", "Lv45 后墨龙出渊 · 射者每三十息环射" };
-        if (H > 520 || wide) for (int i = 0; i < tips.Length; i++) ctx.FillText(tips[i], (float)tx, (float)(ty + 108 + i * 21));
+        ctx.FillText("INKBOUND · 墨 潮 篇", (float)tx, (float)(ty + 88));
         ctx.globalAlpha = 1f;
         drawSeal(W - M - 34, M + 40, 54);
         // —— 按钮 ——
@@ -483,9 +463,6 @@ public partial class InkGame
         ctx.FillText("笔  折", (float)(W / 2), (float)(H / 2 - 65));
         ctx.fillStyle = INK;
         font(Math.Min(26, W / 17)); ctx.FillText("得分 " + Ns(score) + " · 最佳 " + Ns(best) + " · 现居 Lv " + Ns(lvl), (float)(W / 2), (float)(H / 2 + 40));
-        font(Math.Min(15, W / 26)); ctx.globalAlpha = 0.65f;
-        ctx.FillText("续战将保留等级、技能、得分与建筑，生命回满", (float)(W / 2), (float)(H / 2 + 72));
-        ctx.globalAlpha = 1f;
         OverBtns b = overBtns();
         ctx.lineWidth = 2.4f; font(Math.Min(21, W / 20), 700);
         sRect(b.cont.x, b.cont.y, b.cont.w, b.cont.h, 2, 3);
@@ -627,7 +604,7 @@ public partial class InkGame
         ctx.lineWidth = 2.2f; sRect(r.x, r.y, r.w, r.h, 2, 5);
         ctx.textAlign = 0; font(14, 700);
         ctx.globalAlpha = (float)(0.7 + 0.3 * Math.Sin(time * 5));
-        ctx.FillText("◆ 笔意精进 · 剩 " + Ns(skillPts) + " 点" + (touchMode ? "（点选）" : "（点选或 Z/X/V）"), (float)(r.x + 2), (float)(r.y - 8));
+        ctx.FillText("◆ 笔意精进 · 剩 " + Ns(skillPts) + " 点", (float)(r.x + 2), (float)(r.y - 8));
         ctx.globalAlpha = 1f;
         double cw = (r.w - 16) / 3;
         int hov = skillCardAt(mouse.x, mouse.y);
@@ -732,12 +709,6 @@ public partial class InkGame
                 fillCircle(sticksAim.x, sticksAim.y, 16);
                 ctx.globalAlpha = 1f;
             }
-        }
-        else
-        {
-            ctx.textAlign = 1; font(12); ctx.globalAlpha = 0.42f;
-            ctx.FillText("WASD移动 左键射击 空格冲刺 · 数字键选图纸/点格建造 · J K L 大招 · F/滚轮换械 B图纸 C视距 Esc暂停", (float)(W / 2), (float)(H - 26));
-            ctx.globalAlpha = 1f;
         }
         ctx.textAlign = 0;
         if (bannerT > 0 && mode == "play")

@@ -16,6 +16,7 @@ public static class InkSetup
         PlayerSettings.companyName = "InkBound";
         PlayerSettings.productName = "墨界 INKBOUND";
         PlayerSettings.applicationIdentifier = "com.inkbound.inkbound";
+        PlayerSettings.bundleVersion = "1.0.0";
         // 网页版失焦只是进入暂停界面、仍然继续渲染（rAF 不停），所以这里必须允许后台运行；
         // 失焦时的暂停由 InkBoot.OnApplicationFocus → InkGame.OnBlur() 负责。
         PlayerSettings.runInBackground = true;
@@ -29,7 +30,8 @@ public static class InkSetup
         PlayerSettings.SetScriptingBackend(BuildTargetGroup.iOS, ScriptingImplementation.IL2CPP);
 
         // WebGL：任意静态托管即可运行（启用解压回退，不依赖 Content-Encoding 头）。
-        PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Gzip;
+        // 用 Brotli 而非 Gzip：data 文件 gzip 后 25.8 MiB，超过 Cloudflare Pages 单文件 25 MiB 上限。
+        PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Brotli;
         PlayerSettings.WebGL.decompressionFallback = true;
         PlayerSettings.WebGL.dataCaching = true;
         // 自定义模板：画布铺满窗口、无 Unity 标志与白边，页面样式与原网页一致。

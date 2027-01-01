@@ -313,7 +313,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral0B5ECFF84CE073C4971D637741C560F910E4D128
 IL2CPP_EXTERN_C String_t* _stringLiteral0C5A914480791A7734856E07F45CBA0F4814615E;
 IL2CPP_EXTERN_C String_t* _stringLiteral0C60AA36A6B2838F46210EF21A119FCB9DBBC1E5;
 IL2CPP_EXTERN_C String_t* _stringLiteral0D1F2A5F700DC47A3F58F9EC4CEBF17C1B07E796;
-IL2CPP_EXTERN_C String_t* _stringLiteral0D8E19927A955AB5FFEB4C8D6708065F44925DF6;
 IL2CPP_EXTERN_C String_t* _stringLiteral0DAE1B79F41B1BA6B96CDE9DC1EB1A68047EC9DD;
 IL2CPP_EXTERN_C String_t* _stringLiteral0E31D38B0628482DB505010F0C167B9133D763EC;
 IL2CPP_EXTERN_C String_t* _stringLiteral0EB97240F436002C7BC1FB2AF02383661D804857;
@@ -321,7 +320,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral0EBD646B60E1C3FCE0203770591ED3C3D63537DC
 IL2CPP_EXTERN_C String_t* _stringLiteral0F9F3AB0B295B65AD3C702D66976EDD8854473FC;
 IL2CPP_EXTERN_C String_t* _stringLiteral1057AAF5EE3CDF423CF6BCC588476E559687CDE6;
 IL2CPP_EXTERN_C String_t* _stringLiteral1185B20B02C4CF19B468C1BC3EBF522F5B47F75D;
-IL2CPP_EXTERN_C String_t* _stringLiteral12667BF94ED1B6322D24EA1A76B4B3D528FA8439;
 IL2CPP_EXTERN_C String_t* _stringLiteral141E968DFA16F31657CBF4417B82F7E2969A98EC;
 IL2CPP_EXTERN_C String_t* _stringLiteral14A4CC5B605140DEAB685E691C13C349B23882F3;
 IL2CPP_EXTERN_C String_t* _stringLiteral14D50FB15D3553C45579FC77CBBB19F0DB0D1113;
@@ -335,11 +333,9 @@ IL2CPP_EXTERN_C String_t* _stringLiteral196AFCFF9673753E6DCE6734D66FFF5C8A7A3BAB
 IL2CPP_EXTERN_C String_t* _stringLiteral19F9EFEF6C6FFC5F30DB8119F8426456600BC83F;
 IL2CPP_EXTERN_C String_t* _stringLiteral1A49D02664A3993556AE2D4736202DC080B40083;
 IL2CPP_EXTERN_C String_t* _stringLiteral1A5963D38CE2617279668426C86A130CCC672A97;
-IL2CPP_EXTERN_C String_t* _stringLiteral1AC6F9537C26AE5C0F8DC2AB0C2CD3D29E9AE5E5;
 IL2CPP_EXTERN_C String_t* _stringLiteral1B33FFA980E99B55C1601AA25634C0DB2B1B492C;
 IL2CPP_EXTERN_C String_t* _stringLiteral1BC2D72D274795D4667E3618A3E2FD64AB91E218;
 IL2CPP_EXTERN_C String_t* _stringLiteral1C9C88D585F9F2AC9ED2371E5E69982CD7D342E3;
-IL2CPP_EXTERN_C String_t* _stringLiteral1CF292C7EBFD7438910C5D2A798A6612762FAEE0;
 IL2CPP_EXTERN_C String_t* _stringLiteral1D9B30E4251DAE3381EA49C185A30664640AFDDA;
 IL2CPP_EXTERN_C String_t* _stringLiteral1DC5848184244650E9B3D97D4610533BC9D7ECB3;
 IL2CPP_EXTERN_C String_t* _stringLiteral1DE30FD2D7B69EF72E50A90CFC8FB29B826682CA;
@@ -410,7 +406,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral4602E50E29D28FAED813537B66AE8009B663C884
 IL2CPP_EXTERN_C String_t* _stringLiteral482469C43A8C768C30B9C44D251B242400AFD6AF;
 IL2CPP_EXTERN_C String_t* _stringLiteral48B64519F1BC623A2C286A570E26DC7DAF11715B;
 IL2CPP_EXTERN_C String_t* _stringLiteral48FB4BFE8B0D81A7AE758827F61CE29490686547;
-IL2CPP_EXTERN_C String_t* _stringLiteral4B7075FA2D3F6C19140885AAA6424FC0D7327CE8;
 IL2CPP_EXTERN_C String_t* _stringLiteral4B744E93CBC1E44199485395533580F53A7919CF;
 IL2CPP_EXTERN_C String_t* _stringLiteral4BC40DBDE883A7021B085C26D79C5BB8D905CFF1;
 IL2CPP_EXTERN_C String_t* _stringLiteral4C6F3150B1FD92EAB01FA4CC72B6182673FB8CDA;
@@ -423,13 +418,13 @@ IL2CPP_EXTERN_C String_t* _stringLiteral4F4D7F8696961F7C4C1842267A23F5ACEF87BB61
 IL2CPP_EXTERN_C String_t* _stringLiteral4F566FB5E3DF4276C1252700DD49C6F15B7EC66A;
 IL2CPP_EXTERN_C String_t* _stringLiteral4F90A280CAAF82FF6429264FE0DA6E4429845F59;
 IL2CPP_EXTERN_C String_t* _stringLiteral4F955ADE7B933DFAE5556934C69053D87006E337;
+IL2CPP_EXTERN_C String_t* _stringLiteral50C8D3B87C49B59CD03148CD24CF7990FEC663E6;
 IL2CPP_EXTERN_C String_t* _stringLiteral52519B86C1E7EBBD4123200DD476393099498732;
 IL2CPP_EXTERN_C String_t* _stringLiteral52601DAD3749B34FD28D147469D747FF3D343BC6;
 IL2CPP_EXTERN_C String_t* _stringLiteral5343212E1DB387569BE2CA441C963D49AA3949A8;
 IL2CPP_EXTERN_C String_t* _stringLiteral5377EFB7D3540F7856D33807A13661041629AB2F;
 IL2CPP_EXTERN_C String_t* _stringLiteral5386BAE87EE646A57C2B5B0C13525A642EBB1F01;
 IL2CPP_EXTERN_C String_t* _stringLiteral53C8311E43AB4FEA9B69CD6EDA6AD8448EC15B87;
-IL2CPP_EXTERN_C String_t* _stringLiteral540BC0FD8235010CFF14368218E49A1F0BA6FE71;
 IL2CPP_EXTERN_C String_t* _stringLiteral54F965E390D2D64BCE266780A612C3057EA8D2FB;
 IL2CPP_EXTERN_C String_t* _stringLiteral5545B78735891DF83DE41FCCBD16086439D991DE;
 IL2CPP_EXTERN_C String_t* _stringLiteral55F6FB523009E03A840F104D9F4FCBD108E276CB;
@@ -473,7 +468,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral6A0CFF0A20D1F565C3229B3F2738ED48EB205151
 IL2CPP_EXTERN_C String_t* _stringLiteral6A1A60D09A402886B9E41F1C146512E64298B7EF;
 IL2CPP_EXTERN_C String_t* _stringLiteral6A3F84EEF8A38612E75795773B87E8A45F48DAD5;
 IL2CPP_EXTERN_C String_t* _stringLiteral6A854702C49A72D577EF266B092F569380EADF53;
-IL2CPP_EXTERN_C String_t* _stringLiteral6B120239486643156132474A42DDDB63E0AB79AD;
 IL2CPP_EXTERN_C String_t* _stringLiteral6BB93DAC279E352E69A36078EEA4C70A78C52A9C;
 IL2CPP_EXTERN_C String_t* _stringLiteral6C3C0AE9A0AA4CADCC7912E36E5BAA7CB198BFD7;
 IL2CPP_EXTERN_C String_t* _stringLiteral6C55D443B195A341A9F57DFDD162C8CC4719EE5B;
@@ -486,7 +480,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral7092FF5FF516652D01E9F47CCA3C19BD682832D1
 IL2CPP_EXTERN_C String_t* _stringLiteral70FD6052ABCCF2D377326B0544CE0721F1E3C551;
 IL2CPP_EXTERN_C String_t* _stringLiteral7101C993601CD3EDB5C694A8982090F45F401DB2;
 IL2CPP_EXTERN_C String_t* _stringLiteral72BD3F14AED7CF43935F5763FF9A2678765C07B1;
-IL2CPP_EXTERN_C String_t* _stringLiteral734CCD580023CCD215540E1BD408A0C834C13BD2;
 IL2CPP_EXTERN_C String_t* _stringLiteral735B517F2AD1958AADFA3EAD2DA62EBAEA369C6D;
 IL2CPP_EXTERN_C String_t* _stringLiteral73EF8BB77F35C89918ADA369007A1DE706F1EC4F;
 IL2CPP_EXTERN_C String_t* _stringLiteral73F414F85DC015B5E9879F12064563648B4C2FD5;
@@ -531,7 +524,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral84FF80C533A63EB73F7EE5692BC130CC0F0E485C
 IL2CPP_EXTERN_C String_t* _stringLiteral85286C143DE31D7E75C5557D711955E7477677C2;
 IL2CPP_EXTERN_C String_t* _stringLiteral854DB8DE96DF2B201D6C167450C5E7B0EA85631E;
 IL2CPP_EXTERN_C String_t* _stringLiteral858AEB8F72A9666B4DF7B1A066BDDBE44915E33E;
-IL2CPP_EXTERN_C String_t* _stringLiteral85AEE28FAC5C1B4CECA6B9FFD91457119FCBFFC2;
 IL2CPP_EXTERN_C String_t* _stringLiteral85CFC98CBF566AF153F1F5FCCCCAE2E727591ED5;
 IL2CPP_EXTERN_C String_t* _stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1;
 IL2CPP_EXTERN_C String_t* _stringLiteral86D42DF6D804B343343FD4EA1398D3F2FC5E52BD;
@@ -581,7 +573,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral9F9C9E9B64F62F91E6E83937E2A13774EBF57CF7
 IL2CPP_EXTERN_C String_t* _stringLiteralA065AA5F29C985E3911A91698DCD0B166C4E5431;
 IL2CPP_EXTERN_C String_t* _stringLiteralA08EA5182F4ADB2CAE9CD84D80D25D885B07411E;
 IL2CPP_EXTERN_C String_t* _stringLiteralA1EDB41D4CBD0D7D35D2F3EE95C05B4941C73317;
-IL2CPP_EXTERN_C String_t* _stringLiteralA228DCF6C458F33E99B138832B7B90410A4BD72B;
 IL2CPP_EXTERN_C String_t* _stringLiteralA33A5CAE02B786C2060461DF8C6764B4C05E9423;
 IL2CPP_EXTERN_C String_t* _stringLiteralA35C07E6D5E839C1E0B60392C4ADF4F876D66430;
 IL2CPP_EXTERN_C String_t* _stringLiteralA43F58C4C8B8F52F9682DC152BDF53E635C82C45;
@@ -604,7 +595,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralAEF2DDFC0954FAAEB5E2A778902CF2B5DCA5DEBE
 IL2CPP_EXTERN_C String_t* _stringLiteralAFB3DC3F6BE47698C2C1AA974277814B7D03FC7D;
 IL2CPP_EXTERN_C String_t* _stringLiteralB0140A9AC6C3941CC7EC7E67CD72DEC49B143C4D;
 IL2CPP_EXTERN_C String_t* _stringLiteralB02526E4F2EB86E2E6FB40E442C2B2B5A23418FF;
-IL2CPP_EXTERN_C String_t* _stringLiteralB0272588456AFB1925EF360D91504DBF2262255C;
 IL2CPP_EXTERN_C String_t* _stringLiteralB04C11B29007BBFCCD7F11C7B03A0EF6CF5FF8DF;
 IL2CPP_EXTERN_C String_t* _stringLiteralB074C9CBEF43A64EC4615E78EAC9D65FE292AB48;
 IL2CPP_EXTERN_C String_t* _stringLiteralB1233D4831F8CEB2220D1899A4C798F0EF027A32;
@@ -639,7 +629,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralBC7B78D8635F229ACEB82963E0C3FA3B31FF3A44
 IL2CPP_EXTERN_C String_t* _stringLiteralBD752086AFFA06D6EF142352C035D4B41206AABD;
 IL2CPP_EXTERN_C String_t* _stringLiteralBE825762DF8D3944BEBCECDC25555AE4E7AC07B2;
 IL2CPP_EXTERN_C String_t* _stringLiteralBED194556E8CF1A83C608DA5D946303AFCFB4ECA;
-IL2CPP_EXTERN_C String_t* _stringLiteralBEED0C54E7BDBC6D11034BA38A1825A22C180920;
 IL2CPP_EXTERN_C String_t* _stringLiteralBF55A9078FE7C2B0016E75F8E74B8167A2C40586;
 IL2CPP_EXTERN_C String_t* _stringLiteralBF5BFBF00C67B07044FC19CBB082D467E0B186FA;
 IL2CPP_EXTERN_C String_t* _stringLiteralBF86C9E9E7FE0EF09A2EAE8066CDC31F859254CC;
@@ -649,7 +638,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralC0C8FED230DE89EB859EE6092B8A0CC80113788F
 IL2CPP_EXTERN_C String_t* _stringLiteralC0E2DE04AE40B3B0493F0F846F34B279C6D44FE9;
 IL2CPP_EXTERN_C String_t* _stringLiteralC1254E4A830B3B23F8532E1FB081A13A1E09155C;
 IL2CPP_EXTERN_C String_t* _stringLiteralC1415C5252858914C4675CA72DE4683D9F4BA788;
-IL2CPP_EXTERN_C String_t* _stringLiteralC1DDB678845E5F0CD4296DBA9A7B9A9355005F97;
 IL2CPP_EXTERN_C String_t* _stringLiteralC25DC2BBE6E22A0C98CD0D5F261B6BB23386D8D7;
 IL2CPP_EXTERN_C String_t* _stringLiteralC38AEF10A017A0FC78B9E875E0755AED9A32FCBA;
 IL2CPP_EXTERN_C String_t* _stringLiteralC50038F7EDBE8A11B486672F5369EF7C395A2BFC;
@@ -666,7 +654,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralC860CDF2FBDE7733A1460538A96EABFBD6BC4F14
 IL2CPP_EXTERN_C String_t* _stringLiteralC92A1553EAE0832BF9277128E79CBED0644D1442;
 IL2CPP_EXTERN_C String_t* _stringLiteralCA0D5E3B6B9D3051D5779839517192925B0F2128;
 IL2CPP_EXTERN_C String_t* _stringLiteralCA1CB91A0DDBD65029B717FF563D0C4296273DEC;
-IL2CPP_EXTERN_C String_t* _stringLiteralCA283B58B1EC4A377FCE5BF01979D8C5525C90C7;
 IL2CPP_EXTERN_C String_t* _stringLiteralCB112B72DCD8298F5C47F157437DBC093158AB48;
 IL2CPP_EXTERN_C String_t* _stringLiteralCB1D73EC3A0F440A7F5FEA7FCAB7EBEEEA4650D8;
 IL2CPP_EXTERN_C String_t* _stringLiteralCB3EF304B83790062B2C62DD48D7A6F551806A66;
@@ -710,7 +697,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralE575A9D5520849D08659BD23E3931B2F37526C82
 IL2CPP_EXTERN_C String_t* _stringLiteralE5DC0D414CE7DC334D19FC3CA66D8E4D4272B8CD;
 IL2CPP_EXTERN_C String_t* _stringLiteralE664FC030693BF2A4B36ADA96432E906C65F49CC;
 IL2CPP_EXTERN_C String_t* _stringLiteralE7102B0B8F53E218B7F3F514BD6AA5E37DF52C8E;
-IL2CPP_EXTERN_C String_t* _stringLiteralE7224FFF7BC0F8CC2BE2607C694CF8B69B262AF8;
 IL2CPP_EXTERN_C String_t* _stringLiteralE760F96AC87A04A2A4900F0200B2AB35CBDEF956;
 IL2CPP_EXTERN_C String_t* _stringLiteralE821DC209B7A287BCE7EB0257A5C18081936D90B;
 IL2CPP_EXTERN_C String_t* _stringLiteralE8833654CD2D837B2F50F294BA28F29B5262F9C7;
@@ -31145,9 +31131,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawSettings_mF41CD945A2639E7DD0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral290A3E72118D110B9C184D78CDC0FA7A4D010AB7);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3C28D8B89C389C0B54A16B5E207EADC8F84130FB);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral734CCD580023CCD215540E1BD408A0C834C13BD2);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral85AEE28FAC5C1B4CECA6B9FFD91457119FCBFFC2);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC1DDB678845E5F0CD4296DBA9A7B9A9355005F97);
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
@@ -31157,10 +31140,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawSettings_mF41CD945A2639E7DD0
 	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* V_3 = NULL;
 	SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* V_4 = NULL;
 	double V_5 = 0.0;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B12_0 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B11_0 = NULL;
-	String_t* G_B13_0 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B13_1 = NULL;
 	{
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_0 = __this->___ctx;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = __this->___INK;
@@ -31218,341 +31197,243 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawSettings_mF41CD945A2639E7DD0
 		float L_28 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_27, (30.0))),NULL));
 		NullCheck(L_24);
 		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_24, _stringLiteral290A3E72118D110B9C184D78CDC0FA7A4D010AB7, L_26, L_28, NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (12.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_29 = __this->___ctx;
-		NullCheck(L_29);
-		L_29->___globalAlpha = (0.550000012f);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_29;
+		L_29 = InkGame_setBackBtn_mBA7253E59DB0442E380BDD499E33672CB6B186D9(__this, NULL);
+		V_1 = L_29;
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_30 = __this->___ctx;
-		double L_31 = __this->___M;
-		float L_32 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_31, (96.0))),NULL));
-		double L_33 = __this->___M;
-		float L_34 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_33, (50.0))),NULL));
 		NullCheck(L_30);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_30, _stringLiteral85AEE28FAC5C1B4CECA6B9FFD91457119FCBFFC2, L_32, L_34, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_35 = __this->___ctx;
+		L_30->___lineWidth = (2.0f);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_31 = V_1;
+		NullCheck(L_31);
+		double L_32 = L_31->___x;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_33 = V_1;
+		NullCheck(L_33);
+		double L_34 = L_33->___y;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_35 = V_1;
 		NullCheck(L_35);
-		L_35->___globalAlpha = (1.0f);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_36;
-		L_36 = InkGame_setBackBtn_mBA7253E59DB0442E380BDD499E33672CB6B186D9(__this, NULL);
-		V_1 = L_36;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_37 = __this->___ctx;
+		double L_36 = L_35->___w;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_37 = V_1;
 		NullCheck(L_37);
-		L_37->___lineWidth = (2.0f);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_38 = V_1;
-		NullCheck(L_38);
-		double L_39 = L_38->___x;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_40 = V_1;
-		NullCheck(L_40);
-		double L_41 = L_40->___y;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_42 = V_1;
-		NullCheck(L_42);
-		double L_43 = L_42->___w;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_44 = V_1;
-		NullCheck(L_44);
-		double L_45 = L_44->___h;
-		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_39, L_41, L_43, L_45, (2.0), (3.0), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_46 = __this->___ctx;
-		NullCheck(L_46);
-		L_46->___textAlign = 1;
+		double L_38 = L_37->___h;
+		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_32, L_34, L_36, L_38, (2.0), (3.0), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_39 = __this->___ctx;
+		NullCheck(L_39);
+		L_39->___textAlign = 1;
 		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (16.0), ((int32_t)700), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_47 = __this->___ctx;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_48 = V_1;
-		NullCheck(L_48);
-		double L_49 = L_48->___x;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_50 = V_1;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_40 = __this->___ctx;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_41 = V_1;
+		NullCheck(L_41);
+		double L_42 = L_41->___x;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_43 = V_1;
+		NullCheck(L_43);
+		double L_44 = L_43->___w;
+		float L_45 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_42, ((double)(L_44/(2.0))))),NULL));
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_46 = V_1;
+		NullCheck(L_46);
+		double L_47 = L_46->___y;
+		float L_48 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_47, (26.0))),NULL));
+		NullCheck(L_40);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_40, _stringLiteral3C28D8B89C389C0B54A16B5E207EADC8F84130FB, L_45, L_48, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_49 = __this->___ctx;
+		NullCheck(L_49);
+		InkCanvas_Save_m68486E43ED3668B9028755200F128352489CA6AB(L_49, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_50 = __this->___ctx;
 		NullCheck(L_50);
-		double L_51 = L_50->___w;
-		float L_52 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_49, ((double)(L_51/(2.0))))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_53 = V_1;
-		NullCheck(L_53);
-		double L_54 = L_53->___y;
-		float L_55 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_54, (26.0))),NULL));
-		NullCheck(L_47);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_47, _stringLiteral3C28D8B89C389C0B54A16B5E207EADC8F84130FB, L_52, L_55, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_56 = __this->___ctx;
-		NullCheck(L_56);
-		InkCanvas_Save_m68486E43ED3668B9028755200F128352489CA6AB(L_56, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_57 = __this->___ctx;
-		NullCheck(L_57);
-		InkCanvas_BeginPath_mEC2318329A7E500E940886E229B71C0A5FC76067(L_57, NULL);
+		InkCanvas_BeginPath_mEC2318329A7E500E940886E229B71C0A5FC76067(L_50, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_51 = __this->___ctx;
+		double L_52 = __this->___M;
+		float L_53 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_52, (66.0))),NULL));
+		double L_54 = __this->___W;
+		float L_55 = (il2cpp_codegen_conv<float,double,double,false,false>(L_54,NULL));
+		double L_56 = V_0;
+		float L_57 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_56, (6.0))),NULL));
+		NullCheck(L_51);
+		InkCanvas_Rect_m18DDB197F9EB63DE78B1F69E7F5BA7EB6E86B7CC(L_51, (0.0f), L_53, L_55, L_57, NULL);
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_58 = __this->___ctx;
-		double L_59 = __this->___M;
-		float L_60 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_59, (66.0))),NULL));
-		double L_61 = __this->___W;
-		float L_62 = (il2cpp_codegen_conv<float,double,double,false,false>(L_61,NULL));
-		double L_63 = V_0;
-		float L_64 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_63, (6.0))),NULL));
 		NullCheck(L_58);
-		InkCanvas_Rect_m18DDB197F9EB63DE78B1F69E7F5BA7EB6E86B7CC(L_58, (0.0f), L_60, L_62, L_64, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_65 = __this->___ctx;
-		NullCheck(L_65);
-		InkCanvas_Clip_mB6E5CAC1D804C31BE5CA4EF6C6145BDEBA1B7481(L_65, NULL);
+		InkCanvas_Clip_mB6E5CAC1D804C31BE5CA4EF6C6145BDEBA1B7481(L_58, NULL);
 		V_2 = 0;
-		goto IL_048c;
+		goto IL_0383;
 	}
 
-IL_026b:
+IL_0205:
 	{
-		int32_t L_66 = V_2;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_67;
-		L_67 = InkGame_setRowRect_m44B0C068C17054E4F0B4FBEE87B52E7A0E540AF2(__this, L_66, NULL);
-		V_3 = L_67;
-		List_1_tB8DD00D551031FA46F6D30998B1339DAD7DCCBB6* L_68 = __this->___SETROWS;
-		int32_t L_69 = V_2;
-		NullCheck(L_68);
-		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_70;
-		L_70 = List_1_get_Item_m6347568C021DBA8EC9DB66E0859F064719875C23(L_68, L_69, NULL);
-		V_4 = L_70;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_71 = V_3;
-		NullCheck(L_71);
-		double L_72 = L_71->___y;
-		double L_73 = __this->___H;
-		if ((((double)L_72) > ((double)L_73)))
+		int32_t L_59 = V_2;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_60;
+		L_60 = InkGame_setRowRect_m44B0C068C17054E4F0B4FBEE87B52E7A0E540AF2(__this, L_59, NULL);
+		V_3 = L_60;
+		List_1_tB8DD00D551031FA46F6D30998B1339DAD7DCCBB6* L_61 = __this->___SETROWS;
+		int32_t L_62 = V_2;
+		NullCheck(L_61);
+		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_63;
+		L_63 = List_1_get_Item_m6347568C021DBA8EC9DB66E0859F064719875C23(L_61, L_62, NULL);
+		V_4 = L_63;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_64 = V_3;
+		NullCheck(L_64);
+		double L_65 = L_64->___y;
+		double L_66 = __this->___H;
+		if ((((double)L_65) > ((double)L_66)))
 		{
-			goto IL_0488;
+			goto IL_037f;
 		}
 	}
 	{
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_67 = V_3;
+		NullCheck(L_67);
+		double L_68 = L_67->___y;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_69 = V_3;
+		NullCheck(L_69);
+		double L_70 = L_69->___h;
+		double L_71 = __this->___M;
+		if ((((double)((double)il2cpp_codegen_add(L_68, L_70))) < ((double)((double)il2cpp_codegen_add(L_71, (60.0))))))
+		{
+			goto IL_037f;
+		}
+	}
+	{
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_72 = __this->___ctx;
+		NullCheck(L_72);
+		L_72->___globalAlpha = (0.899999976f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_73 = __this->___ctx;
+		NullCheck(L_73);
+		L_73->___lineWidth = (1.39999998f);
 		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_74 = V_3;
 		NullCheck(L_74);
-		double L_75 = L_74->___y;
+		double L_75 = L_74->___x;
 		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_76 = V_3;
 		NullCheck(L_76);
-		double L_77 = L_76->___h;
-		double L_78 = __this->___M;
-		if ((((double)((double)il2cpp_codegen_add(L_75, L_77))) < ((double)((double)il2cpp_codegen_add(L_78, (60.0))))))
-		{
-			goto IL_0488;
-		}
-	}
-	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_79 = __this->___ctx;
-		NullCheck(L_79);
-		L_79->___globalAlpha = (0.899999976f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_80 = __this->___ctx;
+		double L_77 = L_76->___y;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_78 = V_3;
+		NullCheck(L_78);
+		double L_79 = L_78->___w;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_80 = V_3;
 		NullCheck(L_80);
-		L_80->___lineWidth = (1.39999998f);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_81 = V_3;
-		NullCheck(L_81);
-		double L_82 = L_81->___x;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_83 = V_3;
-		NullCheck(L_83);
-		double L_84 = L_83->___y;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_85 = V_3;
-		NullCheck(L_85);
-		double L_86 = L_85->___w;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_87 = V_3;
-		NullCheck(L_87);
-		double L_88 = L_87->___h;
-		int32_t L_89 = V_2;
-		double L_90 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_89, 7)),NULL));
-		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_82, L_84, L_86, L_88, (1.3999999999999999), L_90, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_91 = __this->___ctx;
-		NullCheck(L_91);
-		L_91->___textAlign = 0;
+		double L_81 = L_80->___h;
+		int32_t L_82 = V_2;
+		double L_83 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_82, 7)),NULL));
+		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_75, L_77, L_79, L_81, (1.3999999999999999), L_83, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_84 = __this->___ctx;
+		NullCheck(L_84);
+		L_84->___textAlign = 0;
 		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (17.0), ((int32_t)700), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_92 = __this->___ctx;
-		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_93 = V_4;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_85 = __this->___ctx;
+		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_86 = V_4;
+		NullCheck(L_86);
+		String_t* L_87 = L_86->___n;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_88 = V_3;
+		NullCheck(L_88);
+		double L_89 = L_88->___x;
+		float L_90 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_89, (14.0))),NULL));
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_91 = V_3;
+		NullCheck(L_91);
+		double L_92 = L_91->___y;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_93 = V_3;
 		NullCheck(L_93);
-		String_t* L_94 = L_93->___n;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_95 = V_3;
-		NullCheck(L_95);
-		double L_96 = L_95->___x;
-		float L_97 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_96, (14.0))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_98 = V_3;
+		double L_94 = L_93->___h;
+		float L_95 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_92, ((double)(L_94/(2.0))))), (6.0))),NULL));
+		NullCheck(L_85);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_85, L_87, L_90, L_95, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_96 = __this->___ctx;
+		NullCheck(L_96);
+		L_96->___textAlign = 2;
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (17.0), ((int32_t)700), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_97 = __this->___ctx;
+		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_98 = V_4;
 		NullCheck(L_98);
-		double L_99 = L_98->___y;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_100 = V_3;
-		NullCheck(L_100);
-		double L_101 = L_100->___h;
-		float L_102 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_99, ((double)(L_101/(2.0))))), (6.0))),NULL));
-		NullCheck(L_92);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_92, L_94, L_97, L_102, NULL);
-		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_103 = V_4;
+		Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* L_99 = L_98->___get;
+		NullCheck(L_99);
+		String_t* L_100;
+		L_100 = Func_1_Invoke_m731CAFD8102845345E28040B091301A1B469C9DE_inline(L_99, NULL);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_101 = V_3;
+		NullCheck(L_101);
+		double L_102 = L_101->___x;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_103 = V_3;
 		NullCheck(L_103);
-		String_t* L_104 = L_103->___d;
-		if (!L_104)
-		{
-			goto IL_0407;
-		}
-	}
-	{
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (11.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_105 = __this->___ctx;
-		NullCheck(L_105);
-		L_105->___globalAlpha = (0.5f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_106 = __this->___ctx;
-		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_107 = V_4;
-		NullCheck(L_107);
-		String_t* L_108 = L_107->___d;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_109 = V_3;
-		NullCheck(L_109);
-		double L_110 = L_109->___x;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_111 = __this->___ctx;
-		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_112 = V_4;
-		NullCheck(L_112);
-		String_t* L_113 = L_112->___n;
-		NullCheck(L_111);
-		float L_114;
-		L_114 = InkCanvas_MeasureText_m860F4D62F825526511859183B6670F7B824DAB0D(L_111, L_113, NULL);
-		double L_115 = (il2cpp_codegen_conv<double,float,float,false,false>(L_114,NULL));
-		float L_116 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_110, (14.0))), L_115)), (70.0))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_117 = V_3;
-		NullCheck(L_117);
-		double L_118 = L_117->___y;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_119 = V_3;
-		NullCheck(L_119);
-		double L_120 = L_119->___h;
-		float L_121 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_118, ((double)(L_120/(2.0))))), (6.0))),NULL));
+		double L_104 = L_103->___w;
+		float L_105 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_add(L_102, L_104)), (16.0))),NULL));
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_106 = V_3;
 		NullCheck(L_106);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_106, L_108, L_116, L_121, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_122 = __this->___ctx;
-		NullCheck(L_122);
-		L_122->___globalAlpha = (0.899999976f);
+		double L_107 = L_106->___y;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_108 = V_3;
+		NullCheck(L_108);
+		double L_109 = L_108->___h;
+		float L_110 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_107, ((double)(L_109/(2.0))))), (6.0))),NULL));
+		NullCheck(L_97);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_97, L_100, L_105, L_110, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_111 = __this->___ctx;
+		NullCheck(L_111);
+		L_111->___globalAlpha = (1.0f);
 	}
 
-IL_0407:
+IL_037f:
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_123 = __this->___ctx;
+		int32_t L_112 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_112, 1));
+	}
+
+IL_0383:
+	{
+		int32_t L_113 = V_2;
+		List_1_tB8DD00D551031FA46F6D30998B1339DAD7DCCBB6* L_114 = __this->___SETROWS;
+		NullCheck(L_114);
+		int32_t L_115;
+		L_115 = List_1_get_Count_m11FA6B5B2FDF5FE4A12F3ED8B9234E51F16F6BEE_inline(L_114, NULL);
+		if ((((int32_t)L_113) < ((int32_t)L_115)))
+		{
+			goto IL_0205;
+		}
+	}
+	{
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_116 = __this->___ctx;
+		NullCheck(L_116);
+		InkCanvas_Restore_m5289C179C571B31582C538D4B3B2F2BAF9A7B479(L_116, NULL);
+		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_117 = __this->___view;
+		NullCheck(L_117);
+		double L_118 = L_117->___max;
+		if ((!(((double)L_118) > ((double)(0.0)))))
+		{
+			goto IL_0452;
+		}
+	}
+	{
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_119 = __this->___ctx;
+		NullCheck(L_119);
+		L_119->___globalAlpha = (0.300000012f);
+		double L_120 = V_0;
+		double L_121 = V_0;
+		double L_122 = V_0;
+		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_123 = __this->___view;
 		NullCheck(L_123);
-		L_123->___textAlign = 2;
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (17.0), ((int32_t)700), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_124 = __this->___ctx;
-		SetRow_t8CBFB06E4E91C623FDA4E848E7D6192988E1CCD8* L_125 = V_4;
-		NullCheck(L_125);
-		Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* L_126 = L_125->___get;
-		NullCheck(L_126);
-		String_t* L_127;
-		L_127 = Func_1_Invoke_m731CAFD8102845345E28040B091301A1B469C9DE_inline(L_126, NULL);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_128 = V_3;
-		NullCheck(L_128);
-		double L_129 = L_128->___x;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_130 = V_3;
-		NullCheck(L_130);
-		double L_131 = L_130->___w;
-		float L_132 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_add(L_129, L_131)), (16.0))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_133 = V_3;
+		double L_124 = L_123->___max;
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_125;
+		L_125 = Math_Max_m7BAC743E1752A51F258BB82DEBDD13E7C6D3ED26((30.0), ((double)(((double)il2cpp_codegen_multiply(L_120, L_121))/((double)il2cpp_codegen_add(L_122, L_124)))), NULL);
+		V_5 = L_125;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_126 = __this->___ctx;
+		double L_127 = __this->___W;
+		double L_128 = __this->___M;
+		float L_129 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_subtract(L_127, L_128)), (2.0))),NULL));
+		double L_130 = __this->___M;
+		double L_131 = V_0;
+		double L_132 = V_5;
+		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_133 = __this->___view;
 		NullCheck(L_133);
 		double L_134 = L_133->___y;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_135 = V_3;
+		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_135 = __this->___view;
 		NullCheck(L_135);
-		double L_136 = L_135->___h;
-		float L_137 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_134, ((double)(L_136/(2.0))))), (6.0))),NULL));
-		NullCheck(L_124);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_124, L_127, L_132, L_137, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_138 = __this->___ctx;
-		NullCheck(L_138);
-		L_138->___globalAlpha = (1.0f);
+		double L_136 = L_135->___max;
+		float L_137 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_130, (70.0))), ((double)il2cpp_codegen_multiply(((double)il2cpp_codegen_subtract(L_131, L_132)), ((double)(L_134/L_136)))))),NULL));
+		double L_138 = V_5;
+		float L_139 = (il2cpp_codegen_conv<float,double,double,false,false>(L_138,NULL));
+		NullCheck(L_126);
+		InkCanvas_FillRect_mC140C1AFFBBA48722FF615E6712E8CF542F95698(L_126, L_129, L_137, (3.0f), L_139, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_140 = __this->___ctx;
+		NullCheck(L_140);
+		L_140->___globalAlpha = (1.0f);
 	}
 
-IL_0488:
+IL_0452:
 	{
-		int32_t L_139 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_139, 1));
-	}
-
-IL_048c:
-	{
-		int32_t L_140 = V_2;
-		List_1_tB8DD00D551031FA46F6D30998B1339DAD7DCCBB6* L_141 = __this->___SETROWS;
-		NullCheck(L_141);
-		int32_t L_142;
-		L_142 = List_1_get_Count_m11FA6B5B2FDF5FE4A12F3ED8B9234E51F16F6BEE_inline(L_141, NULL);
-		if ((((int32_t)L_140) < ((int32_t)L_142)))
-		{
-			goto IL_026b;
-		}
-	}
-	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_143 = __this->___ctx;
-		NullCheck(L_143);
-		InkCanvas_Restore_m5289C179C571B31582C538D4B3B2F2BAF9A7B479(L_143, NULL);
-		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_144 = __this->___view;
-		NullCheck(L_144);
-		double L_145 = L_144->___max;
-		if ((!(((double)L_145) > ((double)(0.0)))))
-		{
-			goto IL_055b;
-		}
-	}
-	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_146 = __this->___ctx;
-		NullCheck(L_146);
-		L_146->___globalAlpha = (0.300000012f);
-		double L_147 = V_0;
-		double L_148 = V_0;
-		double L_149 = V_0;
-		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_150 = __this->___view;
-		NullCheck(L_150);
-		double L_151 = L_150->___max;
-		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		double L_152;
-		L_152 = Math_Max_m7BAC743E1752A51F258BB82DEBDD13E7C6D3ED26((30.0), ((double)(((double)il2cpp_codegen_multiply(L_147, L_148))/((double)il2cpp_codegen_add(L_149, L_151)))), NULL);
-		V_5 = L_152;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_153 = __this->___ctx;
-		double L_154 = __this->___W;
-		double L_155 = __this->___M;
-		float L_156 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_subtract(L_154, L_155)), (2.0))),NULL));
-		double L_157 = __this->___M;
-		double L_158 = V_0;
-		double L_159 = V_5;
-		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_160 = __this->___view;
-		NullCheck(L_160);
-		double L_161 = L_160->___y;
-		View_t526E49046922A2DE1088CDD003238D91F8D37F2A* L_162 = __this->___view;
-		NullCheck(L_162);
-		double L_163 = L_162->___max;
-		float L_164 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_157, (70.0))), ((double)il2cpp_codegen_multiply(((double)il2cpp_codegen_subtract(L_158, L_159)), ((double)(L_161/L_163)))))),NULL));
-		double L_165 = V_5;
-		float L_166 = (il2cpp_codegen_conv<float,double,double,false,false>(L_165,NULL));
-		NullCheck(L_153);
-		InkCanvas_FillRect_mC140C1AFFBBA48722FF615E6712E8CF542F95698(L_153, L_156, L_164, (3.0f), L_166, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_167 = __this->___ctx;
-		NullCheck(L_167);
-		L_167->___globalAlpha = (1.0f);
-	}
-
-IL_055b:
-	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_168 = __this->___ctx;
-		NullCheck(L_168);
-		L_168->___textAlign = 1;
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (12.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_169 = __this->___ctx;
-		NullCheck(L_169);
-		L_169->___globalAlpha = (0.449999988f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_170 = __this->___ctx;
-		bool L_171 = __this->___touchMode;
-		if (L_171)
-		{
-			G_B12_0 = L_170;
-			goto IL_05a0;
-		}
-		G_B11_0 = L_170;
-	}
-	{
-		G_B13_0 = _stringLiteralC1DDB678845E5F0CD4296DBA9A7B9A9355005F97;
-		G_B13_1 = G_B11_0;
-		goto IL_05a5;
-	}
-
-IL_05a0:
-	{
-		G_B13_0 = _stringLiteral734CCD580023CCD215540E1BD408A0C834C13BD2;
-		G_B13_1 = G_B12_0;
-	}
-
-IL_05a5:
-	{
-		double L_172 = __this->___W;
-		float L_173 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_172/(2.0))),NULL));
-		double L_174 = __this->___H;
-		float L_175 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_174, (12.0))),NULL));
-		NullCheck(G_B13_1);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B13_1, G_B13_0, L_173, L_175, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_176 = __this->___ctx;
-		NullCheck(L_176);
-		L_176->___globalAlpha = (1.0f);
 		return;
 	}
 }
@@ -32104,9 +31985,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawLog_mE9E2801262D1F92C791B484
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1CF292C7EBFD7438910C5D2A798A6612762FAEE0);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3C28D8B89C389C0B54A16B5E207EADC8F84130FB);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCA283B58B1EC4A377FCE5BF01979D8C5525C90C7);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralED08DB473DB23BC6DC96EFC594FD5C26893181C8);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -32123,10 +32002,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawLog_mE9E2801262D1F92C791B484
 	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B7_0 = NULL;
 	float G_B9_0 = 0.0f;
 	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B9_1 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B17_0 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B16_0 = NULL;
-	String_t* G_B18_0 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B18_1 = NULL;
 	{
 		List_1_tDEFFCE086BAFCD50EA32A05FC8CB991A20C1AF4E* L_0;
 		L_0 = InkGame_logLayout_m9217CB7A52C7D04C12740C197CDADFF69320A59E(__this, NULL);
@@ -32450,45 +32325,6 @@ IL_035f:
 
 IL_040e:
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_126 = __this->___ctx;
-		NullCheck(L_126);
-		L_126->___textAlign = 1;
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (12.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_127 = __this->___ctx;
-		NullCheck(L_127);
-		L_127->___globalAlpha = (0.449999988f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_128 = __this->___ctx;
-		bool L_129 = __this->___touchMode;
-		if (L_129)
-		{
-			G_B17_0 = L_128;
-			goto IL_0453;
-		}
-		G_B16_0 = L_128;
-	}
-	{
-		G_B18_0 = _stringLiteral1CF292C7EBFD7438910C5D2A798A6612762FAEE0;
-		G_B18_1 = G_B16_0;
-		goto IL_0458;
-	}
-
-IL_0453:
-	{
-		G_B18_0 = _stringLiteralCA283B58B1EC4A377FCE5BF01979D8C5525C90C7;
-		G_B18_1 = G_B17_0;
-	}
-
-IL_0458:
-	{
-		double L_130 = __this->___W;
-		float L_131 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_130/(2.0))),NULL));
-		double L_132 = __this->___H;
-		float L_133 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_132, (10.0))),NULL));
-		NullCheck(G_B18_1);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B18_1, G_B18_0, L_131, L_133, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_134 = __this->___ctx;
-		NullCheck(L_134);
-		L_134->___globalAlpha = (1.0f);
 		return;
 	}
 }
@@ -34539,28 +34375,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawMenu_m98E1108992ADF0070614F4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0D8E19927A955AB5FFEB4C8D6708065F44925DF6);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2BDC61C5453E5C40FF804A7F1CFF6607888A19B6);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3A151884A434FE8E63E2ABEB60FBD94B04690C4E);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4B7075FA2D3F6C19140885AAA6424FC0D7327CE8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral50C8D3B87C49B59CD03148CD24CF7990FEC663E6);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5386BAE87EE646A57C2B5B0C13525A642EBB1F01);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral540BC0FD8235010CFF14368218E49A1F0BA6FE71);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5D52F5774B3A4F2D746121366BB3C1351E903792);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5E9438E27A3DA265749CC6C2EB5BF719EDE58069);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A3F84EEF8A38612E75795773B87E8A45F48DAD5);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7A5B38BD436C36968B90F65A8E1939B647F8AD19);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8D8E88B98C61703750BD5B6BF7E9C02CAC6A8504);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8F07D4DA5B9DA5126B48C1EBA9653B2F34D90681);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral915712D80C31F23071574EE622827C9DAD5F82C2);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral925F662FE66CF3FEA4AF5046ED3541491EA9C57A);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA228DCF6C458F33E99B138832B7B90410A4BD72B);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB0272588456AFB1925EF360D91504DBF2262255C);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBFEA98CB5543D6C16C1EC5699FB1528B75970264);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC0E2DE04AE40B3B0493F0F846F34B279C6D44FE9);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCA0D5E3B6B9D3051D5779839517192925B0F2128);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCCB7505A96E9AEEE0F5A4B822A033DD610C15365);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE7224FFF7BC0F8CC2BE2607C694CF8B69B262AF8);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralED08DB473DB23BC6DC96EFC594FD5C26893181C8);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -34572,11 +34402,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawMenu_m98E1108992ADF0070614F4
 	double V_3 = 0.0;
 	double V_4 = 0.0;
 	double V_5 = 0.0;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_6 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* V_7 = NULL;
-	int32_t V_8 = 0;
-	double V_9 = 0.0;
-	double V_10 = 0.0;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* V_6 = NULL;
+	double V_7 = 0.0;
+	double V_8 = 0.0;
 	double G_B3_0 = 0.0;
 	double G_B6_0 = 0.0;
 	int32_t G_B9_0 = 0;
@@ -34584,52 +34412,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawMenu_m98E1108992ADF0070614F4
 	double G_B10_0 = 0.0;
 	double G_B12_0 = 0.0;
 	double G_B12_1 = 0.0;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B18_0 = NULL;
-	double G_B26_0 = 0.0;
-	double G_B29_0 = 0.0;
-	int32_t G_B31_0 = 0;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B31_1 = NULL;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B31_2 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B31_3 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B31_4 = NULL;
-	int32_t G_B30_0 = 0;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B30_1 = NULL;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B30_2 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B30_3 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B30_4 = NULL;
-	String_t* G_B32_0 = NULL;
-	int32_t G_B32_1 = 0;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B32_2 = NULL;
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B32_3 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B32_4 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B32_5 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B35_0 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B35_1 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B34_0 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B34_1 = NULL;
-	String_t* G_B36_0 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B36_1 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B36_2 = NULL;
-	String_t* G_B38_0 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B38_1 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B38_2 = NULL;
+	double G_B19_0 = 0.0;
+	double G_B22_0 = 0.0;
+	int32_t G_B24_0 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B24_1 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B24_2 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B24_3 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B24_4 = NULL;
+	int32_t G_B23_0 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B23_1 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B23_2 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B23_3 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B23_4 = NULL;
+	String_t* G_B25_0 = NULL;
+	int32_t G_B25_1 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B25_2 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B25_3 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B25_4 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B25_5 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B28_0 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B28_1 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B27_0 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B27_1 = NULL;
+	String_t* G_B29_0 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B29_1 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B29_2 = NULL;
+	String_t* G_B31_0 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B31_1 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B31_2 = NULL;
+	String_t* G_B30_0 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B30_1 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B30_2 = NULL;
+	double G_B32_0 = 0.0;
+	String_t* G_B32_1 = NULL;
+	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B32_2 = NULL;
+	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B32_3 = NULL;
 	String_t* G_B37_0 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B37_1 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B37_2 = NULL;
-	double G_B39_0 = 0.0;
-	String_t* G_B39_1 = NULL;
-	RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* G_B39_2 = NULL;
-	Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* G_B39_3 = NULL;
-	String_t* G_B44_0 = NULL;
-	String_t* G_B44_1 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B44_2 = NULL;
-	String_t* G_B43_0 = NULL;
-	String_t* G_B43_1 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B43_2 = NULL;
-	String_t* G_B45_0 = NULL;
-	String_t* G_B45_1 = NULL;
-	String_t* G_B45_2 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B45_3 = NULL;
+	String_t* G_B37_1 = NULL;
+	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B37_2 = NULL;
+	String_t* G_B36_0 = NULL;
+	String_t* G_B36_1 = NULL;
+	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B36_2 = NULL;
+	String_t* G_B38_0 = NULL;
+	String_t* G_B38_1 = NULL;
+	String_t* G_B38_2 = NULL;
+	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B38_3 = NULL;
 	{
 		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_0;
 		L_0 = InkGame_menuBtns_m9BFDDDE70F0459380796391531C0E242C4A09F13(__this, NULL);
@@ -34808,474 +34635,385 @@ IL_0204:
 		double L_52 = __this->___W;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_53;
-		L_53 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((21.0), ((double)(L_52/(23.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_53, ((int32_t)700), NULL);
+		L_53 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((15.0), ((double)(L_52/(34.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_53, ((int32_t)500), NULL);
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_54 = __this->___ctx;
 		NullCheck(L_54);
-		L_54->___globalAlpha = (0.819999993f);
+		L_54->___globalAlpha = (0.620000005f);
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_55 = __this->___ctx;
 		double L_56 = V_2;
 		float L_57 = (il2cpp_codegen_conv<float,double,double,false,false>(L_56,NULL));
 		double L_58 = V_3;
-		float L_59 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_58, (58.0))),NULL));
+		float L_59 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_58, (56.0))),NULL));
 		NullCheck(L_55);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_55, _stringLiteral3A151884A434FE8E63E2ABEB60FBD94B04690C4E, L_57, L_59, NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (13.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_60 = __this->___ctx;
-		NullCheck(L_60);
-		L_60->___globalAlpha = (0.5f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_61 = __this->___ctx;
-		double L_62 = V_2;
-		float L_63 = (il2cpp_codegen_conv<float,double,double,false,false>(L_62,NULL));
-		double L_64 = V_3;
-		float L_65 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_64, (80.0))),NULL));
-		NullCheck(L_61);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_61, _stringLiteral5E9438E27A3DA265749CC6C2EB5BF719EDE58069, L_63, L_65, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_66 = __this->___ctx;
-		NullCheck(L_66);
-		L_66->___globalAlpha = (0.620000005f);
-		double L_67 = __this->___W;
-		double L_68;
-		L_68 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((14.0), ((double)(L_67/(30.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_68, ((int32_t)500), NULL);
-		bool L_69 = __this->___touchMode;
-		if (L_69)
-		{
-			goto IL_02fe;
-		}
-	}
-	{
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_70 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_71 = L_70;
-		NullCheck(L_71);
-		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral540BC0FD8235010CFF14368218E49A1F0BA6FE71);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_72 = L_71;
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_55, _stringLiteral50C8D3B87C49B59CD03148CD24CF7990FEC663E6, L_57, L_59, NULL);
+		double L_60 = __this->___W;
+		double L_61;
+		L_61 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((21.0), ((double)(L_60/(23.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_61, ((int32_t)700), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_62 = __this->___ctx;
+		NullCheck(L_62);
+		L_62->___globalAlpha = (0.819999993f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_63 = __this->___ctx;
+		double L_64 = V_2;
+		float L_65 = (il2cpp_codegen_conv<float,double,double,false,false>(L_64,NULL));
+		double L_66 = V_3;
+		float L_67 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_66, (88.0))),NULL));
+		NullCheck(L_63);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_63, _stringLiteral3A151884A434FE8E63E2ABEB60FBD94B04690C4E, L_65, L_67, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_68 = __this->___ctx;
+		NullCheck(L_68);
+		L_68->___globalAlpha = (1.0f);
+		double L_69 = __this->___W;
+		double L_70 = __this->___M;
+		double L_71 = __this->___M;
+		InkGame_drawSeal_mF44ACAA812D30457BC1ED3449295BF29EA7FFCE6(__this, ((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_subtract(L_69, L_70)), (34.0))), ((double)il2cpp_codegen_add(L_71, (40.0))), (54.0), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_72 = __this->___ctx;
 		NullCheck(L_72);
-		(L_72)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteralA228DCF6C458F33E99B138832B7B90410A4BD72B);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_73 = L_72;
-		NullCheck(L_73);
-		(L_73)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral4B7075FA2D3F6C19140885AAA6424FC0D7327CE8);
-		G_B18_0 = L_73;
-		goto IL_031c;
+		L_72->___textAlign = 1;
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_73 = (Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C*)il2cpp_codegen_object_new(Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C_il2cpp_TypeInfo_var);
+		Action_4__ctor_mE7296397BFB89D1ECFA4593B477D022F75190DC6(L_73, __this, (intptr_t)((void*)InkGame_U3CdrawMenuU3Eb__276_0_mF4E1A94619CF9ABA18156D32DF49D012F79907B4_RuntimeMethod_var), NULL);
+		V_6 = L_73;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_74 = V_0;
+		NullCheck(L_74);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_75 = L_74->___cont;
+		if (!L_75)
+		{
+			goto IL_03f4;
+		}
 	}
-
-IL_02fe:
 	{
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_74 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_75 = L_74;
-		NullCheck(L_75);
-		(L_75)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteralE7224FFF7BC0F8CC2BE2607C694CF8B69B262AF8);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_76 = L_75;
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_76 = __this->___saveInfo;
 		NullCheck(L_76);
-		(L_76)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteralB0272588456AFB1925EF360D91504DBF2262255C);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_77 = L_76;
-		NullCheck(L_77);
-		(L_77)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral0D8E19927A955AB5FFEB4C8D6708065F44925DF6);
-		G_B18_0 = L_77;
-	}
-
-IL_031c:
-	{
-		V_6 = G_B18_0;
-		double L_78 = __this->___H;
-		bool L_79 = V_1;
-		if (!((int32_t)(((((double)L_78) > ((double)(520.0)))? 1 : 0)|(int32_t)L_79)))
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_77;
+		L_77 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_76, _stringLiteral5D52F5774B3A4F2D746121366BB3C1351E903792, NULL);
+		if (L_77)
 		{
-			goto IL_036b;
+			goto IL_033a;
 		}
 	}
 	{
-		V_8 = 0;
-		goto IL_0363;
+		G_B19_0 = (1.0);
+		goto IL_0358;
 	}
 
-IL_0338:
+IL_033a:
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_80 = __this->___ctx;
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_81 = V_6;
-		int32_t L_82 = V_8;
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_78 = __this->___saveInfo;
+		NullCheck(L_78);
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_79;
+		L_79 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_78, _stringLiteral5D52F5774B3A4F2D746121366BB3C1351E903792, NULL);
+		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_80;
+		L_80 = InkGame_OrNum_m3826791142AFC278A77A9817F1343E83B9BF78CE(L_79, (1.0), NULL);
+		G_B19_0 = L_80;
+	}
+
+IL_0358:
+	{
+		V_7 = G_B19_0;
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_81 = __this->___saveInfo;
 		NullCheck(L_81);
-		int32_t L_83 = L_82;
-		String_t* L_84 = (L_81)->GetAt(static_cast<il2cpp_array_size_t>(L_83));
-		double L_85 = V_2;
-		float L_86 = (il2cpp_codegen_conv<float,double,double,false,false>(L_85,NULL));
-		double L_87 = V_3;
-		int32_t L_88 = V_8;
-		double L_89 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_88, ((int32_t)21))),NULL));
-		float L_90 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_87, (108.0))), L_89)),NULL));
-		NullCheck(L_80);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_80, L_84, L_86, L_90, NULL);
-		int32_t L_91 = V_8;
-		V_8 = ((int32_t)il2cpp_codegen_add(L_91, 1));
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_82;
+		L_82 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_81, _stringLiteralC0E2DE04AE40B3B0493F0F846F34B279C6D44FE9, NULL);
+		if (L_82)
+		{
+			goto IL_0377;
+		}
+	}
+	{
+		G_B22_0 = (0.0);
+		goto IL_0395;
 	}
 
-IL_0363:
+IL_0377:
 	{
-		int32_t L_92 = V_8;
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_93 = V_6;
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_83 = __this->___saveInfo;
+		NullCheck(L_83);
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_84;
+		L_84 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_83, _stringLiteralC0E2DE04AE40B3B0493F0F846F34B279C6D44FE9, NULL);
+		NullCheck(L_84);
+		double L_85;
+		L_85 = JVal_NumOr_m7CC1B30C2931B6A911A72C9E19889BAC8157F9FA(L_84, (0.0), NULL);
+		G_B22_0 = L_85;
+	}
+
+IL_0395:
+	{
+		V_8 = G_B22_0;
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_86 = V_6;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_87 = V_0;
+		NullCheck(L_87);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_88 = L_87->___cont;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_89 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_90 = L_89;
+		bool L_91 = __this->___touchMode;
+		if (L_91)
+		{
+			G_B24_0 = 0;
+			G_B24_1 = L_90;
+			G_B24_2 = L_90;
+			G_B24_3 = L_88;
+			G_B24_4 = L_86;
+			goto IL_03b6;
+		}
+		G_B23_0 = 0;
+		G_B23_1 = L_90;
+		G_B23_2 = L_90;
+		G_B23_3 = L_88;
+		G_B23_4 = L_86;
+	}
+	{
+		G_B25_0 = _stringLiteralCA0D5E3B6B9D3051D5779839517192925B0F2128;
+		G_B25_1 = G_B23_0;
+		G_B25_2 = G_B23_1;
+		G_B25_3 = G_B23_2;
+		G_B25_4 = G_B23_3;
+		G_B25_5 = G_B23_4;
+		goto IL_03bb;
+	}
+
+IL_03b6:
+	{
+		G_B25_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B25_1 = G_B24_0;
+		G_B25_2 = G_B24_1;
+		G_B25_3 = G_B24_2;
+		G_B25_4 = G_B24_3;
+		G_B25_5 = G_B24_4;
+	}
+
+IL_03bb:
+	{
+		NullCheck(G_B25_2);
+		(G_B25_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B25_1), (String_t*)G_B25_0);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_92 = G_B25_3;
+		NullCheck(L_92);
+		(L_92)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral6A3F84EEF8A38612E75795773B87E8A45F48DAD5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_93 = L_92;
+		double L_94 = V_7;
+		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		String_t* L_95;
+		L_95 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_94, NULL);
 		NullCheck(L_93);
-		int32_t L_94 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_93)->max_length),NULL));
-		if ((((int32_t)L_92) < ((int32_t)L_94)))
-		{
-			goto IL_0338;
-		}
+		(L_93)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_95);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_96 = L_93;
+		NullCheck(L_96);
+		(L_96)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral8F07D4DA5B9DA5126B48C1EBA9653B2F34D90681);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_97 = L_96;
+		double L_98 = V_8;
+		String_t* L_99;
+		L_99 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_98, NULL);
+		NullCheck(L_97);
+		(L_97)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_99);
+		String_t* L_100;
+		L_100 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_97, NULL);
+		NullCheck(G_B25_5);
+		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(G_B25_5, G_B25_4, L_100, (0.94999999999999996), (bool)1, NULL);
 	}
 
-IL_036b:
+IL_03f4:
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_95 = __this->___ctx;
-		NullCheck(L_95);
-		L_95->___globalAlpha = (1.0f);
-		double L_96 = __this->___W;
-		double L_97 = __this->___M;
-		double L_98 = __this->___M;
-		InkGame_drawSeal_mF44ACAA812D30457BC1ED3449295BF29EA7FFCE6(__this, ((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_subtract(L_96, L_97)), (34.0))), ((double)il2cpp_codegen_add(L_98, (40.0))), (54.0), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_99 = __this->___ctx;
-		NullCheck(L_99);
-		L_99->___textAlign = 1;
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_100 = (Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C*)il2cpp_codegen_object_new(Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C_il2cpp_TypeInfo_var);
-		Action_4__ctor_mE7296397BFB89D1ECFA4593B477D022F75190DC6(L_100, __this, (intptr_t)((void*)InkGame_U3CdrawMenuU3Eb__276_0_mF4E1A94619CF9ABA18156D32DF49D012F79907B4_RuntimeMethod_var), NULL);
-		V_7 = L_100;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_101 = V_0;
-		NullCheck(L_101);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_102 = L_101->___cont;
-		if (!L_102)
-		{
-			goto IL_04ad;
-		}
-	}
-	{
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_103 = __this->___saveInfo;
-		NullCheck(L_103);
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_104;
-		L_104 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_103, _stringLiteral5D52F5774B3A4F2D746121366BB3C1351E903792, NULL);
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_101 = V_6;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_102 = V_0;
+		NullCheck(L_102);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_103 = L_102->___start;
+		bool L_104 = __this->___touchMode;
 		if (L_104)
 		{
-			goto IL_03f3;
+			G_B28_0 = L_103;
+			G_B28_1 = L_101;
+			goto IL_040b;
 		}
+		G_B27_0 = L_103;
+		G_B27_1 = L_101;
 	}
 	{
-		G_B26_0 = (1.0);
-		goto IL_0411;
-	}
-
-IL_03f3:
-	{
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_105 = __this->___saveInfo;
-		NullCheck(L_105);
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_106;
-		L_106 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_105, _stringLiteral5D52F5774B3A4F2D746121366BB3C1351E903792, NULL);
-		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		double L_107;
-		L_107 = InkGame_OrNum_m3826791142AFC278A77A9817F1343E83B9BF78CE(L_106, (1.0), NULL);
-		G_B26_0 = L_107;
+		G_B29_0 = _stringLiteral925F662FE66CF3FEA4AF5046ED3541491EA9C57A;
+		G_B29_1 = G_B27_0;
+		G_B29_2 = G_B27_1;
+		goto IL_0410;
 	}
 
-IL_0411:
+IL_040b:
 	{
-		V_9 = G_B26_0;
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_108 = __this->___saveInfo;
-		NullCheck(L_108);
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_109;
-		L_109 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_108, _stringLiteralC0E2DE04AE40B3B0493F0F846F34B279C6D44FE9, NULL);
+		G_B29_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B29_1 = G_B28_0;
+		G_B29_2 = G_B28_1;
+	}
+
+IL_0410:
+	{
+		String_t* L_105;
+		L_105 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B29_0, _stringLiteralCCB7505A96E9AEEE0F5A4B822A033DD610C15365, NULL);
+		NullCheck(G_B29_2);
+		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(G_B29_2, G_B29_1, L_105, (0.90000000000000002), (bool)1, NULL);
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_106 = V_6;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_107 = V_0;
+		NullCheck(L_107);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_108 = L_107->___exp;
+		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_109 = __this->___saveInfo;
 		if (L_109)
 		{
-			goto IL_0430;
+			G_B31_0 = _stringLiteral7A5B38BD436C36968B90F65A8E1939B647F8AD19;
+			G_B31_1 = L_108;
+			G_B31_2 = L_106;
+			goto IL_0449;
 		}
+		G_B30_0 = _stringLiteral7A5B38BD436C36968B90F65A8E1939B647F8AD19;
+		G_B30_1 = L_108;
+		G_B30_2 = L_106;
 	}
 	{
-		G_B29_0 = (0.0);
-		goto IL_044e;
-	}
-
-IL_0430:
-	{
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_110 = __this->___saveInfo;
-		NullCheck(L_110);
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_111;
-		L_111 = JVal_Get_mE467FC704A2741AD528EC566449BBC44AD805736(L_110, _stringLiteralC0E2DE04AE40B3B0493F0F846F34B279C6D44FE9, NULL);
-		NullCheck(L_111);
-		double L_112;
-		L_112 = JVal_NumOr_m7CC1B30C2931B6A911A72C9E19889BAC8157F9FA(L_111, (0.0), NULL);
-		G_B29_0 = L_112;
-	}
-
-IL_044e:
-	{
-		V_10 = G_B29_0;
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_113 = V_7;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_114 = V_0;
-		NullCheck(L_114);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_115 = L_114->___cont;
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_116 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_117 = L_116;
-		bool L_118 = __this->___touchMode;
-		if (L_118)
-		{
-			G_B31_0 = 0;
-			G_B31_1 = L_117;
-			G_B31_2 = L_117;
-			G_B31_3 = L_115;
-			G_B31_4 = L_113;
-			goto IL_046f;
-		}
-		G_B30_0 = 0;
-		G_B30_1 = L_117;
-		G_B30_2 = L_117;
-		G_B30_3 = L_115;
-		G_B30_4 = L_113;
-	}
-	{
-		G_B32_0 = _stringLiteralCA0D5E3B6B9D3051D5779839517192925B0F2128;
+		G_B32_0 = (0.29999999999999999);
 		G_B32_1 = G_B30_0;
 		G_B32_2 = G_B30_1;
 		G_B32_3 = G_B30_2;
-		G_B32_4 = G_B30_3;
-		G_B32_5 = G_B30_4;
-		goto IL_0474;
+		goto IL_0452;
 	}
 
-IL_046f:
+IL_0449:
 	{
-		G_B32_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B32_0 = (0.75);
 		G_B32_1 = G_B31_0;
 		G_B32_2 = G_B31_1;
 		G_B32_3 = G_B31_2;
-		G_B32_4 = G_B31_3;
-		G_B32_5 = G_B31_4;
 	}
 
-IL_0474:
+IL_0452:
 	{
-		NullCheck(G_B32_2);
-		(G_B32_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B32_1), (String_t*)G_B32_0);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_119 = G_B32_3;
-		NullCheck(L_119);
-		(L_119)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral6A3F84EEF8A38612E75795773B87E8A45F48DAD5);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_120 = L_119;
-		double L_121 = V_9;
-		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		String_t* L_122;
-		L_122 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_121, NULL);
-		NullCheck(L_120);
-		(L_120)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_122);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_123 = L_120;
-		NullCheck(L_123);
-		(L_123)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral8F07D4DA5B9DA5126B48C1EBA9653B2F34D90681);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_124 = L_123;
-		double L_125 = V_10;
-		String_t* L_126;
-		L_126 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_125, NULL);
-		NullCheck(L_124);
-		(L_124)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_126);
-		String_t* L_127;
-		L_127 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_124, NULL);
-		NullCheck(G_B32_5);
-		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(G_B32_5, G_B32_4, L_127, (0.94999999999999996), (bool)1, NULL);
-	}
-
-IL_04ad:
-	{
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_128 = V_7;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_129 = V_0;
-		NullCheck(L_129);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_130 = L_129->___start;
-		bool L_131 = __this->___touchMode;
-		if (L_131)
+		NullCheck(G_B32_3);
+		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(G_B32_3, G_B32_2, G_B32_1, G_B32_0, (bool)0, NULL);
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_110 = V_6;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_111 = V_0;
+		NullCheck(L_111);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_112 = L_111->___imp;
+		NullCheck(L_110);
+		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(L_110, L_112, _stringLiteral5386BAE87EE646A57C2B5B0C13525A642EBB1F01, (0.75), (bool)0, NULL);
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_113 = V_6;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_114 = V_0;
+		NullCheck(L_114);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_115 = L_114->___log;
+		NullCheck(L_113);
+		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(L_113, L_115, _stringLiteralED08DB473DB23BC6DC96EFC594FD5C26893181C8, (0.84999999999999998), (bool)0, NULL);
+		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_116 = V_6;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_117 = V_0;
+		NullCheck(L_117);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_118 = L_117->___set;
+		NullCheck(L_116);
+		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(L_116, L_118, _stringLiteral2BDC61C5453E5C40FF804A7F1CFF6607888A19B6, (0.80000000000000004), (bool)0, NULL);
+		double L_119 = __this->___menuMsgT;
+		if ((!(((double)L_119) > ((double)(0.0)))))
 		{
-			G_B35_0 = L_130;
-			G_B35_1 = L_128;
-			goto IL_04c4;
-		}
-		G_B34_0 = L_130;
-		G_B34_1 = L_128;
-	}
-	{
-		G_B36_0 = _stringLiteral925F662FE66CF3FEA4AF5046ED3541491EA9C57A;
-		G_B36_1 = G_B34_0;
-		G_B36_2 = G_B34_1;
-		goto IL_04c9;
-	}
-
-IL_04c4:
-	{
-		G_B36_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
-		G_B36_1 = G_B35_0;
-		G_B36_2 = G_B35_1;
-	}
-
-IL_04c9:
-	{
-		String_t* L_132;
-		L_132 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B36_0, _stringLiteralCCB7505A96E9AEEE0F5A4B822A033DD610C15365, NULL);
-		NullCheck(G_B36_2);
-		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(G_B36_2, G_B36_1, L_132, (0.90000000000000002), (bool)1, NULL);
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_133 = V_7;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_134 = V_0;
-		NullCheck(L_134);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_135 = L_134->___exp;
-		JVal_tEAB04098BC579BD909668A4B3DBC9C97EC261C40* L_136 = __this->___saveInfo;
-		if (L_136)
-		{
-			G_B38_0 = _stringLiteral7A5B38BD436C36968B90F65A8E1939B647F8AD19;
-			G_B38_1 = L_135;
-			G_B38_2 = L_133;
-			goto IL_0502;
-		}
-		G_B37_0 = _stringLiteral7A5B38BD436C36968B90F65A8E1939B647F8AD19;
-		G_B37_1 = L_135;
-		G_B37_2 = L_133;
-	}
-	{
-		G_B39_0 = (0.29999999999999999);
-		G_B39_1 = G_B37_0;
-		G_B39_2 = G_B37_1;
-		G_B39_3 = G_B37_2;
-		goto IL_050b;
-	}
-
-IL_0502:
-	{
-		G_B39_0 = (0.75);
-		G_B39_1 = G_B38_0;
-		G_B39_2 = G_B38_1;
-		G_B39_3 = G_B38_2;
-	}
-
-IL_050b:
-	{
-		NullCheck(G_B39_3);
-		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(G_B39_3, G_B39_2, G_B39_1, G_B39_0, (bool)0, NULL);
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_137 = V_7;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_138 = V_0;
-		NullCheck(L_138);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_139 = L_138->___imp;
-		NullCheck(L_137);
-		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(L_137, L_139, _stringLiteral5386BAE87EE646A57C2B5B0C13525A642EBB1F01, (0.75), (bool)0, NULL);
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_140 = V_7;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_141 = V_0;
-		NullCheck(L_141);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_142 = L_141->___log;
-		NullCheck(L_140);
-		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(L_140, L_142, _stringLiteralED08DB473DB23BC6DC96EFC594FD5C26893181C8, (0.84999999999999998), (bool)0, NULL);
-		Action_4_t1AF36F4FC008E0CC6A6736FFE6D163CF0C01E97C* L_143 = V_7;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_144 = V_0;
-		NullCheck(L_144);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_145 = L_144->___set;
-		NullCheck(L_143);
-		Action_4_Invoke_mF4F29DB412ADF8E744593FFE55120FB2F896C803_inline(L_143, L_145, _stringLiteral2BDC61C5453E5C40FF804A7F1CFF6607888A19B6, (0.80000000000000004), (bool)0, NULL);
-		double L_146 = __this->___menuMsgT;
-		if ((!(((double)L_146) > ((double)(0.0)))))
-		{
-			goto IL_0616;
+			goto IL_055d;
 		}
 	}
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_147 = __this->___ctx;
-		double L_148 = __this->___menuMsgT;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_120 = __this->___ctx;
+		double L_121 = __this->___menuMsgT;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		double L_149;
-		L_149 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((1.0), L_148, NULL);
-		float L_150 = (il2cpp_codegen_conv<float,double,double,false,false>(L_149,NULL));
-		NullCheck(L_147);
-		L_147->___globalAlpha = L_150;
-		double L_151 = __this->___W;
-		double L_152;
-		L_152 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((14.0), ((double)(L_151/(28.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_152, ((int32_t)700), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_153 = __this->___ctx;
-		String_t* L_154 = __this->___menuMsg;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_155 = V_0;
-		NullCheck(L_155);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_156 = L_155->___set;
-		NullCheck(L_156);
-		double L_157 = L_156->___x;
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_158 = V_0;
-		NullCheck(L_158);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_159 = L_158->___set;
-		NullCheck(L_159);
-		double L_160 = L_159->___w;
-		float L_161 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_157, ((double)(L_160/(2.0))))),NULL));
-		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_162 = V_0;
-		NullCheck(L_162);
-		double L_163 = L_162->___bottom;
-		float L_164 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_163, (22.0))),NULL));
-		NullCheck(L_153);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_153, L_154, L_161, L_164, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_165 = __this->___ctx;
-		NullCheck(L_165);
-		L_165->___globalAlpha = (1.0f);
+		double L_122;
+		L_122 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((1.0), L_121, NULL);
+		float L_123 = (il2cpp_codegen_conv<float,double,double,false,false>(L_122,NULL));
+		NullCheck(L_120);
+		L_120->___globalAlpha = L_123;
+		double L_124 = __this->___W;
+		double L_125;
+		L_125 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((14.0), ((double)(L_124/(28.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_125, ((int32_t)700), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_126 = __this->___ctx;
+		String_t* L_127 = __this->___menuMsg;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_128 = V_0;
+		NullCheck(L_128);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_129 = L_128->___set;
+		NullCheck(L_129);
+		double L_130 = L_129->___x;
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_131 = V_0;
+		NullCheck(L_131);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_132 = L_131->___set;
+		NullCheck(L_132);
+		double L_133 = L_132->___w;
+		float L_134 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_130, ((double)(L_133/(2.0))))),NULL));
+		MenuBtns_t412AC2534DFE8C76E399C8772A36EA686A93C0D5* L_135 = V_0;
+		NullCheck(L_135);
+		double L_136 = L_135->___bottom;
+		float L_137 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_136, (22.0))),NULL));
+		NullCheck(L_126);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_126, L_127, L_134, L_137, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_138 = __this->___ctx;
+		NullCheck(L_138);
+		L_138->___globalAlpha = (1.0f);
 	}
 
-IL_0616:
+IL_055d:
 	{
-		double L_166 = __this->___best;
-		if ((!(((double)L_166) > ((double)(0.0)))))
+		double L_139 = __this->___best;
+		if ((!(((double)L_139) > ((double)(0.0)))))
 		{
-			goto IL_06c0;
+			goto IL_0607;
 		}
 	}
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_167 = __this->___ctx;
-		NullCheck(L_167);
-		L_167->___textAlign = 0;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_140 = __this->___ctx;
+		NullCheck(L_140);
+		L_140->___textAlign = 0;
 		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (14.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_168 = __this->___ctx;
-		NullCheck(L_168);
-		L_168->___globalAlpha = (0.5f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_169 = __this->___ctx;
-		double L_170 = __this->___best;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_141 = __this->___ctx;
+		NullCheck(L_141);
+		L_141->___globalAlpha = (0.5f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_142 = __this->___ctx;
+		double L_143 = __this->___best;
 		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		String_t* L_171;
-		L_171 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_170, NULL);
-		bool L_172 = __this->___storeOK;
-		if (L_172)
+		String_t* L_144;
+		L_144 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_143, NULL);
+		bool L_145 = __this->___storeOK;
+		if (L_145)
 		{
-			G_B44_0 = L_171;
-			G_B44_1 = _stringLiteral8D8E88B98C61703750BD5B6BF7E9C02CAC6A8504;
-			G_B44_2 = L_169;
-			goto IL_067f;
+			G_B37_0 = L_144;
+			G_B37_1 = _stringLiteral8D8E88B98C61703750BD5B6BF7E9C02CAC6A8504;
+			G_B37_2 = L_142;
+			goto IL_05c6;
 		}
-		G_B43_0 = L_171;
-		G_B43_1 = _stringLiteral8D8E88B98C61703750BD5B6BF7E9C02CAC6A8504;
-		G_B43_2 = L_169;
+		G_B36_0 = L_144;
+		G_B36_1 = _stringLiteral8D8E88B98C61703750BD5B6BF7E9C02CAC6A8504;
+		G_B36_2 = L_142;
 	}
 	{
-		G_B45_0 = _stringLiteral915712D80C31F23071574EE622827C9DAD5F82C2;
-		G_B45_1 = G_B43_0;
-		G_B45_2 = G_B43_1;
-		G_B45_3 = G_B43_2;
-		goto IL_0684;
-	}
-
-IL_067f:
-	{
-		G_B45_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
-		G_B45_1 = G_B44_0;
-		G_B45_2 = G_B44_1;
-		G_B45_3 = G_B44_2;
+		G_B38_0 = _stringLiteral915712D80C31F23071574EE622827C9DAD5F82C2;
+		G_B38_1 = G_B36_0;
+		G_B38_2 = G_B36_1;
+		G_B38_3 = G_B36_2;
+		goto IL_05cb;
 	}
 
-IL_0684:
+IL_05c6:
 	{
-		String_t* L_173;
-		L_173 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(G_B45_2, G_B45_1, G_B45_0, NULL);
-		double L_174 = __this->___M;
-		float L_175 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_174, (4.0))),NULL));
-		double L_176 = __this->___M;
-		float L_177 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_176, (22.0))),NULL));
-		NullCheck(G_B45_3);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B45_3, L_173, L_175, L_177, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_178 = __this->___ctx;
-		NullCheck(L_178);
-		L_178->___globalAlpha = (1.0f);
+		G_B38_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B38_1 = G_B37_0;
+		G_B38_2 = G_B37_1;
+		G_B38_3 = G_B37_2;
 	}
 
-IL_06c0:
+IL_05cb:
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_179 = __this->___ctx;
-		NullCheck(L_179);
-		L_179->___lineWidth = (2.0f);
+		String_t* L_146;
+		L_146 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(G_B38_2, G_B38_1, G_B38_0, NULL);
+		double L_147 = __this->___M;
+		float L_148 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_147, (4.0))),NULL));
+		double L_149 = __this->___M;
+		float L_150 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_149, (22.0))),NULL));
+		NullCheck(G_B38_3);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B38_3, L_146, L_148, L_150, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_151 = __this->___ctx;
+		NullCheck(L_151);
+		L_151->___globalAlpha = (1.0f);
+	}
+
+IL_0607:
+	{
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_152 = __this->___ctx;
+		NullCheck(L_152);
+		L_152->___lineWidth = (2.0f);
 		return;
 	}
 }
@@ -35380,7 +35118,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawOver_mA055C125366712022E5587
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1AC6F9537C26AE5C0F8DC2AB0C2CD3D29E9AE5E5);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral292C2976C26F2F30BF60694E7EA3B46AA35E8E2A);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral482469C43A8C768C30B9C44D251B242400AFD6AF);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4D750725C08774CE36676EFCCD9B121DA96EFA95);
@@ -35533,194 +35270,177 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawOver_mA055C125366712022E5587
 		float L_63 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)(L_62/(2.0))), (40.0))),NULL));
 		NullCheck(L_45);
 		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_45, L_59, L_61, L_63, NULL);
-		double L_64 = __this->___W;
-		double L_65;
-		L_65 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((15.0), ((double)(L_64/(26.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_65, ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_66 = __this->___ctx;
-		NullCheck(L_66);
-		L_66->___globalAlpha = (0.649999976f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_67 = __this->___ctx;
-		double L_68 = __this->___W;
-		float L_69 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_68/(2.0))),NULL));
-		double L_70 = __this->___H;
-		float L_71 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(((double)(L_70/(2.0))), (72.0))),NULL));
-		NullCheck(L_67);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_67, _stringLiteral1AC6F9537C26AE5C0F8DC2AB0C2CD3D29E9AE5E5, L_69, L_71, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_72 = __this->___ctx;
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_64;
+		L_64 = InkGame_overBtns_mA831426AAB34F9D950045CA530736D152410B25B(__this, NULL);
+		V_0 = L_64;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_65 = __this->___ctx;
+		NullCheck(L_65);
+		L_65->___lineWidth = (2.4000001f);
+		double L_66 = __this->___W;
+		double L_67;
+		L_67 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((21.0), ((double)(L_66/(20.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_67, ((int32_t)700), NULL);
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_68 = V_0;
+		NullCheck(L_68);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_69 = L_68->___cont;
+		NullCheck(L_69);
+		double L_70 = L_69->___x;
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_71 = V_0;
+		NullCheck(L_71);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_72 = L_71->___cont;
 		NullCheck(L_72);
-		L_72->___globalAlpha = (1.0f);
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_73;
-		L_73 = InkGame_overBtns_mA831426AAB34F9D950045CA530736D152410B25B(__this, NULL);
-		V_0 = L_73;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_74 = __this->___ctx;
+		double L_73 = L_72->___y;
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_74 = V_0;
 		NullCheck(L_74);
-		L_74->___lineWidth = (2.4000001f);
-		double L_75 = __this->___W;
-		double L_76;
-		L_76 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((21.0), ((double)(L_75/(20.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_76, ((int32_t)700), NULL);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_75 = L_74->___cont;
+		NullCheck(L_75);
+		double L_76 = L_75->___w;
 		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_77 = V_0;
 		NullCheck(L_77);
 		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_78 = L_77->___cont;
 		NullCheck(L_78);
-		double L_79 = L_78->___x;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_80 = V_0;
-		NullCheck(L_80);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_81 = L_80->___cont;
-		NullCheck(L_81);
-		double L_82 = L_81->___y;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_83 = V_0;
-		NullCheck(L_83);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_84 = L_83->___cont;
-		NullCheck(L_84);
-		double L_85 = L_84->___w;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_86 = V_0;
-		NullCheck(L_86);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_87 = L_86->___cont;
-		NullCheck(L_87);
-		double L_88 = L_87->___h;
-		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_79, L_82, L_85, L_88, (2.0), (3.0), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_89 = __this->___ctx;
-		bool L_90 = __this->___touchMode;
-		if (L_90)
+		double L_79 = L_78->___h;
+		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_70, L_73, L_76, L_79, (2.0), (3.0), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_80 = __this->___ctx;
+		bool L_81 = __this->___touchMode;
+		if (L_81)
 		{
-			G_B2_0 = L_89;
-			goto IL_03af;
+			G_B2_0 = L_80;
+			goto IL_032a;
 		}
-		G_B1_0 = L_89;
+		G_B1_0 = L_80;
 	}
 	{
 		G_B3_0 = _stringLiteralD2DFD3930913C48DA8578D86F8E32D8C895C9CDF;
 		G_B3_1 = G_B1_0;
-		goto IL_03b4;
+		goto IL_032f;
 	}
 
-IL_03af:
+IL_032a:
 	{
 		G_B3_0 = _stringLiteral292C2976C26F2F30BF60694E7EA3B46AA35E8E2A;
 		G_B3_1 = G_B2_0;
 	}
 
-IL_03b4:
+IL_032f:
 	{
-		String_t* L_91;
-		L_91 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B3_0, _stringLiteralF57FAFB261238C07D12CD605BD5D78FA43095B4A, NULL);
-		double L_92 = __this->___W;
-		float L_93 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_92/(2.0))),NULL));
+		String_t* L_82;
+		L_82 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B3_0, _stringLiteralF57FAFB261238C07D12CD605BD5D78FA43095B4A, NULL);
+		double L_83 = __this->___W;
+		float L_84 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_83/(2.0))),NULL));
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_85 = V_0;
+		NullCheck(L_85);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_86 = L_85->___cont;
+		NullCheck(L_86);
+		double L_87 = L_86->___y;
+		float L_88 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_87, (33.0))),NULL));
+		NullCheck(G_B3_1);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B3_1, L_82, L_84, L_88, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_89 = __this->___ctx;
+		NullCheck(L_89);
+		L_89->___globalAlpha = (0.699999988f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_90 = __this->___ctx;
+		NullCheck(L_90);
+		L_90->___lineWidth = (2.0f);
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_91 = V_0;
+		NullCheck(L_91);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_92 = L_91->___restart;
+		NullCheck(L_92);
+		double L_93 = L_92->___x;
 		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_94 = V_0;
 		NullCheck(L_94);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_95 = L_94->___cont;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_95 = L_94->___restart;
 		NullCheck(L_95);
 		double L_96 = L_95->___y;
-		float L_97 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_96, (33.0))),NULL));
-		NullCheck(G_B3_1);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B3_1, L_91, L_93, L_97, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_98 = __this->___ctx;
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_97 = V_0;
+		NullCheck(L_97);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_98 = L_97->___restart;
 		NullCheck(L_98);
-		L_98->___globalAlpha = (0.699999988f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_99 = __this->___ctx;
-		NullCheck(L_99);
-		L_99->___lineWidth = (2.0f);
+		double L_99 = L_98->___w;
 		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_100 = V_0;
 		NullCheck(L_100);
 		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_101 = L_100->___restart;
 		NullCheck(L_101);
-		double L_102 = L_101->___x;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_103 = V_0;
-		NullCheck(L_103);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_104 = L_103->___restart;
-		NullCheck(L_104);
-		double L_105 = L_104->___y;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_106 = V_0;
-		NullCheck(L_106);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_107 = L_106->___restart;
-		NullCheck(L_107);
-		double L_108 = L_107->___w;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_109 = V_0;
-		NullCheck(L_109);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_110 = L_109->___restart;
-		NullCheck(L_110);
-		double L_111 = L_110->___h;
-		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_102, L_105, L_108, L_111, (2.0), (7.0), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_112 = __this->___ctx;
-		bool L_113 = __this->___touchMode;
-		if (L_113)
+		double L_102 = L_101->___h;
+		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_93, L_96, L_99, L_102, (2.0), (7.0), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_103 = __this->___ctx;
+		bool L_104 = __this->___touchMode;
+		if (L_104)
 		{
-			G_B5_0 = L_112;
-			goto IL_0463;
+			G_B5_0 = L_103;
+			goto IL_03de;
 		}
-		G_B4_0 = L_112;
+		G_B4_0 = L_103;
 	}
 	{
 		G_B6_0 = _stringLiteral4D750725C08774CE36676EFCCD9B121DA96EFA95;
 		G_B6_1 = G_B4_0;
-		goto IL_0468;
+		goto IL_03e3;
 	}
 
-IL_0463:
+IL_03de:
 	{
 		G_B6_0 = _stringLiteral292C2976C26F2F30BF60694E7EA3B46AA35E8E2A;
 		G_B6_1 = G_B5_0;
 	}
 
-IL_0468:
+IL_03e3:
 	{
-		String_t* L_114;
-		L_114 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B6_0, _stringLiteral482469C43A8C768C30B9C44D251B242400AFD6AF, NULL);
-		double L_115 = __this->___W;
-		float L_116 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_115/(2.0))),NULL));
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_117 = V_0;
-		NullCheck(L_117);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_118 = L_117->___restart;
-		NullCheck(L_118);
-		double L_119 = L_118->___y;
-		float L_120 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_119, (33.0))),NULL));
+		String_t* L_105;
+		L_105 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B6_0, _stringLiteral482469C43A8C768C30B9C44D251B242400AFD6AF, NULL);
+		double L_106 = __this->___W;
+		float L_107 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_106/(2.0))),NULL));
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_108 = V_0;
+		NullCheck(L_108);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_109 = L_108->___restart;
+		NullCheck(L_109);
+		double L_110 = L_109->___y;
+		float L_111 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_110, (33.0))),NULL));
 		NullCheck(G_B6_1);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B6_1, L_114, L_116, L_120, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_121 = __this->___ctx;
-		NullCheck(L_121);
-		L_121->___globalAlpha = (0.550000012f);
-		double L_122 = __this->___W;
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B6_1, L_105, L_107, L_111, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_112 = __this->___ctx;
+		NullCheck(L_112);
+		L_112->___globalAlpha = (0.550000012f);
+		double L_113 = __this->___W;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		double L_123;
-		L_123 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((16.0), ((double)(L_122/(26.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_123, ((int32_t)700), NULL);
+		double L_114;
+		L_114 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((16.0), ((double)(L_113/(26.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_114, ((int32_t)700), NULL);
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_115 = V_0;
+		NullCheck(L_115);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_116 = L_115->___menu;
+		NullCheck(L_116);
+		double L_117 = L_116->___x;
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_118 = V_0;
+		NullCheck(L_118);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_119 = L_118->___menu;
+		NullCheck(L_119);
+		double L_120 = L_119->___y;
+		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_121 = V_0;
+		NullCheck(L_121);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_122 = L_121->___menu;
+		NullCheck(L_122);
+		double L_123 = L_122->___w;
 		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_124 = V_0;
 		NullCheck(L_124);
 		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_125 = L_124->___menu;
 		NullCheck(L_125);
-		double L_126 = L_125->___x;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_127 = V_0;
-		NullCheck(L_127);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_128 = L_127->___menu;
-		NullCheck(L_128);
-		double L_129 = L_128->___y;
+		double L_126 = L_125->___h;
+		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_117, L_120, L_123, L_126, (2.0), (11.0), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_127 = __this->___ctx;
+		double L_128 = __this->___W;
+		float L_129 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_128/(2.0))),NULL));
 		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_130 = V_0;
 		NullCheck(L_130);
 		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_131 = L_130->___menu;
 		NullCheck(L_131);
-		double L_132 = L_131->___w;
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_133 = V_0;
-		NullCheck(L_133);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_134 = L_133->___menu;
+		double L_132 = L_131->___y;
+		float L_133 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_132, (27.0))),NULL));
+		NullCheck(L_127);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_127, _stringLiteral9F9C9E9B64F62F91E6E83937E2A13774EBF57CF7, L_129, L_133, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_134 = __this->___ctx;
 		NullCheck(L_134);
-		double L_135 = L_134->___h;
-		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_126, L_129, L_132, L_135, (2.0), (11.0), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_136 = __this->___ctx;
-		double L_137 = __this->___W;
-		float L_138 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_137/(2.0))),NULL));
-		OverBtns_t8446223F71D8657EBF0A4BEC3F599D67FF4593E7* L_139 = V_0;
-		NullCheck(L_139);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_140 = L_139->___menu;
-		NullCheck(L_140);
-		double L_141 = L_140->___y;
-		float L_142 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_141, (27.0))),NULL));
-		NullCheck(L_136);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_136, _stringLiteral9F9C9E9B64F62F91E6E83937E2A13774EBF57CF7, L_138, L_142, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_143 = __this->___ctx;
-		NullCheck(L_143);
-		L_143->___globalAlpha = (1.0f);
+		L_134->___globalAlpha = (1.0f);
 		return;
 	}
 }
@@ -37482,11 +37202,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawSkillPanel_mC6ADA269AE0C5044
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral12667BF94ED1B6322D24EA1A76B4B3D528FA8439);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral234D19ACC97DBDDB4C2351D9B583DDC8AD958380);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5343212E1DB387569BE2CA441C963D49AA3949A8);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5377EFB7D3540F7856D33807A13661041629AB2F);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6B120239486643156132474A42DDDB63E0AB79AD);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7BD33365CCDC8CE481A3150C99127F0E0E21A0E7);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCED408D2E781BE1964437B47E872C9A33745A3D1);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD5D2875F228D651E1289522AEAAB8C492001C1BE);
@@ -37500,23 +37218,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawSkillPanel_mC6ADA269AE0C5044
 	int32_t V_3 = 0;
 	UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* V_4 = NULL;
 	double V_5 = 0.0;
-	String_t* G_B6_0 = NULL;
-	String_t* G_B6_1 = NULL;
-	String_t* G_B6_2 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B6_3 = NULL;
-	String_t* G_B5_0 = NULL;
-	String_t* G_B5_1 = NULL;
-	String_t* G_B5_2 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B5_3 = NULL;
-	String_t* G_B7_0 = NULL;
-	String_t* G_B7_1 = NULL;
-	String_t* G_B7_2 = NULL;
-	String_t* G_B7_3 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B7_4 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B11_0 = NULL;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B10_0 = NULL;
-	float G_B12_0 = 0.0f;
-	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B12_1 = NULL;
+	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B8_0 = NULL;
+	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B7_0 = NULL;
+	float G_B9_0 = 0.0f;
+	InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* G_B9_1 = NULL;
 	{
 		double L_0 = __this->___skillPts;
 		if ((((double)L_0) <= ((double)(0.0))))
@@ -37628,233 +37333,199 @@ IL_0031:
 		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_44;
 		L_44 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_43, NULL);
-		bool L_45 = __this->___touchMode;
-		if (L_45)
-		{
-			G_B6_0 = _stringLiteral7BD33365CCDC8CE481A3150C99127F0E0E21A0E7;
-			G_B6_1 = L_44;
-			G_B6_2 = _stringLiteralCED408D2E781BE1964437B47E872C9A33745A3D1;
-			G_B6_3 = L_42;
-			goto IL_0169;
-		}
-		G_B5_0 = _stringLiteral7BD33365CCDC8CE481A3150C99127F0E0E21A0E7;
-		G_B5_1 = L_44;
-		G_B5_2 = _stringLiteralCED408D2E781BE1964437B47E872C9A33745A3D1;
-		G_B5_3 = L_42;
-	}
-	{
-		G_B7_0 = _stringLiteral6B120239486643156132474A42DDDB63E0AB79AD;
-		G_B7_1 = G_B5_0;
-		G_B7_2 = G_B5_1;
-		G_B7_3 = G_B5_2;
-		G_B7_4 = G_B5_3;
-		goto IL_016e;
-	}
-
-IL_0169:
-	{
-		G_B7_0 = _stringLiteral12667BF94ED1B6322D24EA1A76B4B3D528FA8439;
-		G_B7_1 = G_B6_0;
-		G_B7_2 = G_B6_1;
-		G_B7_3 = G_B6_2;
-		G_B7_4 = G_B6_3;
-	}
-
-IL_016e:
-	{
-		String_t* L_46;
-		L_46 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B7_3, G_B7_2, G_B7_1, G_B7_0, NULL);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_47 = V_0;
-		NullCheck(L_47);
-		double L_48 = L_47->___x;
-		float L_49 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_48, (2.0))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_50 = V_0;
-		NullCheck(L_50);
-		double L_51 = L_50->___y;
-		float L_52 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_51, (8.0))),NULL));
-		NullCheck(G_B7_4);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(G_B7_4, L_46, L_49, L_52, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_53 = __this->___ctx;
+		String_t* L_45;
+		L_45 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralCED408D2E781BE1964437B47E872C9A33745A3D1, L_44, _stringLiteral7BD33365CCDC8CE481A3150C99127F0E0E21A0E7, NULL);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_46 = V_0;
+		NullCheck(L_46);
+		double L_47 = L_46->___x;
+		float L_48 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_47, (2.0))),NULL));
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_49 = V_0;
+		NullCheck(L_49);
+		double L_50 = L_49->___y;
+		float L_51 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_50, (8.0))),NULL));
+		NullCheck(L_42);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_42, L_45, L_48, L_51, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_52 = __this->___ctx;
+		NullCheck(L_52);
+		L_52->___globalAlpha = (1.0f);
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_53 = V_0;
 		NullCheck(L_53);
-		L_53->___globalAlpha = (1.0f);
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_54 = V_0;
-		NullCheck(L_54);
-		double L_55 = L_54->___w;
-		V_1 = ((double)(((double)il2cpp_codegen_subtract(L_55, (16.0)))/(3.0)));
-		Mouse_t9DDEC6697FBA3328CBAADCC15CF9BEC0FFAEB342* L_56 = __this->___mouse;
-		NullCheck(L_56);
-		double L_57 = L_56->___x;
-		Mouse_t9DDEC6697FBA3328CBAADCC15CF9BEC0FFAEB342* L_58 = __this->___mouse;
-		NullCheck(L_58);
-		double L_59 = L_58->___y;
-		int32_t L_60;
-		L_60 = InkGame_skillCardAt_m275C5AB6F4E1088EB5993615DB75E20A19553999(__this, L_57, L_59, NULL);
-		V_2 = L_60;
+		double L_54 = L_53->___w;
+		V_1 = ((double)(((double)il2cpp_codegen_subtract(L_54, (16.0)))/(3.0)));
+		Mouse_t9DDEC6697FBA3328CBAADCC15CF9BEC0FFAEB342* L_55 = __this->___mouse;
+		NullCheck(L_55);
+		double L_56 = L_55->___x;
+		Mouse_t9DDEC6697FBA3328CBAADCC15CF9BEC0FFAEB342* L_57 = __this->___mouse;
+		NullCheck(L_57);
+		double L_58 = L_57->___y;
+		int32_t L_59;
+		L_59 = InkGame_skillCardAt_m275C5AB6F4E1088EB5993615DB75E20A19553999(__this, L_56, L_58, NULL);
+		V_2 = L_59;
 		V_3 = 0;
-		goto IL_03d4;
+		goto IL_03c0;
 	}
 
-IL_01e9:
+IL_01d5:
 	{
-		int32_t L_61 = V_3;
-		List_1_t6C2B2972F11EFE9B8C9719890D4C803FF950E62F* L_62 = __this->___cardChoices;
-		NullCheck(L_62);
-		int32_t L_63;
-		L_63 = List_1_get_Count_m599D8F0965B1BB388D46F19AD5BDE98C8D999507_inline(L_62, NULL);
-		if ((((int32_t)L_61) >= ((int32_t)L_63)))
+		int32_t L_60 = V_3;
+		List_1_t6C2B2972F11EFE9B8C9719890D4C803FF950E62F* L_61 = __this->___cardChoices;
+		NullCheck(L_61);
+		int32_t L_62;
+		L_62 = List_1_get_Count_m599D8F0965B1BB388D46F19AD5BDE98C8D999507_inline(L_61, NULL);
+		if ((((int32_t)L_60) >= ((int32_t)L_62)))
 		{
-			goto IL_03db;
+			goto IL_03c7;
 		}
 	}
 	{
-		List_1_t6C2B2972F11EFE9B8C9719890D4C803FF950E62F* L_64 = __this->___cardChoices;
-		int32_t L_65 = V_3;
-		NullCheck(L_64);
-		UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* L_66;
-		L_66 = List_1_get_Item_mFE0560995DA485C158E0F873261A6736B861B20B(L_64, L_65, NULL);
-		V_4 = L_66;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_67 = V_0;
-		NullCheck(L_67);
-		double L_68 = L_67->___x;
-		int32_t L_69 = V_3;
-		double L_70 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_69,NULL));
-		double L_71 = V_1;
-		V_5 = ((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_68, (4.0))), ((double)il2cpp_codegen_multiply(L_70, ((double)il2cpp_codegen_add(L_71, (4.0)))))));
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_72 = __this->___ctx;
-		int32_t L_73 = V_2;
-		int32_t L_74 = V_3;
-		if ((((int32_t)L_73) == ((int32_t)L_74)))
+		List_1_t6C2B2972F11EFE9B8C9719890D4C803FF950E62F* L_63 = __this->___cardChoices;
+		int32_t L_64 = V_3;
+		NullCheck(L_63);
+		UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* L_65;
+		L_65 = List_1_get_Item_mFE0560995DA485C158E0F873261A6736B861B20B(L_63, L_64, NULL);
+		V_4 = L_65;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_66 = V_0;
+		NullCheck(L_66);
+		double L_67 = L_66->___x;
+		int32_t L_68 = V_3;
+		double L_69 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_68,NULL));
+		double L_70 = V_1;
+		V_5 = ((double)il2cpp_codegen_add(((double)il2cpp_codegen_add(L_67, (4.0))), ((double)il2cpp_codegen_multiply(L_69, ((double)il2cpp_codegen_add(L_70, (4.0)))))));
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_71 = __this->___ctx;
+		int32_t L_72 = V_2;
+		int32_t L_73 = V_3;
+		if ((((int32_t)L_72) == ((int32_t)L_73)))
 		{
-			G_B11_0 = L_72;
-			goto IL_023a;
+			G_B8_0 = L_71;
+			goto IL_0226;
 		}
-		G_B10_0 = L_72;
+		G_B7_0 = L_71;
 	}
 	{
-		G_B12_0 = (1.29999995f);
-		G_B12_1 = G_B10_0;
-		goto IL_023f;
-	}
-
-IL_023a:
-	{
-		G_B12_0 = (2.79999995f);
-		G_B12_1 = G_B11_0;
+		G_B9_0 = (1.29999995f);
+		G_B9_1 = G_B7_0;
+		goto IL_022b;
 	}
 
-IL_023f:
+IL_0226:
 	{
-		NullCheck(G_B12_1);
-		G_B12_1->___lineWidth = G_B12_0;
-		double L_75 = V_5;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_76 = V_0;
-		NullCheck(L_76);
-		double L_77 = L_76->___y;
-		double L_78 = V_1;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_79 = V_0;
-		NullCheck(L_79);
-		double L_80 = L_79->___h;
-		int32_t L_81 = V_3;
-		double L_82 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_81, 7)),NULL));
-		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_75, ((double)il2cpp_codegen_add(L_77, (4.0))), L_78, ((double)il2cpp_codegen_subtract(L_80, (8.0))), (1.5), L_82, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_83 = __this->___ctx;
-		NullCheck(L_83);
-		L_83->___textAlign = 1;
-		double L_84 = V_1;
+		G_B9_0 = (2.79999995f);
+		G_B9_1 = G_B8_0;
+	}
+
+IL_022b:
+	{
+		NullCheck(G_B9_1);
+		G_B9_1->___lineWidth = G_B9_0;
+		double L_74 = V_5;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_75 = V_0;
+		NullCheck(L_75);
+		double L_76 = L_75->___y;
+		double L_77 = V_1;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_78 = V_0;
+		NullCheck(L_78);
+		double L_79 = L_78->___h;
+		int32_t L_80 = V_3;
+		double L_81 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_80, 7)),NULL));
+		InkGame_sRect_m816EA8466B8ABF4D167EA1FAA6A6A247241E3F32(__this, L_74, ((double)il2cpp_codegen_add(L_76, (4.0))), L_77, ((double)il2cpp_codegen_subtract(L_79, (8.0))), (1.5), L_81, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_82 = __this->___ctx;
+		NullCheck(L_82);
+		L_82->___textAlign = 1;
+		double L_83 = V_1;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		double L_85;
-		L_85 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((17.0), ((double)(L_84/(5.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_85, ((int32_t)700), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_86 = __this->___ctx;
-		UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* L_87 = V_4;
-		NullCheck(L_87);
-		String_t* L_88 = L_87->___n;
-		double L_89 = V_5;
-		double L_90 = V_1;
-		float L_91 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_89, ((double)(L_90/(2.0))))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_92 = V_0;
-		NullCheck(L_92);
-		double L_93 = L_92->___y;
-		float L_94 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_93, (32.0))),NULL));
+		double L_84;
+		L_84 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((17.0), ((double)(L_83/(5.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_84, ((int32_t)700), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_85 = __this->___ctx;
+		UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* L_86 = V_4;
 		NullCheck(L_86);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_86, L_88, L_91, L_94, NULL);
-		double L_95 = V_1;
-		double L_96;
-		L_96 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((12.0), ((double)(L_95/(8.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_96, ((int32_t)500), NULL);
-		UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* L_97 = V_4;
-		NullCheck(L_97);
-		String_t* L_98 = L_97->___d;
-		double L_99 = V_5;
-		double L_100 = V_1;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_101 = V_0;
-		NullCheck(L_101);
-		double L_102 = L_101->___y;
-		double L_103 = V_1;
-		InkGame_wrapText_m890F8E9CB9BEB7C182E0EB4104653EA198C37CFF(__this, L_98, ((double)il2cpp_codegen_add(L_99, ((double)(L_100/(2.0))))), ((double)il2cpp_codegen_add(L_102, (54.0))), ((double)il2cpp_codegen_subtract(L_103, (10.0))), (14.0), NULL);
-		bool L_104 = __this->___touchMode;
-		if (L_104)
+		String_t* L_87 = L_86->___n;
+		double L_88 = V_5;
+		double L_89 = V_1;
+		float L_90 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_88, ((double)(L_89/(2.0))))),NULL));
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_91 = V_0;
+		NullCheck(L_91);
+		double L_92 = L_91->___y;
+		float L_93 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_92, (32.0))),NULL));
+		NullCheck(L_85);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_85, L_87, L_90, L_93, NULL);
+		double L_94 = V_1;
+		double L_95;
+		L_95 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((12.0), ((double)(L_94/(8.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_95, ((int32_t)500), NULL);
+		UpgradeDef_t56585579B46058EBD5A0149868904CA358F7AED4* L_96 = V_4;
+		NullCheck(L_96);
+		String_t* L_97 = L_96->___d;
+		double L_98 = V_5;
+		double L_99 = V_1;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_100 = V_0;
+		NullCheck(L_100);
+		double L_101 = L_100->___y;
+		double L_102 = V_1;
+		InkGame_wrapText_m890F8E9CB9BEB7C182E0EB4104653EA198C37CFF(__this, L_97, ((double)il2cpp_codegen_add(L_98, ((double)(L_99/(2.0))))), ((double)il2cpp_codegen_add(L_101, (54.0))), ((double)il2cpp_codegen_subtract(L_102, (10.0))), (14.0), NULL);
+		bool L_103 = __this->___touchMode;
+		if (L_103)
 		{
-			goto IL_03d0;
+			goto IL_03bc;
 		}
 	}
 	{
 		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (11.0), ((int32_t)500), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_104 = __this->___ctx;
+		NullCheck(L_104);
+		L_104->___globalAlpha = (0.5f);
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_105 = __this->___ctx;
-		NullCheck(L_105);
-		L_105->___globalAlpha = (0.5f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_106 = __this->___ctx;
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_107 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_106 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_107 = L_106;
+		NullCheck(L_107);
+		(L_107)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral234D19ACC97DBDDB4C2351D9B583DDC8AD958380);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_108 = L_107;
 		NullCheck(L_108);
-		(L_108)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral234D19ACC97DBDDB4C2351D9B583DDC8AD958380);
+		(L_108)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteralD5D2875F228D651E1289522AEAAB8C492001C1BE);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_109 = L_108;
 		NullCheck(L_109);
-		(L_109)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteralD5D2875F228D651E1289522AEAAB8C492001C1BE);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_110 = L_109;
-		NullCheck(L_110);
-		(L_110)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral5377EFB7D3540F7856D33807A13661041629AB2F);
-		int32_t L_111 = V_3;
-		NullCheck(L_110);
-		int32_t L_112 = L_111;
-		String_t* L_113 = (L_110)->GetAt(static_cast<il2cpp_array_size_t>(L_112));
-		double L_114 = V_5;
-		double L_115 = V_1;
-		float L_116 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_114, ((double)(L_115/(2.0))))),NULL));
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_117 = V_0;
-		NullCheck(L_117);
-		double L_118 = L_117->___y;
-		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_119 = V_0;
-		NullCheck(L_119);
-		double L_120 = L_119->___h;
-		float L_121 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_add(L_118, L_120)), (12.0))),NULL));
-		NullCheck(L_106);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_106, L_113, L_116, L_121, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_122 = __this->___ctx;
-		NullCheck(L_122);
-		L_122->___globalAlpha = (1.0f);
+		(L_109)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral5377EFB7D3540F7856D33807A13661041629AB2F);
+		int32_t L_110 = V_3;
+		NullCheck(L_109);
+		int32_t L_111 = L_110;
+		String_t* L_112 = (L_109)->GetAt(static_cast<il2cpp_array_size_t>(L_111));
+		double L_113 = V_5;
+		double L_114 = V_1;
+		float L_115 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_add(L_113, ((double)(L_114/(2.0))))),NULL));
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_116 = V_0;
+		NullCheck(L_116);
+		double L_117 = L_116->___y;
+		RectD_t3D91F8AA17936F7E6B67D81E0CF21353621EEBAF* L_118 = V_0;
+		NullCheck(L_118);
+		double L_119 = L_118->___h;
+		float L_120 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_add(L_117, L_119)), (12.0))),NULL));
+		NullCheck(L_105);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_105, L_112, L_115, L_120, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_121 = __this->___ctx;
+		NullCheck(L_121);
+		L_121->___globalAlpha = (1.0f);
 	}
 
-IL_03d0:
+IL_03bc:
+	{
+		int32_t L_122 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_122, 1));
+	}
+
+IL_03c0:
 	{
 		int32_t L_123 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_123, 1));
-	}
-
-IL_03d4:
-	{
-		int32_t L_124 = V_3;
-		if ((((int32_t)L_124) < ((int32_t)3)))
+		if ((((int32_t)L_123) < ((int32_t)3)))
 		{
-			goto IL_01e9;
+			goto IL_01d5;
 		}
 	}
 
-IL_03db:
+IL_03c7:
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_125 = __this->___ctx;
-		NullCheck(L_125);
-		L_125->___lineWidth = (2.0f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_124 = __this->___ctx;
+		NullCheck(L_124);
+		L_124->___lineWidth = (2.0f);
 		return;
 	}
 }
@@ -37905,7 +37576,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InkGame_drawHUD_mE48B71E987D5B046B97380A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB5A25848CE1E708EE09E75B96353C3C2FEC0FB2B);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB68FCA4E1B2BF83DCA235ED52E283620391EFE6E);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB716287D364BB3FD4DF92A5728A62E40A543CB7F);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBEED0C54E7BDBC6D11034BA38A1825A22C180920);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBF86C9E9E7FE0EF09A2EAE8066CDC31F859254CC);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC613D4D2FE3F5D74727D376F793286A2BCBB1391);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD0A030F95259112015906E04925CDD845DF279E7);
@@ -39246,7 +38916,7 @@ IL_0b47:
 		bool L_311 = __this->___touchMode;
 		if (!L_311)
 		{
-			goto IL_0c6b;
+			goto IL_0c66;
 		}
 	}
 	{
@@ -39284,7 +38954,7 @@ IL_0be2:
 		Stick_t7BF3726F5814B9748BBA6CB55FD172DC1A346BE2* L_323 = __this->___sticksAim;
 		if (!L_323)
 		{
-			goto IL_0cdd;
+			goto IL_0c66;
 		}
 	}
 	{
@@ -39308,206 +38978,184 @@ IL_0be2:
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_333 = __this->___ctx;
 		NullCheck(L_333);
 		L_333->___globalAlpha = (1.0f);
-		goto IL_0cdd;
 	}
 
-IL_0c6b:
+IL_0c66:
 	{
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_334 = __this->___ctx;
 		NullCheck(L_334);
-		L_334->___textAlign = 1;
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (12.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_335 = __this->___ctx;
-		NullCheck(L_335);
-		L_335->___globalAlpha = (0.419999987f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_336 = __this->___ctx;
-		double L_337 = __this->___W;
-		float L_338 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_337/(2.0))),NULL));
-		double L_339 = __this->___H;
-		float L_340 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_339, (26.0))),NULL));
-		NullCheck(L_336);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_336, _stringLiteralBEED0C54E7BDBC6D11034BA38A1825A22C180920, L_338, L_340, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_341 = __this->___ctx;
-		NullCheck(L_341);
-		L_341->___globalAlpha = (1.0f);
+		L_334->___textAlign = 0;
+		double L_335 = __this->___bannerT;
+		if ((!(((double)L_335) > ((double)(0.0)))))
+		{
+			goto IL_0d3d;
+		}
 	}
-
-IL_0cdd:
 	{
+		String_t* L_336 = __this->___mode;
+		bool L_337;
+		L_337 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_336, _stringLiteral5343212E1DB387569BE2CA441C963D49AA3949A8, NULL);
+		if (!L_337)
+		{
+			goto IL_0d3d;
+		}
+	}
+	{
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_338 = __this->___ctx;
+		double L_339 = __this->___bannerT;
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_340;
+		L_340 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((1.0), L_339, NULL);
+		float L_341 = (il2cpp_codegen_conv<float,double,double,false,false>(L_340,NULL));
+		NullCheck(L_338);
+		L_338->___globalAlpha = L_341;
 		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_342 = __this->___ctx;
 		NullCheck(L_342);
-		L_342->___textAlign = 0;
-		double L_343 = __this->___bannerT;
-		if ((!(((double)L_343) > ((double)(0.0)))))
-		{
-			goto IL_0db4;
-		}
-	}
-	{
-		String_t* L_344 = __this->___mode;
-		bool L_345;
-		L_345 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_344, _stringLiteral5343212E1DB387569BE2CA441C963D49AA3949A8, NULL);
-		if (!L_345)
-		{
-			goto IL_0db4;
-		}
-	}
-	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_346 = __this->___ctx;
-		double L_347 = __this->___bannerT;
-		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		double L_348;
-		L_348 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((1.0), L_347, NULL);
-		float L_349 = (il2cpp_codegen_conv<float,double,double,false,false>(L_348,NULL));
-		NullCheck(L_346);
-		L_346->___globalAlpha = L_349;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_350 = __this->___ctx;
-		NullCheck(L_350);
-		L_350->___textAlign = 1;
-		double L_351 = __this->___W;
-		double L_352;
-		L_352 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((48.0), ((double)(L_351/(10.0))), NULL);
-		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_352, ((int32_t)700), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_353 = __this->___ctx;
-		String_t* L_354 = __this->___bannerTxt;
-		double L_355 = __this->___W;
-		float L_356 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_355/(2.0))),NULL));
-		double L_357 = __this->___H;
-		float L_358 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(((double)(L_357/(2.0))), (100.0))),NULL));
-		NullCheck(L_353);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_353, L_354, L_356, L_358, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_359 = __this->___ctx;
-		NullCheck(L_359);
-		L_359->___globalAlpha = (1.0f);
+		L_342->___textAlign = 1;
+		double L_343 = __this->___W;
+		double L_344;
+		L_344 = Math_Min_mA3310F1FF7876DA2FC7F37B822E6DD66410565C1((48.0), ((double)(L_343/(10.0))), NULL);
+		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, L_344, ((int32_t)700), NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_345 = __this->___ctx;
+		String_t* L_346 = __this->___bannerTxt;
+		double L_347 = __this->___W;
+		float L_348 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_347/(2.0))),NULL));
+		double L_349 = __this->___H;
+		float L_350 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(((double)(L_349/(2.0))), (100.0))),NULL));
+		NullCheck(L_345);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_345, L_346, L_348, L_350, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_351 = __this->___ctx;
+		NullCheck(L_351);
+		L_351->___globalAlpha = (1.0f);
 	}
 
-IL_0db4:
+IL_0d3d:
 	{
-		Settings_t238E6F7D65D376985A1E92357A35537B90034B36* L_360 = __this->___S;
-		NullCheck(L_360);
-		bool L_361 = L_360->___showFps;
-		if (!L_361)
+		Settings_t238E6F7D65D376985A1E92357A35537B90034B36* L_352 = __this->___S;
+		NullCheck(L_352);
+		bool L_353 = L_352->___showFps;
+		if (!L_353)
 		{
-			goto IL_0f42;
+			goto IL_0ecb;
 		}
 	}
 	{
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_362 = __this->___ctx;
-		NullCheck(L_362);
-		L_362->___textAlign = 1;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_363 = __this->___ctx;
-		NullCheck(L_363);
-		L_363->___textBaseline = 1;
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_364 = __this->___ctx;
-		NullCheck(L_364);
-		L_364->___globalAlpha = (0.550000012f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_354 = __this->___ctx;
+		NullCheck(L_354);
+		L_354->___textAlign = 1;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_355 = __this->___ctx;
+		NullCheck(L_355);
+		L_355->___textBaseline = 1;
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_356 = __this->___ctx;
+		NullCheck(L_356);
+		L_356->___globalAlpha = (0.550000012f);
 		InkGame_font_m6357111B37ECC4506A7D36B33EA796D45437BEAE(__this, (12.0), ((int32_t)500), NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_365 = __this->___ctx;
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_366 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_367 = L_366;
-		NullCheck(L_367);
-		(L_367)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral0D1F2A5F700DC47A3F58F9EC4CEBF17C1B07E796);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_368 = L_367;
-		double* L_369 = (double*)(&__this->___fps);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_357 = __this->___ctx;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_358 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_359 = L_358;
+		NullCheck(L_359);
+		(L_359)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral0D1F2A5F700DC47A3F58F9EC4CEBF17C1B07E796);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_360 = L_359;
+		double* L_361 = (double*)(&__this->___fps);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_370;
-		L_370 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
-		String_t* L_371;
-		L_371 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789(L_369, _stringLiteral1EA9FDAF69DF72C9D1CF16DE8ADB89BCAF623EE6, L_370, NULL);
-		NullCheck(L_368);
-		(L_368)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_371);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_372 = L_368;
-		NullCheck(L_372);
-		(L_372)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral8F07D4DA5B9DA5126B48C1EBA9653B2F34D90681);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_373 = L_372;
-		double* L_374 = (double*)(&__this->___msAvg);
-		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_375;
-		L_375 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
-		String_t* L_376;
-		L_376 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789(L_374, _stringLiteralC613D4D2FE3F5D74727D376F793286A2BCBB1391, L_375, NULL);
-		NullCheck(L_373);
-		(L_373)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_376);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_377 = L_373;
-		NullCheck(L_377);
-		(L_377)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)_stringLiteralFDE6536D2EFD28B3EB056FD24751447EADF284CD);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_378 = L_377;
-		double* L_379 = (double*)(&__this->___fpsLow);
-		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_380;
-		L_380 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
-		String_t* L_381;
-		L_381 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789(L_379, _stringLiteral1EA9FDAF69DF72C9D1CF16DE8ADB89BCAF623EE6, L_380, NULL);
-		NullCheck(L_378);
-		(L_378)->SetAt(static_cast<il2cpp_array_size_t>(5), (String_t*)L_381);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_382 = L_378;
-		NullCheck(L_382);
-		(L_382)->SetAt(static_cast<il2cpp_array_size_t>(6), (String_t*)_stringLiteralB68FCA4E1B2BF83DCA235ED52E283620391EFE6E);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_383 = L_382;
-		List_1_tAF2833BCF7AB13A184BFFC2F17FA72478CA1686B* L_384 = __this->___enemies;
-		NullCheck(L_384);
-		int32_t L_385;
-		L_385 = List_1_get_Count_m06491E24E76E12248772D510B36BB496FE85048E_inline(L_384, NULL);
-		V_11 = L_385;
-		String_t* L_386;
-		L_386 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_11), NULL);
-		NullCheck(L_383);
-		(L_383)->SetAt(static_cast<il2cpp_array_size_t>(7), (String_t*)L_386);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_387 = L_383;
-		NullCheck(L_387);
-		(L_387)->SetAt(static_cast<il2cpp_array_size_t>(8), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_388 = L_387;
-		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		String_t* L_389;
-		L_389 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505((20.0), NULL);
-		NullCheck(L_388);
-		(L_388)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)9)), (String_t*)L_389);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_390 = L_388;
-		NullCheck(L_390);
-		(L_390)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)10)), (String_t*)_stringLiteral20E39C3AB7068FAFD9E4B868E16D2E5BC64D4952);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_391 = L_390;
-		double L_392;
-		L_392 = InkGame_bossAlive_m5F4CE3B10E760DCE2F93D10A572572090DA48DB0(__this, NULL);
-		String_t* L_393;
-		L_393 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_392, NULL);
-		NullCheck(L_391);
-		(L_391)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)11)), (String_t*)L_393);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_394 = L_391;
-		NullCheck(L_394);
-		(L_394)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)12)), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_395 = L_394;
-		String_t* L_396;
-		L_396 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505((3.0), NULL);
-		NullCheck(L_395);
-		(L_395)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)13)), (String_t*)L_396);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_397 = L_395;
-		NullCheck(L_397);
-		(L_397)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)14)), (String_t*)_stringLiteralB50E1AA618B472ECC5125A3D08DDE1949168AF1B);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_398 = L_397;
-		List_1_tC885E3C17BC0093372E5C86B22C8EE1B38AB5ECE* L_399 = __this->___motes;
-		NullCheck(L_399);
-		int32_t L_400;
-		L_400 = List_1_get_Count_m199105777B0DFDF48570D687E3EF47F8183CAD8B_inline(L_399, NULL);
-		V_11 = L_400;
-		String_t* L_401;
-		L_401 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_11), NULL);
-		NullCheck(L_398);
-		(L_398)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)15)), (String_t*)L_401);
-		String_t* L_402;
-		L_402 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_398, NULL);
-		double L_403 = __this->___W;
-		float L_404 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_403/(2.0))),NULL));
-		double L_405 = __this->___H;
-		float L_406 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_405, (6.0))),NULL));
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_362;
+		L_362 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_363;
+		L_363 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789(L_361, _stringLiteral1EA9FDAF69DF72C9D1CF16DE8ADB89BCAF623EE6, L_362, NULL);
+		NullCheck(L_360);
+		(L_360)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_363);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_364 = L_360;
+		NullCheck(L_364);
+		(L_364)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral8F07D4DA5B9DA5126B48C1EBA9653B2F34D90681);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_365 = L_364;
+		double* L_366 = (double*)(&__this->___msAvg);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_367;
+		L_367 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_368;
+		L_368 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789(L_366, _stringLiteralC613D4D2FE3F5D74727D376F793286A2BCBB1391, L_367, NULL);
 		NullCheck(L_365);
-		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_365, L_402, L_404, L_406, NULL);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_407 = __this->___ctx;
-		NullCheck(L_407);
-		L_407->___globalAlpha = (1.0f);
-		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_408 = __this->___ctx;
-		NullCheck(L_408);
-		L_408->___textBaseline = 0;
+		(L_365)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_368);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_369 = L_365;
+		NullCheck(L_369);
+		(L_369)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)_stringLiteralFDE6536D2EFD28B3EB056FD24751447EADF284CD);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_370 = L_369;
+		double* L_371 = (double*)(&__this->___fpsLow);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_372;
+		L_372 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_373;
+		L_373 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789(L_371, _stringLiteral1EA9FDAF69DF72C9D1CF16DE8ADB89BCAF623EE6, L_372, NULL);
+		NullCheck(L_370);
+		(L_370)->SetAt(static_cast<il2cpp_array_size_t>(5), (String_t*)L_373);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_374 = L_370;
+		NullCheck(L_374);
+		(L_374)->SetAt(static_cast<il2cpp_array_size_t>(6), (String_t*)_stringLiteralB68FCA4E1B2BF83DCA235ED52E283620391EFE6E);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_375 = L_374;
+		List_1_tAF2833BCF7AB13A184BFFC2F17FA72478CA1686B* L_376 = __this->___enemies;
+		NullCheck(L_376);
+		int32_t L_377;
+		L_377 = List_1_get_Count_m06491E24E76E12248772D510B36BB496FE85048E_inline(L_376, NULL);
+		V_11 = L_377;
+		String_t* L_378;
+		L_378 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_11), NULL);
+		NullCheck(L_375);
+		(L_375)->SetAt(static_cast<il2cpp_array_size_t>(7), (String_t*)L_378);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_379 = L_375;
+		NullCheck(L_379);
+		(L_379)->SetAt(static_cast<il2cpp_array_size_t>(8), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_380 = L_379;
+		CHECKED_LOCAL_INIT(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_StaticInit,(InkGame_tB7C1B69BA9148CB626B207B05B00C3772B9F6BAA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		String_t* L_381;
+		L_381 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505((20.0), NULL);
+		NullCheck(L_380);
+		(L_380)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)9)), (String_t*)L_381);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_382 = L_380;
+		NullCheck(L_382);
+		(L_382)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)10)), (String_t*)_stringLiteral20E39C3AB7068FAFD9E4B868E16D2E5BC64D4952);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_383 = L_382;
+		double L_384;
+		L_384 = InkGame_bossAlive_m5F4CE3B10E760DCE2F93D10A572572090DA48DB0(__this, NULL);
+		String_t* L_385;
+		L_385 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505(L_384, NULL);
+		NullCheck(L_383);
+		(L_383)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)11)), (String_t*)L_385);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_386 = L_383;
+		NullCheck(L_386);
+		(L_386)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)12)), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_387 = L_386;
+		String_t* L_388;
+		L_388 = InkGame_Ns_m34BB0FB4359BE71A9681CE125F3ADB48D444B505((3.0), NULL);
+		NullCheck(L_387);
+		(L_387)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)13)), (String_t*)L_388);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_389 = L_387;
+		NullCheck(L_389);
+		(L_389)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)14)), (String_t*)_stringLiteralB50E1AA618B472ECC5125A3D08DDE1949168AF1B);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_390 = L_389;
+		List_1_tC885E3C17BC0093372E5C86B22C8EE1B38AB5ECE* L_391 = __this->___motes;
+		NullCheck(L_391);
+		int32_t L_392;
+		L_392 = List_1_get_Count_m199105777B0DFDF48570D687E3EF47F8183CAD8B_inline(L_391, NULL);
+		V_11 = L_392;
+		String_t* L_393;
+		L_393 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_11), NULL);
+		NullCheck(L_390);
+		(L_390)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)15)), (String_t*)L_393);
+		String_t* L_394;
+		L_394 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_390, NULL);
+		double L_395 = __this->___W;
+		float L_396 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_395/(2.0))),NULL));
+		double L_397 = __this->___H;
+		float L_398 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)il2cpp_codegen_subtract(L_397, (6.0))),NULL));
+		NullCheck(L_357);
+		InkCanvas_FillText_m5DAE26EB3A7B74E6CF4FD05763B63D1E27BDF7F9(L_357, L_394, L_396, L_398, NULL);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_399 = __this->___ctx;
+		NullCheck(L_399);
+		L_399->___globalAlpha = (1.0f);
+		InkCanvas_t0FF985D1341FE81EBBCCA89BB76CD06D93FF0ED6* L_400 = __this->___ctx;
+		NullCheck(L_400);
+		L_400->___textBaseline = 0;
 	}
 
-IL_0f42:
+IL_0ecb:
 	{
 		return;
 	}
