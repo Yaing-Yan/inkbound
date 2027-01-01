@@ -1,0 +1,68 @@
+# 墨界 INKBOUND · 墨潮篇 —— Unity 转译更新日志
+
+源网页：`index.html`（2764 行，`VER = version-080126`）。本文件记录 Unity 转译工程自身的改动；
+游戏内容（文案、数值、玩法、界面、存档格式）一律与网页版一致，不做改动。
+
+## 2027-01-01 · Unity 转译版
+
+### 新增
+- 从 `index.html` 逐函数转译为 Unity 工程（`InkBound/`），数值全部使用 double，
+  `Math.round` 统一转译为 `floor(x + 0.5)`。
+- 自研 Canvas 2D 兼容渲染层（`InkCanvas.cs`）：变换栈、路径、裁剪、描边斜接、耳切填充、
+  径向渐变、延迟文字提交；配合两个着色器（`Ink/Solid`、`Ink/Textured`）与离屏
+  RenderTexture，保真网页版的 `S.res` 渲染倍率（画布尺寸 = `round(W*BS) × round(H*BS)`）。
+- 存档与设置改用自写 JSON（`InkJson.cs`），保留原版的字段存在性校验与旧档兼容；
+  `localStorage` → `PlayerPrefs`；桌面与移动端导出/导入读写
+  `Application.persistentDataPath/inkbound_save.json`。
+- WebGL 端经 jslib 保持浏览器行为：Blob 下载导出、`input[type=file]` + `FileReader` 导入、
+  `navigator.vibrate` 震动、`prefers-color-scheme` 昼夜跟随、`innerWidth/innerHeight` 作为逻辑尺寸。
+- 打包开源楷体风格字体「霞鹜文楷 LXGW WenKai v1.530」（SIL OFL 1.1，许可证见
+  `Assets/Resources/Fonts/OFL.txt`），对应原网页字体栈 `'Kaiti SC','KaiTi','STKaiti','FangSong',serif`；
+  常规体对应字重 500，中等体对应字重 700。
+- 四平台构建脚本 `Editor/BuildAll.cs`（WebGL / Linux / Android / iOS）与一次性工程配置
+  `Editor/InkSetup.cs`；无头冒烟测试 `Editor/InkSmoke.cs`（自动打怪 bot，覆盖全部敌人与子弹类型）。
+- iOS 编译工作流 `.github/workflows/ios.yml`：macOS runner 上由 Unity 生成 Xcode 工程，
+  再用 `xcodebuild` 编译出 `.app`（无签名）。
+
+### 修复
+- 文字上下颠倒：Unity 的 `Rect` 在高度为负时不做归一化，动态字体的 `CharacterInfo.vert`
+  形如 `(x, 顶边 y, 宽, -高)`，原实现误用 `vert.yMax / vert.yMin`（实际是底边 / 顶边）。
+  改为直接使用 `vert.y` 与 `vert.y + vert.height`。
+- 夜间主题文字恒为黑色：Unity 动态字体图集格式为 `Alpha8`，RGB 无意义。
+  `Ink/Textured` 改为只取 alpha、颜色完全由顶点色决定。
+- WebGL 页面出现白框与 Unity 标志：改用自定义模板 `Assets/WebGLTemplates/InkBound`，
+  画布铺满窗口，页面样式与原网页一致（`background:#e7e2d4`、禁用选中与点按高亮、
+  `touch-action:none`），并随主题同步页面底色。
+- WebGL 编译失败：`Handheld` 在 WebGL 不存在，震动改为 `navigator.vibrate`（与原网页一致）。
+- 失焦即冻结：`runInBackground` 改为 true。网页版失焦只是进入暂停界面、仍然继续渲染，
+  失焦暂停由 `OnApplicationFocus → InkGame.OnBlur()` 负责。
+- 空场景：批量模式下新建的 GameObject 未写入场景文件，构建出的游戏无法启动；
+  `InkSetup` 现在会重新打开场景复核物体数量。
+- 键盘映射：`KeyCode` 的字母成员名是 `A…Z` 而非 `KeyA…KeyZ`，静态构造在运行时抛异常。
+
+### 已知差异（非内容改动）
+- 渲染目标按网页版逻辑取 `W*BS`，移动端不做超采样，因此在高分屏上与网页版一样会略微发虚。
+- 移动端帧率上限设为 60（网页版跟随浏览器刷新率）。
+- 打包字体为完整字库（约 26 MB × 2），WebGL 首次加载体积因此偏大。
+
+## 2027-01-01 · 开屏、更新日志与 iOS 发布
+
+### 新增
+- 开屏两屏，皆在游戏画面内以游戏自身笔法绘制（`Assets/Scripts/InkSplash.cs`）：
+  第一屏「UpFuture」工作室图标（朱印「上挑之箭」+ 名号 + 墨线），第二屏「MADE WITH UNITY」署名；
+  每屏 2.2 秒，首尾淡入淡出，任意点击 / 按键可跳过。四端一致。
+- 游戏内「更新日志」界面新增「Unity 转译版」条目（用户确认加入），列明四端同出、
+  内置霞鹜文楷、存档相通、输入与主题等事项；原有条目一字未动。
+- iOS 编译工作流改为「提交 Xcode 工程 + macOS runner 直接 `xcodebuild`」：
+  不跑 Unity、不需要 `UNITY_LICENSE`，产出未签名 `.app`（`.github/workflows/ios.yml`）。
+- 仓库配置 `.gitignore`（忽略 Library/Temp 与各平台构建产物，仅提交 `Builds/iOS`）、
+  `.gitattributes`（`UnityRuntime` 234 MB 走 Git LFS）。
+
+### 修复
+- WebGL 载入期间在深色系统下会先闪一片亮纸：模板按 `prefers-color-scheme` 预设页面底色。
+
+### 说明
+- 引擎自带开屏（Made with Unity 标志）已关闭：Unity 6.6 在 WebGL 上无法让自定义徽标与引擎标志
+  分先后（实测总是同屏出现），故改为全程在游戏画面内自行绘制，顺序固定为「UpFuture」→「MADE WITH UNITY」。
+- 许可证为 Unity Personal，但 Unity 6 已允许关闭 / 自定义开屏。
+

@@ -1,0 +1,37 @@
+# Unity 生成的缓存与本机状态
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/.utmp/
+/build/
+/[Rr]ecordings/
+/.vs/
+/.idea/
+/.gradle/
+/ExportedObj/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+
+# 构建产物默认不入库；只有 iOS 的 Xcode 工程要提交——
+# GitHub Actions 的 macOS runner 直接用 xcodebuild 编译它，不需要 Unity，也就不需要许可证。
+/Builds/*
+!/Builds/iOS/
+/Builds/iOS/DerivedData/
+/Builds/iOS/out/
+/Builds/iOS/Il2CppTempDirArtifacts/
+/Builds/iOS/Unity-iPhone.xcodeproj/xcuserdata/
+/Builds/iOS/Unity-iPhone.xcodeproj/project.xcworkspace/xcuserdata/
+/Builds/iOS/**/*.xcuserstate

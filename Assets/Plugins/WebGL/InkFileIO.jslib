@@ -1,0 +1,79 @@
+mergeInto(LibraryManager.library, {
+  // 与网页版 exportSave 相同：Blob + a[download] 触发浏览器下载。
+  InkDownload: function (namePtr, jsonPtr) {
+    try {
+      var name = UTF8ToString(namePtr), json = UTF8ToString(jsonPtr);
+      var blob = new Blob([json], { type: 'application/json' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1500);
+    } catch (e) { }
+  },
+
+  // 与网页版 importSave 相同：隐藏 input[type=file] + FileReader 读文本。
+  InkPickFile: function () {
+    try {
+      var inp = document.createElement('input');
+      inp.type = 'file';
+      inp.accept = '.json,application/json';
+      inp.style.display = 'none';
+      document.body.appendChild(inp);
+      inp.addEventListener('change', function () {
+        var f = inp.files[0];
+        inp.value = '';
+        if (!f) { inp.remove(); return; }
+        var rd = new FileReader();
+        rd.onload = function () {
+          window.InkPickedText = '' + rd.result;
+          window.InkPickedReady = 1;
+          inp.remove();
+        };
+        rd.onerror = function () {
+          window.InkPickedText = '';
+          window.InkPickedReady = 1;
+          inp.remove();
+        };
+        rd.readAsText(f);
+      });
+      inp.click();
+    } catch (e) { }
+  },
+
+  // C# 每帧轮询：取走一次已读到的文本（无内容时返回 0 即 null）。
+  InkPollPicked: function () {
+    if (window.InkPickedReady !== 1) return 0;
+    window.InkPickedReady = 0;
+    var t = window.InkPickedText || '';
+    window.InkPickedText = '';
+    return allocate(intArrayFromString(t), ALLOC_NORMAL);
+  },
+
+  // 与网页版 buzz 相同：navigator.vibrate 不存在时静默忽略。
+  InkVibrate: function (ms) {
+    try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) { }
+  },
+
+  // 与网页版 applyTheme 的 document.body.style.background = t.paper 对应。
+  InkSetPageColor: function (rgb) {
+    try {
+      var s = 'rgb(' + ((rgb >> 16) & 255) + ',' + ((rgb >> 8) & 255) + ',' + (rgb & 255) + ')';
+      document.body.style.background = s;
+      document.documentElement.style.background = s;
+      var cv = document.getElementById('unity-canvas');
+      if (cv) cv.style.background = s;
+    } catch (e) { }
+  },
+
+  InkCssWidth: function () { return window.innerWidth | 0; },
+  InkCssHeight: function () { return window.innerHeight | 0; },
+
+  InkSysDark: function () {
+    try {
+      return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 1 : 0;
+    } catch (e) { return 0; }
+  }
+});

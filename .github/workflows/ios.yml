@@ -1,0 +1,59 @@
+name: iOS
+
+# iOS 的最终编译必须在 macOS + Xcode 上完成。
+# 这里不跑 Unity：Xcode 工程由本地（Linux）用 BuildAll.BuildIOS 生成并提交，
+# runner 只负责 xcodebuild，因此不需要 Unity 许可证，也不需要 Docker。
+#
+# 产物是未签名的 .app；要装到真机或上架，自行用 Xcode 签名。
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  ios:
+    name: Build iOS (unsigned .app)
+    runs-on: macos-15
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Xcode version
+        run: xcodebuild -version
+
+      - name: Compile with Xcode
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project Builds/iOS/Unity-iPhone.xcodeproj \
+            -scheme Unity-iPhone \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath Builds/iOS/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package
+        run: |
+          set -euo pipefail
+          APP="$(find Builds/iOS/DerivedData/Build/Products -maxdepth 2 -name '*.app' -type d | head -1)"
+          echo "APP=$APP"
+          mkdir -p Builds/iOS/out
+          (cd "$(dirname "$APP")" && zip -qry "$GITHUB_WORKSPACE/Builds/iOS/out/InkBound-iOS-unsigned.zip" "$(basename "$APP")")
+          ls -lh Builds/iOS/out
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: InkBound-iOS-unsigned
+          path: Builds/iOS/out/InkBound-iOS-unsigned.zip
+          if-no-files-found: error
