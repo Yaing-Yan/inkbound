@@ -51,6 +51,7 @@ public partial class InkGame
         if (bannerT > 0) bannerT -= dt;
         if (mode == "menu") { updateMenuAnim(dt); updateMenuLife(dt); return; }
         if (mode != "play") return;
+        updateHud(dt);
 
         bossSpawnCD = Math.Max(0, bossSpawnCD - dt);
         for (int i = 0; i < 3; i++) if (ultCd[i] > 0) ultCd[i] = Math.Max(0, ultCd[i] - dt);

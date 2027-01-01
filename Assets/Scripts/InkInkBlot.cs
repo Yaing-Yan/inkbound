@@ -112,6 +112,7 @@ public partial class InkGame
             string act = inkAction; inkAction = "";
             inkPhase = 2; inkT = 0;
             if (act == "newGame") newGame();
+            else if (act == "loadGame") loadGame();
         }
         else if (inkPhase == 2 && inkT >= INK_RETREAT_DUR)
         {

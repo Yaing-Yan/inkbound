@@ -40,11 +40,11 @@ public partial class InkGame
 
     public bool handleTap(double x, double y)
     {
-        if (inkBusy) return true;              // 转场期间吞掉所有输入
+        if (inkBusy || panBusy) return true;   // 转场期间吞掉所有输入
         if (mode == "menu")
         {
             MenuBtns b = menuBtns();
-            if (b.cont != null && inRect(x, y, b.cont)) { loadGame(); return true; }
+            if (b.cont != null && inRect(x, y, b.cont)) { startInkTransition(x, y, "loadGame"); return true; }
             if (inRect(x, y, b.start)) { startInkTransition(x, y, "newGame"); return true; }
             if (inRect(x, y, b.exp)) { exportSave(); return true; }
             if (inRect(x, y, b.imp)) { importSave(); return true; }
@@ -120,17 +120,17 @@ public partial class InkGame
     public void OnKeyDown(string code)
     {
         if (!splashDone) { splashDone = true; return; }
-        if (inkBusy) return;
+        if (inkBusy || panBusy) return;
         keys[code] = true;
         if (code == "Space" || code == "ShiftLeft" || code == "ShiftRight")
         {
-            if (mode == "menu") { if (saveInfo != null) loadGame(); else newGame(); }
+            if (mode == "menu") { startInkTransition(W / 2, H / 2, saveInfo != null ? "loadGame" : "newGame"); }
             else tryDash();
         }
-        if (code == "Enter" && mode == "menu") newGame();
+        if (code == "Enter" && mode == "menu") startInkTransition(W / 2, H / 2, "newGame");
         if (code == "KeyC")
         {
-            if (mode == "menu") { if (saveInfo != null) loadGame(); }
+            if (mode == "menu" && saveInfo != null) startInkTransition(W / 2, H / 2, "loadGame");
             else if (mode == "over") revive();
             else if (mode == "play") camClose = !camClose;
         }
@@ -187,7 +187,7 @@ public partial class InkGame
     public void OnMouseDown(int button, double x, double y)
     {
         if (!splashDone) { splashDone = true; return; }
-        if (inkBusy) return;
+        if (inkBusy || panBusy) return;
         touchMode = false;
         mouse.x = x; mouse.y = y;
         Vec w = toWorld(mouse.x, mouse.y);
@@ -221,7 +221,7 @@ public partial class InkGame
     public void OnTouchStart(int id, double x, double y)
     {
         if (!splashDone) { splashDone = true; return; }
-        if (inkBusy) return;
+        if (inkBusy || panBusy) return;
         touchMode = true;
         if (mode == "log" || mode == "settings")
         {
@@ -342,12 +342,19 @@ public partial class InkGame
         shakeMag *= Math.Pow(0.0005, rdt);
         update(dt);
         updateInkTransition(dt);
-        // 圆形墨渍转场验收未通过，已停用；此处只记录模式切换并重置菜单入场
+        if (panT >= 0)
+        {
+            panT += raw > 0 ? raw : 0.016;
+            if (panT > PAN_DUR) panT = -1;
+        }
         if (mode != transMode)
         {
+            string prev = transMode;
             transMode = mode;
             transT = -1;
             if (mode == "menu") menuT = 0;
+            // 非墨迹转场：页面间用镜头平移
+            if (!inkBusy) startPan(prev, mode);
         }
         render();
     }

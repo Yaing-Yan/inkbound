@@ -461,6 +461,13 @@ public partial class InkGame
             bool ready = ultCd[i] <= 0 && ink >= u.cost;
             roundBtn(b, u.ic, Ns(u.cost) + "墨" + (touchMode ? "" : " " + u.key), ready ? 0.95 : 0.4,
                 ultCd[i] > 0 ? (double?)(1 - ultCd[i] / u.cd) : null);
+            if (hudUltReady[i] > 0.01)
+            {
+                ctx.globalAlpha = (float)(0.7 * hudUltReady[i]);
+                ctx.lineWidth = 2.4f;
+                sCircle(b.x, b.y, b.r + 3 + 9 * (1 - hudUltReady[i]), 2.0, i * 7 + 3);
+                ctx.globalAlpha = 1f;
+            }
         }
     }
 
@@ -515,6 +522,11 @@ public partial class InkGame
     {
         if (skillPts <= 0 || cardChoices.Count == 0 || mode != "play") return;
         RectD r = skillPanelRect();
+        // 入场：BackOut 上浮
+        double ent = hudSkillT < 0.36 ? InkDesign.BackOut(hudSkillT / 0.36) : 1;
+        ctx.Save();
+        ctx.Translate(0f, (float)((1 - ent) * 22));
+        ctx.globalAlpha = (float)Math.Min(1, hudSkillT / 0.18);
         ctx.fillStyle = paperA(0.94);
         ctx.FillRect((float)r.x, (float)r.y, (float)r.w, (float)r.h);
         ctx.fillStyle = INK; ctx.strokeStyle = INK;
@@ -537,112 +549,8 @@ public partial class InkGame
             font(Math.Min(12, cw / 8)); wrapText(c.d, x + cw / 2, r.y + 54, cw - 10, 14);
             if (!touchMode) { font(11); ctx.globalAlpha = 0.5f; ctx.FillText(new[] { "Z", "X", "V" }[i], (float)(x + cw / 2), (float)(r.y + r.h - 12)); ctx.globalAlpha = 1f; }
         }
+        ctx.Restore();
         ctx.lineWidth = 2f;
-    }
-
-    public void drawHUD()
-    {
-        ctx.strokeStyle = INK; ctx.fillStyle = INK; ctx.textAlign = 0; ctx.textBaseline = 0;
-        double bx = M + 14, by = M + 14, bw = Math.Min(180, W * 0.3), bh = 16;
-        heartDrop(bx - 2, by + bh / 2, 6, true);
-        ctx.lineWidth = 2f;
-        sRect(bx + 12, by, bw, bh, 1.5, 4);
-        double f = Math.Max(0, P.hp / P.maxhp);
-        ctx.Save(); ctx.BeginPath(); ctx.Rect((float)(bx + 12), (float)by, (float)(bw * f), (float)bh); ctx.Clip();
-        ctx.lineWidth = 1f; ctx.BeginPath();
-        for (double i = 0; i < bw + 30; i += 4)
-        {
-            ctx.MoveTo((float)(bx + 12 + i - 15), (float)by);
-            ctx.LineTo((float)(bx + 12 + i), (float)(by + bh));
-        }
-        ctx.Stroke(); ctx.Restore();
-        ctx.lineWidth = 2f;
-        font(14, 700); ctx.FillText(Ns(Math.Max(0, P.hp)) + "/" + Ns(P.maxhp), (float)(bx + bw + 20), (float)(by + bh - 2));
-        double ey = by + bh + 10;
-        font(13, 700); ctx.FillText("Lv " + Ns(lvl), (float)(bx - 2), (float)(ey + 8));
-        ctx.lineWidth = 1.5f;
-        sRect(bx + 34, ey, bw - 20, 7, 1, 8);
-        ctx.FillRect((float)(bx + 34), (float)ey, (float)((bw - 20) * Math.Min(1, xp / xpNeed())), 7f);
-        ctx.lineWidth = 2f;
-        font(12, 700); ctx.globalAlpha = 0.85f;
-        ctx.FillText("墨 " + Ns(ink) + " · 械 " + WEAPONS[weapon].n + " · 筑 " + structures.Count +
-            (blueprint != null ? (" · 图纸「" + BUILDS[blueprint.Value].n + "」") : ""), (float)(bx - 2), (float)(ey + 28));
-        ctx.globalAlpha = 1f;
-        if (combo >= 2) { font(Math.Min(22 + combo, 38), 700); ctx.FillText("连击 ×" + Ns(combo), (float)(bx - 2), (float)(ey + 58)); }
-        double wf = narrowUI() ? 17 : 22;
-        ctx.textAlign = 2; font(wf, 700);
-        ctx.FillText("得分 " + Ns(score), (float)(W - M - 12), (float)(M + 24));
-        font(narrowUI() ? 12 : 15);
-        ctx.FillText("墨潮 · 第 " + Ns(curTier() + 1) + " 阶", (float)(W - M - 12), (float)(M + 24 + wf));
-        List<Enemy> bosses = bossList();
-        double bbw = Math.Min(320, W * 0.42);
-        for (int i = 0; i < bosses.Count; i++)
-        {
-            Enemy b = bosses[i];
-            double bby = M + 18 + i * 30, bbx = W / 2 - bbw / 2;
-            ctx.lineWidth = 2f; sRect(bbx, bby, bbw, 12, 1.5, i * 3);
-            ctx.Save(); ctx.BeginPath(); ctx.Rect((float)bbx, (float)bby, (float)(bbw * Math.Max(0, b.hp / b.maxhp)), 12f); ctx.Clip();
-            ctx.lineWidth = 1f; ctx.BeginPath();
-            for (double k = 0; k < bbw + 26; k += 5)
-            {
-                ctx.MoveTo((float)(bbx + k - 13), (float)bby);
-                ctx.LineTo((float)(bbx + k), (float)(bby + 12));
-            }
-            ctx.Stroke(); ctx.Restore();
-            ctx.textAlign = 2; font(13, 700);
-            ctx.FillText(BOSSNAME[b.type], (float)(bbx - 8), (float)(bby + 11));
-            ctx.textAlign = 0; font(11, 700); ctx.globalAlpha = 0.7f;
-            string tag = "";
-            if (b.type == "shot") tag = b.sweeping ? "环射中" : (b.swWind > 0 ? "蓄环" : ("环射 " + Ns(Math.Ceiling(b.sw)) + "息"));
-            if (b.type == "dragon") tag = b.st == "charge" ? "疾冲" : (b.st == "tele" ? "锁定" : "游走");
-            if (b.hp < b.maxhp * 0.5) tag += (tag.Length > 0 ? " · " : "") + "狂暴";
-            ctx.FillText(tag, (float)(bbx + bbw + 8), (float)(bby + 11));
-            ctx.globalAlpha = 1f; ctx.lineWidth = 2f;
-        }
-        drawSkillPanel();
-        roundBtn(pauseBtnPos(), "歇", touchMode ? "" : "Esc", 0.85);
-        Btn d = dashBtnPos();
-        roundBtn(d, "冲", touchMode ? "" : "空格", P.dashCd > 0 ? 0.35 : 0.9,
-            P.dashCd > 0 ? (double?)(1 - P.dashCd / (1.5 * P.stats.dcd)) : null);
-        roundBtn(zoomBtnPos(), camClose ? "远" : "近", touchMode ? "" : "C", 0.8);
-        roundBtn(buildBtnPos(), "筑", touchMode ? "" : "B", tray == "build" ? 1 : 0.85);
-        roundBtn(weapBtnPos(), "械", touchMode ? "" : "F", tray == "weapon" ? 1 : 0.85);
-        if (blueprint != null) roundBtn(cancelBtnPos(), "弃", touchMode ? "" : "Esc", 0.8);
-        drawTray();
-        drawUltBtns();
-        if (touchMode)
-        {
-            if (sticksMove != null)
-            {
-                ctx.globalAlpha = 0.35f;
-                sCircle(sticksMove.sx, sticksMove.sy, 46, 2, 1);
-                fillCircle(sticksMove.x, sticksMove.y, 16);
-                ctx.globalAlpha = 1f;
-            }
-            if (sticksAim != null)
-            {
-                ctx.globalAlpha = 0.35f;
-                sCircle(sticksAim.sx, sticksAim.sy, 46, 2, 2);
-                fillCircle(sticksAim.x, sticksAim.y, 16);
-                ctx.globalAlpha = 1f;
-            }
-        }
-        ctx.textAlign = 0;
-        if (bannerT > 0 && mode == "play")
-        {
-            ctx.globalAlpha = (float)Math.Min(1, bannerT); ctx.textAlign = 1;
-            font(Math.Min(48, W / 10), 700); ctx.FillText(bannerTxt, (float)(W / 2), (float)(H / 2 - 100));
-            ctx.globalAlpha = 1f;
-        }
-        if (S.showFps)
-        {
-            ctx.textAlign = 1; ctx.textBaseline = 1; ctx.globalAlpha = 0.55f;
-            font(12, 500);
-            ctx.FillText("FPS " + fps.ToString("F0", CultureInfo.InvariantCulture) + " · " + msAvg.ToString("F1", CultureInfo.InvariantCulture) + "ms · 低 " +
-                fpsLow.ToString("F0", CultureInfo.InvariantCulture) + " · 敌 " + enemies.Count + "/" + Ns(MAX_NORMAL) + "+" + Ns(bossAlive()) + "/" + Ns(MAX_BOSS) +
-                " · 墨气 " + motes.Count, (float)(W / 2), (float)(H - 6));
-            ctx.globalAlpha = 1f; ctx.textBaseline = 0;
-        }
     }
 
     public void drawCursor()
