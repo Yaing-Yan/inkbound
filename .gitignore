@@ -32,6 +32,8 @@ crashlytics-build.properties
 /Builds/iOS/DerivedData/
 /Builds/iOS/out/
 /Builds/iOS/Il2CppTempDirArtifacts/
+# IL2CPP 为 x86_64 宿主（macos-15-intel）准备的产物；工作流固定 macos-15（arm64），用不到。
+/Builds/iOS/Il2CppOutputProject/IL2CPP/build/deploy_x86_64/
 /Builds/iOS/Unity-iPhone.xcodeproj/xcuserdata/
 /Builds/iOS/Unity-iPhone.xcodeproj/project.xcworkspace/xcuserdata/
 /Builds/iOS/**/*.xcuserstate

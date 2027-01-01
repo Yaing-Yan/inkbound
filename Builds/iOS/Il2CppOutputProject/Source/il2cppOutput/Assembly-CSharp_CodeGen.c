@@ -383,7 +383,8 @@ extern void Parser_ObjV_mE7F2798273D2EF7061AC46D88AFB71B6C2E6DF15 (void);
 extern void Parser_ArrV_mD96EA9559EDB288FBC910F96CD6C1A2556A0869E (void);
 extern void Parser_StrV_m6C4B2942C36BA38111BF66935D3C3A97B480F5F3 (void);
 extern void Parser_NumV_m6016934686B458BA333A8020F476ACA2512D55BB (void);
-static Il2CppMethodPointer s_methodPointers[376] = 
+extern void InkSplashLogo__cctor_m4922CA5242361299EB5E0F4FB166994FB8B7C627 (void);
+static Il2CppMethodPointer s_methodPointers[377] = 
 {
 	InkBlitter_OnRenderImage_m38F7F3D8FC7F03DFB6F54AE22BE61BF66C5438B4,
 	InkBlitter__ctor_mCC7134A1A06188AC2A369C18D082CB7E7BD58466,
@@ -761,12 +762,13 @@ static Il2CppMethodPointer s_methodPointers[376] =
 	Parser_ArrV_mD96EA9559EDB288FBC910F96CD6C1A2556A0869E,
 	Parser_StrV_m6C4B2942C36BA38111BF66935D3C3A97B480F5F3,
 	Parser_NumV_m6016934686B458BA333A8020F476ACA2512D55BB,
+	InkSplashLogo__cctor_m4922CA5242361299EB5E0F4FB166994FB8B7C627,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	376,
+	377,
 	s_methodPointers,
 	0,
 	NULL,
