@@ -579,19 +579,7 @@ public partial class InkGame
     {
         if (mode == "over") return;
         ctx.strokeStyle = INK; ctx.fillStyle = INK;
-        if (S.trail && P.trail.Count > 2)
-        {
-            ctx.lineWidth = 2f;
-            for (int i = 1; i < P.trail.Count; i++)
-            {
-                ctx.globalAlpha = (float)(i / (double)P.trail.Count * 0.25);
-                ctx.BeginPath();
-                ctx.MoveTo((float)P.trail[i - 1].x, (float)P.trail[i - 1].y);
-                ctx.LineTo((float)P.trail[i].x, (float)P.trail[i].y);
-                ctx.Stroke();
-            }
-            ctx.globalAlpha = 1f;
-        }
+        if (S.trail) drawPlayerTrail();
         if (wardT > 0)
         {
             ctx.fillStyle = paperA(0.5);
@@ -601,7 +589,7 @@ public partial class InkGame
             sCircle(P.x, P.y, 150, 4, 7);
             ctx.globalAlpha = 1f;
         }
-        if (P.inv > 0 && wardT <= 0 && Math.Floor(time * 14) % 2 == 0) return;
+        drawPlayerInv();
         double nx = Math.Cos(aimA), ny = Math.Sin(aimA);
         ctx.lineWidth = 2.2f;
         sCircle(P.x, P.y, P.r, 1.6, 1);
@@ -612,6 +600,15 @@ public partial class InkGame
         ctx.MoveTo((float)t1x, (float)t1y); ctx.LineTo((float)(bx + px), (float)(by + py)); ctx.LineTo((float)(bx - px), (float)(by - py));
         ctx.ClosePath(); ctx.Fill();
         fillCircle(P.x + nx * 4, P.y + ny * 4, 3);
+        // 受击瞬间：本体圆闪白，描边保持墨色
+        if (pHurtT >= 0 && pHurtT < 0.09)
+        {
+            ctx.fillStyle = PAPER;
+            fillCircle(P.x, P.y, P.r - 0.8);
+            ctx.fillStyle = INK;
+        }
+        drawPlayerHurt();
+        drawPlayerDash();
         if (P.dashCd > 0 && mode == "play")
         {
             double f = 1 - P.dashCd / (1.5 * P.stats.dcd);

@@ -1189,6 +1189,7 @@ public partial class InkGame
     public void boom(double x, double y, double rad, double dmg)
     {
         splat(x, y, rad * 0.32); burst(x, y, 18); shake(6); fxRing(x, y, 6, rad * 1.2, 0.35, 3);
+        playerDashFx();
         for (int j = enemies.Count - 1; j >= 0; j--)
         {
             if (j >= enemies.Count) continue;
@@ -1261,6 +1262,7 @@ public partial class InkGame
         splat(P.x, P.y, 12 + dmg * 2); burst(P.x, P.y, 12 + dmg * 2);
         floats.Add(new FloatTxt { x = P.x, y = P.y - 20, txt = "-" + Ns(dmg), life = 0.8 });
         double a = Math.Atan2(P.y - sy, P.x - sx);
+        playerHurtFx(a);
         mvP(P, Math.Cos(a) * 28, Math.Sin(a) * 28);
         if (P.hp <= 0)
         {
