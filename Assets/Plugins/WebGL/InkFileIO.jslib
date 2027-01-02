@@ -84,6 +84,10 @@ mergeInto(LibraryManager.library, {
     } catch (e) { }
   },
 
+  // 测试用状态桥：默认关闭（window.__inkBot 未设置时不产生任何开销）。
+  InkBotOn: function () { try { return window.__inkBot ? 1 : 0; } catch (e) { return 0; } },
+  InkSetState: function (ptr) { try { window.__inkState = UTF8ToString(ptr); } catch (e) { } },
+
   InkCssWidth: function () { return window.innerWidth | 0; },
   InkCssHeight: function () { return window.innerHeight | 0; },
 

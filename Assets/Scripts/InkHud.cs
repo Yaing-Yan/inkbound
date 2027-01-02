@@ -195,7 +195,7 @@ public partial class InkGame
             }
         }
         ctx.textAlign = 0;
-        if (bannerT > 0 && mode == "play")
+        if (bannerT > 0 && mode == "play" && bossIntroT < 0)
         {
             ctx.globalAlpha = (float)Math.Min(1, bannerT); ctx.textAlign = 1;
             font(Math.Min(48, W / 10), 700); ctx.FillText(bannerTxt, (float)(W / 2), (float)(H / 2 - 100));

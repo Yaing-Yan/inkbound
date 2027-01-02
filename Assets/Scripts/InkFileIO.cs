@@ -12,12 +12,16 @@ public static class InkFileIO
     [DllImport("__Internal")] static extern void InkPickFile();
     [DllImport("__Internal")] static extern int InkPickedLen();
     [DllImport("__Internal")] static extern int InkPickedCopy(byte[] buf, int maxLen);
+    [DllImport("__Internal")] static extern int InkBotOn();
+    [DllImport("__Internal")] static extern void InkSetState(string s);
     [DllImport("__Internal")] static extern int InkCssWidth();
     [DllImport("__Internal")] static extern int InkCssHeight();
     [DllImport("__Internal")] static extern int InkSysDark();
     [DllImport("__Internal")] static extern void InkVibrate(int ms);
     [DllImport("__Internal")] static extern void InkSetPageColor(int rgb);
 
+    public static int BotOn() { try { return InkBotOn(); } catch { return 0; } }
+    public static void SetState(string s) { try { InkSetState(s); } catch { } }
     public static void Download(string name, string json) { InkDownload(name, json); }
     public static void PickFile() { InkPickFile(); }
     // 未就绪返回 null；就绪则把文本拷进托管缓冲区（空文件返回 ""）。

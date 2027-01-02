@@ -269,6 +269,9 @@ public class InkBoot : MonoBehaviour
         cv.Flush();
         BuildMesh();
 
+#if UNITY_WEBGL && !UNITY_EDITOR
+        if (++botFrame % 3 == 0 && InkFileIO.BotOn() != 0) PushBotState();
+#endif
         if (!diagDone && cv.verts.Count > 0)
         {
             diagDone = true;
@@ -290,6 +293,34 @@ public class InkBoot : MonoBehaviour
                       " camPos=" + camInk.transform.position);
         }
     }
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+    int botFrame = 0;
+    readonly System.Text.StringBuilder botSb = new System.Text.StringBuilder(512);
+
+    // 测试用状态桥：把玩家 / 敌人 / 敌弹 / 镜头推给页面，供自动游玩 bot 读取
+    void PushBotState()
+    {
+        var sb = botSb;
+        sb.Length = 0;
+        sb.Append((int)game.P.x).Append(',').Append((int)game.P.y).Append(',').Append((int)game.P.hp).Append('|');
+        for (int i = 0; i < game.enemies.Count && i < 24; i++)
+        {
+            var e = game.enemies[i];
+            if (i > 0) sb.Append(';');
+            sb.Append((int)e.x).Append(',').Append((int)e.y).Append(',').Append((int)e.r).Append(',').Append(e.type);
+        }
+        sb.Append('|');
+        for (int i = 0; i < game.ebullets.Count && i < 80; i++)
+        {
+            var b = game.ebullets[i];
+            if (i > 0) sb.Append(';');
+            sb.Append((int)b.x).Append(',').Append((int)b.y).Append(',').Append((int)b.vx).Append(',').Append((int)b.vy);
+        }
+        sb.Append('|').Append((int)(game.cs * 1000)).Append(',').Append((int)game.cox).Append(',').Append((int)game.coy);
+        InkFileIO.SetState(sb.ToString());
+    }
+#endif
 
     void PollSize()
     {
