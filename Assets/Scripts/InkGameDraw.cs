@@ -339,7 +339,7 @@ public partial class InkGame
             case "spiker":
                 {
                     sCircle(e.x, e.y, e.r, 2, e.t);
-                    if (fl) fillCircle(e.x, e.y, e.r);
+                    if (fl) fillCircle(e.x, e.y, e.r * 0.55);
                     else { fillCircle(e.x, e.y, 3); if (e.elite) hatchCircle(e.x, e.y, e.r, 5); }
                     for (int k = 0; k < 8; k++)
                     {
@@ -351,7 +351,7 @@ public partial class InkGame
             case "mini":
                 {
                     sCircle(e.x, e.y, e.r, 1.5, e.t);
-                    if (fl) fillCircle(e.x, e.y, e.r); else fillCircle(e.x, e.y, 2);
+                    if (fl) fillCircle(e.x, e.y, e.r * 0.55); else fillCircle(e.x, e.y, 2);
                 }
                 break;
             case "shooter":
@@ -392,7 +392,7 @@ public partial class InkGame
                         }
                     ctx.lineWidth = 2f;
                     sCircle(e.x, e.y, e.r, 2, e.t);
-                    if (fl) fillCircle(e.x, e.y, e.r);
+                    if (fl) fillCircle(e.x, e.y, e.r * 0.55);
                     else
                     {
                         double a = Math.Atan2(P.y - e.y, P.x - e.x);
@@ -405,7 +405,7 @@ public partial class InkGame
             case "splitter":
                 {
                     sCircle(e.x, e.y, e.r, 4, e.t);
-                    if (fl) fillCircle(e.x, e.y, e.r);
+                    if (fl) fillCircle(e.x, e.y, e.r * 0.55);
                     else
                     {
                         ctx.lineWidth = 1.5f; sCircle(e.x, e.y, e.r * 0.55, 3, e.t + 5); ctx.lineWidth = 2f;
@@ -426,7 +426,7 @@ public partial class InkGame
                     double aa = Math.Atan2(P.y - e.y, P.x - e.x);
                     double ix = e.x + Math.Cos(aa) * 12, iy = e.y + Math.Sin(aa) * 12;
                     sCircle(ix, iy, e.r * 0.45, 2, e.t + 3);
-                    if (fl) fillCircle(e.x, e.y, e.r); else fillCircle(ix + Math.Cos(aa) * 5, iy + Math.Sin(aa) * 5, 7);
+                    if (fl) fillCircle(e.x, e.y, e.r * 0.55); else fillCircle(ix + Math.Cos(aa) * 5, iy + Math.Sin(aa) * 5, 7);
                 }
                 break;
             case "shot":
@@ -525,7 +525,7 @@ public partial class InkGame
                     double a = Math.Atan2(P.y - e.y, P.x - e.x);
                     sLine(e.x + Math.Cos(a + 2.4) * e.r, e.y + Math.Sin(a + 2.4) * e.r, e.x + Math.Cos(a + 2.7) * (e.r + 26), e.y + Math.Sin(a + 2.7) * (e.r + 26), 2, 1);
                     sLine(e.x + Math.Cos(a - 2.4) * e.r, e.y + Math.Sin(a - 2.4) * e.r, e.x + Math.Cos(a - 2.7) * (e.r + 26), e.y + Math.Sin(a - 2.7) * (e.r + 26), 2, 2);
-                    if (fl) fillCircle(e.x, e.y, e.r * 0.9);
+                    if (fl) fillCircle(e.x, e.y, e.r * 0.5);
                     else
                     {
                         ctx.fillStyle = PAPER; fillCircle(e.x + Math.Cos(a) * 14, e.y + Math.Sin(a) * 14, 11);
@@ -557,6 +557,7 @@ public partial class InkGame
                 }
                 break;
         }
+        drawEnemyHit(e);
     }
 
     public void drawFxRings()
@@ -762,6 +763,7 @@ public partial class InkGame
         drawMotes();
         foreach (var e in enemies) if (isBoss(e)) drawBossAura(e);
         foreach (var e in enemies) drawEnemy(e);
+        drawDeathMarks();
         drawFxRings();
         foreach (var wv in waves)
         {

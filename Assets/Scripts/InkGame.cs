@@ -47,6 +47,8 @@ public class Enemy
     public string type;
     public double x, y, r, hp, maxhp, spd, val, dmg, t, flash, kbx, kby, sHit, tier;
     public double slowF = 1, bt;
+    public double hitT = -1, hitA = 0;
+    public bool phaseFx;
     public bool elite;
     public double t1, t2, t3;
     public string st;
@@ -1197,7 +1199,7 @@ public partial class InkGame
             if (e == null) continue;
             if (Hypot(e.x - x, e.y - y) < rad + e.r)
             {
-                e.hp -= dmg; e.flash = 0.12;
+                e.hp -= dmg; e.flash = 0.12; enemyHitFx(e, Math.Atan2(e.y - y, e.x - x));
                 double a = Math.Atan2(e.y - y, e.x - x);
                 if (!isBoss(e)) { e.kbx += Math.Cos(a) * 220; e.kby += Math.Sin(a) * 220; }
                 if (e.hp <= 0) killEnemy(e, j);
@@ -1281,7 +1283,7 @@ public partial class InkGame
         ink += Math.Max(1, JRound(e.val / 4));
         gainXp(JRound(e.val * 0.6));
         floats.Add(new FloatTxt { x = e.x, y = e.y - e.r, txt = "+" + Ns(gain), life = 0.9 });
-        splat(e.x, e.y, e.r * 1.05); burst(e.x, e.y, 10 + Math.Floor(e.r / 2));
+        splat(e.x, e.y, e.r * 1.05); burst(e.x, e.y, 10 + Math.Floor(e.r / 2)); deathFx(e);
         if ((e.type == "worm" || e.type == "dragon") && e.segs != null) foreach (var s in e.segs) splat(s.x, s.y, 7);
         if (e.type == "splitter")
         {
@@ -1302,7 +1304,7 @@ public partial class InkGame
                 if (o == null) continue;
                 if (Hypot(o.x - e.x, o.y - e.y) < 95)
                 {
-                    o.hp -= P.stats.splash; o.flash = 0.1;
+                    o.hp -= P.stats.splash; o.flash = 0.1; enemyHitFx(o, Math.Atan2(o.y - e.y, o.x - e.x));
                     if (o.hp <= 0) killEnemy(o, j);
                 }
             }

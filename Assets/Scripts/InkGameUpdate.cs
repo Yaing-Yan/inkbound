@@ -53,6 +53,7 @@ public partial class InkGame
         if (mode != "play") return;
         updateHud(dt);
         updatePlayerFx(dt);
+        updateEnemyFx(dt);
 
         bossSpawnCD = Math.Max(0, bossSpawnCD - dt);
         for (int i = 0; i < 3; i++) if (ultCd[i] > 0) ultCd[i] = Math.Max(0, ultCd[i] - dt);
@@ -117,7 +118,7 @@ public partial class InkGame
                 if (d <= wv.r + e.r && d >= pr - 40)
                 {
                     wv.hit.Add(e);
-                    e.hp -= wv.dmg; e.flash = 0.15;
+                    e.hp -= wv.dmg; e.flash = 0.15; enemyHitFx(e, Math.Atan2(e.y - wv.y, e.x - wv.x));
                     double a = Math.Atan2(e.y - wv.y, e.x - wv.x);
                     if (!isBoss(e)) { e.kbx += Math.Cos(a) * 420; e.kby += Math.Sin(a) * 420; }
                     burst(e.x, e.y, 6);
@@ -321,7 +322,7 @@ public partial class InkGame
                         if (e == null) continue;
                         if (Hypot(e.x - s.x, e.y - s.y) < 95 + e.r)
                         {
-                            e.hp -= 3; e.flash = 0.1; burst(e.x, e.y, 3); any = true;
+                            e.hp -= 3; e.flash = 0.1; burst(e.x, e.y, 3); enemyHitFx(e, Math.Atan2(e.y - s.y, e.x - s.x)); any = true;
                             if (e.hp <= 0) killEnemy(e, j);
                         }
                     }
@@ -350,7 +351,7 @@ public partial class InkGame
                     {
                         s.atkCd = 0.6;
                         double dmg = 2 + (drumNear(drums, s.x, s.y) > 1 ? 1 : 0);
-                        tg.hp -= dmg; tg.flash = 0.1;
+                        tg.hp -= dmg; tg.flash = 0.1; enemyHitFx(tg, Math.Atan2(tg.y - s.y, tg.x - s.x));
                         if (!isBoss(tg)) { tg.kbx += Math.Cos(s.a) * 120; tg.kby += Math.Sin(s.a) * 120; }
                         burst(tg.x, tg.y, 4);
                         if (tg.hp <= 0) { int j = enemies.IndexOf(tg); if (j >= 0) killEnemy(tg, j); }
@@ -376,6 +377,8 @@ public partial class InkGame
         {
             Enemy e = enemies[ei];
             if (e == null) continue;
+            if (e.hitT >= 0) { e.hitT += dt; if (e.hitT > 0.22) e.hitT = -1; }
+            if (e.hp < e.maxhp * 0.5 && !e.phaseFx) { e.phaseFx = true; fxRing(e.x, e.y, e.r, e.r * 3.2, 0.7, 6); shake(6); }
             double edt = dt * enemyTS * (e.slowF != 0 ? e.slowF : 1);
             e.t += dt; e.flash -= dt; e.sHit -= dt;
             mv(e, e.kbx * dt, e.kby * dt);
@@ -723,7 +726,7 @@ public partial class InkGame
                     if (e == null) continue;
                     if (enemyHitB(e, b))
                     {
-                        e.hp -= b.dmg; e.flash = 0.09;
+                        e.hp -= b.dmg; e.flash = 0.09; enemyHitFx(e, Math.Atan2(b.vy, b.vx));
                         if (!isBoss(e)) { e.kbx += b.vx * 0.12; e.kby += b.vy * 0.12; }
                         burst(b.x, b.y, 3);
                         if (isBoss(e) && S.bossfx != 0 && rnd() < 0.5)
