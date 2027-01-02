@@ -721,6 +721,7 @@ public partial class InkGame
         double fit = Math.Min(W / ww, H / hh);
         double tz = camClose ? Math.Max(1, fit * 1.9) : fit;
         cs += (tz - cs) * (1 - Math.Exp(-9 * Math.Min(0.05, dtr)));
+        if (bossIntroT >= 0) cs *= 1 - 0.05 * bossIntroPulse();
         if (!camClose && Math.Abs(cs - fit) < 0.003) cs = fit;
         if (ww * cs <= W) cox = (W - ww * cs) / 2;
         else { cox = W / 2 - P.x * cs; cox = Math.Min(0, Math.Max(W - ww * cs, cox)); }
@@ -961,6 +962,7 @@ public partial class InkGame
 
     public void bossIntroFX(Enemy e)
     {
+        bossIntroStart(e);
         fxRing(e.x, e.y, e.r * 0.6, e.r * 7, 0.85, 7);
         fxRing(e.x, e.y, e.r * 0.4, e.r * 4, 0.55, 3);
         for (int k = 0; k < 6; k++) splat(e.x + rand(-70, 70), e.y + rand(-70, 70), rand(12, 30));

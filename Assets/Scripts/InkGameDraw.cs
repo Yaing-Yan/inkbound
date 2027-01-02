@@ -882,6 +882,7 @@ public partial class InkGame
             ctx.FillText(f.txt, (float)f.x, (float)f.y);
         }
         ctx.globalAlpha = 1f;
+        drawBossIntro();
         drawHUD();
         if (mode == "over") drawOver();
         if (mode == "pause") drawPause();

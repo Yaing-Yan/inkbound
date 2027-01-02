@@ -54,6 +54,7 @@ public partial class InkGame
         updateHud(dt);
         updatePlayerFx(dt);
         updateEnemyFx(dt);
+        updateBossFx(dt);
 
         bossSpawnCD = Math.Max(0, bossSpawnCD - dt);
         for (int i = 0; i < 3; i++) if (ultCd[i] > 0) ultCd[i] = Math.Max(0, ultCd[i] - dt);
@@ -378,7 +379,7 @@ public partial class InkGame
             Enemy e = enemies[ei];
             if (e == null) continue;
             if (e.hitT >= 0) { e.hitT += dt; if (e.hitT > 0.22) e.hitT = -1; }
-            if (e.hp < e.maxhp * 0.5 && !e.phaseFx) { e.phaseFx = true; fxRing(e.x, e.y, e.r, e.r * 3.2, 0.7, 6); shake(6); }
+            if (e.hp < e.maxhp * 0.5 && !e.phaseFx) { e.phaseFx = true; bossPhaseFx(e); }
             double edt = dt * enemyTS * (e.slowF != 0 ? e.slowF : 1);
             e.t += dt; e.flash -= dt; e.sHit -= dt;
             mv(e, e.kbx * dt, e.kby * dt);
