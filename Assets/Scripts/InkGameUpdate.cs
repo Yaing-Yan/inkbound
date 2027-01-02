@@ -448,7 +448,7 @@ public partial class InkGame
                                 ebullets.Add(new EBullet
                                 {
                                     x = e.x + Math.Cos(aa) * e.r, y = e.y + Math.Sin(aa) * e.r,
-                                    vx = Math.Cos(aa) * 225, vy = Math.Sin(aa) * 225, life = 4.5, dmg = 2
+                                    vx = Math.Cos(aa) * 225, vy = Math.Sin(aa) * 225, life = 4.5, dmg = 2, kind = "ring"
                                 });
                             }
                             fxRing(e.x, e.y, e.r, e.r + 120, 0.45, 3); shake(6);
@@ -489,7 +489,7 @@ public partial class InkGame
                                     ebullets.Add(new EBullet
                                     {
                                         x = e.x + Math.Cos(aa) * e.r, y = e.y + Math.Sin(aa) * e.r,
-                                        vx = Math.Cos(aa) * 250, vy = Math.Sin(aa) * 250, life = 5, dmg = sdmg, soft = true
+                                        vx = Math.Cos(aa) * 250, vy = Math.Sin(aa) * 250, life = 5, dmg = sdmg, soft = true, kind = "soft"
                                     });
                                 }
                                 e.swA += e.orb * 0.16; e.swDone += 0.16;

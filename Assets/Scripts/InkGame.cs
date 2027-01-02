@@ -62,7 +62,7 @@ public class Enemy
 }
 
 public class Bullet { public double x, y, vx, vy, r, life, dmg, pierce, bounce, t; public string kind; }
-public class EBullet { public double x, y, vx, vy, life, dmg; public bool soft; }
+public class EBullet { public double x, y, vx, vy, life, dmg; public bool soft; public string kind = "normal"; }
 public class Part { public double x, y, vx, vy, life, r; }
 public class DecalPt { public double x, y, r, sq, rot; }
 public class Decal { public List<DecalPt> pts; public double a; }

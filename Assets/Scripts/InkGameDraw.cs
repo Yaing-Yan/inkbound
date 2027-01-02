@@ -171,13 +171,20 @@ public partial class InkGame
 
     public void drawWarn(Warn w)
     {
-        ctx.strokeStyle = INK; ctx.lineWidth = 2f;
-        ctx.globalAlpha = (float)(0.4 + 0.4 * Math.Sin(time * 14));
-        double r = 20 * (w.t / 0.9);
-        sCircle(w.x, w.y, r + 4, 2, 1);
-        double a = time * 6;
-        sLine(w.x + Math.Cos(a) * r, w.y + Math.Sin(a) * r, w.x - Math.Cos(a) * r, w.y - Math.Sin(a) * r, 1, 2);
-        sLine(w.x + Math.Cos(a + 1.57) * r, w.y + Math.Sin(a + 1.57) * r, w.x - Math.Cos(a + 1.57) * r, w.y - Math.Sin(a + 1.57) * r, 1, 3);
+        double u = Math.Max(0, Math.Min(1, w.t / 0.9));   // 1 → 0（倒计时）
+        ctx.strokeStyle = INK; ctx.fillStyle = INK;
+        // 外圈固定、不闪烁
+        ctx.globalAlpha = 0.85f;
+        ctx.lineWidth = 2.6f;
+        sCircle(w.x, w.y, 22, 2, 1);
+        // 内圆随时间收缩，给出倒计时
+        ctx.globalAlpha = 0.55f;
+        fillCircle(w.x, w.y, 20 * u);
+        // 中心十字固定
+        ctx.globalAlpha = 0.7f;
+        ctx.lineWidth = 2f;
+        sLine(w.x - 8, w.y, w.x + 8, w.y, 1, 2);
+        sLine(w.x, w.y - 8, w.x, w.y + 8, 1, 3);
         ctx.globalAlpha = 1f;
     }
 
@@ -802,6 +809,13 @@ public partial class InkGame
                 ctx.lineWidth = 2.6f; sCircle(b.x, b.y, b.r, 1.6, b.t * 7);
                 ctx.lineWidth = 2f; fillCircle(b.x, b.y, 1.6);
             }
+            else if (b.kind == "ult")
+            {
+                // 技能弹：环 + 核心
+                ctx.lineWidth = 2f;
+                sCircle(b.x, b.y, b.r, 1.4, b.x);
+                fillCircle(b.x, b.y, b.r * 0.42);
+            }
             else
             {
                 fillCircle(b.x, b.y, b.r);
@@ -818,11 +832,31 @@ public partial class InkGame
         {
             double s = Hypot(b.vx, b.vy);
             if (s == 0) s = 1;
-            if (b.soft) { ctx.globalAlpha = 0.8f; ctx.lineWidth = 1.6f; }
-            sLine(b.x - b.vx / s * 10, b.y - b.vy / s * 10, b.x + b.vx / s * 4, b.y + b.vy / s * 4, 1, b.x);
-            fillCircle(b.x + b.vx / s * 4, b.y + b.vy / s * 4, b.soft ? 1.7 : 2);
-            ctx.globalAlpha = 1f; ctx.lineWidth = 2f;
+            double hx = b.x + b.vx / s * 4, hy = b.y + b.vy / s * 4;
+            if (b.kind == "ring")
+            {
+                // 高危险：加粗弹体 + 外环
+                ctx.lineWidth = 2.4f;
+                sLine(b.x - b.vx / s * 12, b.y - b.vy / s * 12, hx, hy, 1, b.x);
+                fillCircle(hx, hy, 3.0);
+                ctx.lineWidth = 1.6f;
+                sCircle(hx, hy, 6.5, 1.2, b.x);
+                ctx.lineWidth = 2f;
+                continue;
+            }
+            if (b.kind == "soft")
+            {
+                // 特殊（环射）：空心环 + 小点
+                ctx.lineWidth = 2f;
+                sCircle(hx, hy, 5.5, 1.2, b.x);
+                fillCircle(hx, hy, 1.6);
+                continue;
+            }
+            // 普通：细尾 + 点
+            sLine(b.x - b.vx / s * 10, b.y - b.vy / s * 10, hx, hy, 1, b.x);
+            fillCircle(hx, hy, 2);
         }
+        ctx.globalAlpha = 1f; ctx.lineWidth = 2f;
         foreach (var p in parts)
         {
             ctx.globalAlpha = (float)Math.Min(1, p.life * 3);
